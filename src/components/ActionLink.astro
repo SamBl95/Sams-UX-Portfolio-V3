@@ -1,0 +1,5 @@
+---
+interface Props {href:string; arrow?:boolean}
+const {href,arrow=false}=Astro.props;
+---
+<a class="primary" href={href}><slot />{arrow && <span aria-hidden="true">↓</span>}</a>
