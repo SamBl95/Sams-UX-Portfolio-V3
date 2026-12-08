@@ -1,0 +1,40 @@
+<section aria-labelledby="feedback-title" id="feedback">
+<h2 id="feedback-title">What do you think of my portfolio?</h2>
+<p>I'm improving this prototype and would love your feedback.</p>
+<form id="portfolio-feedback">
+<fieldset><legend>How useful did you find this website?</legend>
+<label><input type="radio" name="rating" value="very" required/> Very useful</label>
+<label><input type="radio" name="rating" value="somewhat"/> Somewhat useful</label>
+<label><input type="radio" name="rating" value="not"/> Not useful</label>
+</fieldset>
+<label for="feedback-text" class="question">What could I improve? (optional)</label>
+<textarea id="feedback-text" name="feedback" rows="4" maxlength="1000" aria-describedby="feedback-hint"></textarea>
+<p id="feedback-hint" class="hint">Up to 1,000 characters. Please do not include personal or confidential information.</p>
+<div hidden><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"/></label></div>
+<p class="hint">Your answers, approximate screen-size category, page and submission time will be stored privately for portfolio research. No name or email is requested.</p>
+<button type="submit" class="primary">Send feedback</button>
+<p id="feedback-status" role="status" aria-live="polite"></p>
+</form>
+<noscript><p>Feedback submission requires JavaScript.</p></noscript>
+</section>
+<script>
+const form=document.querySelector<HTMLFormElement>('#portfolio-feedback');
+const status=document.querySelector<HTMLElement>('#feedback-status');
+form?.addEventListener('submit',async (event)=>{
+event.preventDefault();
+if(!form||!status)return;
+const button=form.querySelector<HTMLButtonElement>('button');
+if(!button||button.disabled)return;
+const data=new FormData(form);
+button.disabled=true;status.textContent='Sending feedback…';
+try{
+const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({rating:data.get('rating'),feedback:data.get('feedback'),website:data.get('website'),device:innerWidth<768?'mobile':innerWidth<1024?'tablet':'desktop'})});
+if(!response.ok)throw new Error('Submission failed');
+form.reset();status.textContent='Thank you. Your feedback has been saved.';
+}catch{status.textContent='Your feedback could not be saved. Please try again later.';}
+finally{button.disabled=false;}
+});
+</script>
+<style>
+fieldset{border:0;padding:0;margin:0 0 var(--spacing-24)}legend,.question{font-weight:700;margin-bottom:var(--spacing-12)}fieldset label{display:flex;align-items:center;gap:var(--spacing-12);min-height:44px;cursor:pointer}input[type=radio]{appearance:auto;width:24px;height:24px;accent-color:var(--accent)}.question{display:block}textarea{display:block;width:100%;border:2px solid var(--ink);padding:var(--spacing-12);font:inherit;resize:vertical}.hint{font-size:var(--type-16);color:var(--muted);margin-top:var(--spacing-8)}button{cursor:pointer}button:disabled{opacity:.65;cursor:wait}input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--focus)}#feedback-status{margin-top:var(--spacing-16)}
+</style>
