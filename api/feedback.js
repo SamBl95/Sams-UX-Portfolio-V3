@@ -1,0 +1,20 @@
+import { put } from '@vercel/blob';
+import { randomUUID } from 'node:crypto';
+export default async function handler(req,res) {
+  res.setHeader('Cache-Control','no-store');
+  if(req.method!=='POST') return res.status(405).json({error:'Method not allowed'});
+  if(!String(req.headers['content-type']||'').startsWith('application/json')) return res.status(415).json({error:'Invalid content type'});
+  const origin=req.headers.origin;
+  if(!origin || origin!=='https://'+req.headers.host) return res.status(403).json({error:'Invalid origin'});
+  let body=req.body;
+  try { if(typeof body==='string') body=JSON.parse(body); } catch { return res.status(400).json({error:'Invalid response'}); }
+  if(!body || typeof body!=='object') return res.status(400).json({error:'Invalid response'});
+  const {rating,feedback,device,website}=body;
+  if(website) return res.status(400).json({error:'Unable to submit'});
+  if(!['very','somewhat','not'].includes(rating)||typeof feedback!=='string'||feedback.length>1000||!['mobile','tablet','desktop'].includes(device)) return res.status(400).json({error:'Check your response'});
+  const record={rating,feedback:feedback.trim(),viewportCategory:device,page:'/',submittedAt:new Date().toISOString()};
+  try {
+    await put('feedback/'+randomUUID()+'.json',JSON.stringify(record),{access:'private',contentType:'application/json'});
+    return res.status(201).json({ok:true});
+  } catch { return res.status(503).json({error:'Feedback could not be saved. Please try again later.'}); }
+}
