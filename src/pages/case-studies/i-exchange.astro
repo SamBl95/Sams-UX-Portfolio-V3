@@ -37,7 +37,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-background" class="cs-phase__heading">Let's set the scene</h2>
 
           <div class="cs-phase__body">
-            <h3>What's i-Exchange?</h3>
             <p>
               i-Exchange (or information exchange) is a process knowledge base used by frontline
               colleagues at Santander during every customer interaction. Simply put, it's a big
@@ -103,29 +102,29 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               time with many different colleagues from contact centre to branch to really
               understand their needs.
             </p>
-            <ul class="cs-editorial-list cs-research-methods" aria-label="Research methods used">
+            <ul class="cs-editorial-list cs-research-methods" role="list" aria-label="Research methods used">
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Surveys</h4>
+                <p class="cs-editorial-list__title">Surveys</p>
                 <p class="cs-editorial-list__body">Surveyed colleagues to understand their experience with the current system.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Competitor analysis</h4>
+                <p class="cs-editorial-list__title">Competitor analysis</p>
                 <p class="cs-editorial-list__body">Analysed other knowledge base platforms to identify best practices and opportunities.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Interviews</h4>
+                <p class="cs-editorial-list__title">Interviews</p>
                 <p class="cs-editorial-list__body">Conducted in-depth interviews to understand pain points and the context behind survey responses.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Workshops</h4>
+                <p class="cs-editorial-list__title">Workshops</p>
                 <p class="cs-editorial-list__body">Facilitated sessions with frontline colleagues to generate user-centred ideas.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Shadowing</h4>
+                <p class="cs-editorial-list__title">Shadowing</p>
                 <p class="cs-editorial-list__body">Observed colleagues in their daily tasks to understand real world usage patterns.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Journey mapping</h4>
+                <p class="cs-editorial-list__title">Journey mapping</p>
                 <p class="cs-editorial-list__body">Mapped the site and user journeys, so I knew where to focus my efforts.</p>
               </li>
             </ul>
@@ -154,17 +153,17 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               The heuristic review surfaced problems across Home, Search and Articles. To include
               all of my findings here would be too much, but the biggest issues were clear.
             </p>
-            <ul class="cs-editorial-list cs-editorial-list--findings" aria-label="Heuristic analysis findings">
+            <ul class="cs-editorial-list cs-editorial-list--findings" role="list" aria-label="Heuristic analysis findings">
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">The homepage lacked hierarchy</h4>
+                <p class="cs-editorial-list__title">The homepage lacked hierarchy</p>
                 <p class="cs-editorial-list__body">A cluttered navigation bar, no audience filters, a decorative hero section, and a mixed communications list made important information harder to scan than it needed to be.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Search punished small mistakes</h4>
+                <p class="cs-editorial-list__title">Search punished small mistakes</p>
                 <p class="cs-editorial-list__body">The engine used exact-match logic with no spelling tolerance, natural language interpretation, autocorrect, suggestions, or fallback result when a query failed.</p>
               </li>
               <li class="cs-editorial-list__item">
-                <h4 class="cs-editorial-list__title">Results did not support confident decisions</h4>
+                <p class="cs-editorial-list__title">Results did not support confident decisions</p>
                 <p class="cs-editorial-list__body">Article metadata was limited to title and ID, so colleagues had to open articles before judging relevance. Role and audience context were invisible at the moment of choice.</p>
               </li>
             </ul>
@@ -201,13 +200,13 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </p>
           </div>
 
-          <blockquote class="cs-emphasis cs-emphasis--statement" aria-label="Problem statement">
+          <div class="cs-problem-statement" aria-label="Problem statement">
             <p class="cs-emphasis__eyebrow">Problem statement</p>
             <p class="cs-emphasis__text">
               i-Exchange is not effectively providing colleagues with the information they need
               to carry out their work, preventing customers from receiving support.
             </p>
-          </blockquote>
+          </div>
 
           <div class="cs-phase__body">
             <p>
@@ -224,12 +223,9 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </p>
           </div>
 
-          <blockquote class="cs-emphasis cs-emphasis--statement" aria-label="Survey finding">
-            <p class="cs-emphasis__eyebrow">Survey finding</p>
-            <p class="cs-emphasis__text">
+          <p>
               In response to the survey, 45% of users reported issues with the search engine.
             </p>
-          </blockquote>
 
           <div class="cs-phase__body">
             <p>
@@ -292,7 +288,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               hosted i-Exchange.
             </p>
 
-            <h3>How to improve the search engine?</h3>
             <p>
               Some ideation sessions require workshops and collaboration. This problem was more
               technical. Our systems needed a serious upgrade.
@@ -394,9 +389,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </p>
             <p>I asked each participant to respond to a single prompt:</p>
 
-            <blockquote class="cs-emphasis cs-emphasis--quote">
-              <p class="cs-emphasis__text">If you could change i-Exchange however you wanted, what would you do to make it more personalised?</p>
-            </blockquote>
+            <p>If you could change i-Exchange however you wanted, what would you do to make it more personalised?</p>
 
             <div class="cs-artifact-grid cs-artifact-grid--four cs-artifact-grid--balanced" role="group" aria-label="Workshop personalisation responses">
               <figure class="cs-artifact-grid__item">
@@ -420,9 +413,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               </figure>
             </div>
 
-            <blockquote class="cs-emphasis cs-emphasis--quote">
-              <p class="cs-emphasis__text">If users were able to save their audience, I could automatically apply their preference to filter searches, communications and other content.</p>
-            </blockquote>
+            <p>If users were able to save their audience, I could automatically apply their preference to filter searches, communications and other content.</p>
 
           </div>
           </div>
@@ -541,14 +532,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </p>
           </div>
 
-          <blockquote class="cs-emphasis cs-emphasis--quote">
-            <p class="cs-emphasis__text">
+          <p>
               AI search improved NPS by a baseline of 5% on day one without any machine
               learning optimisation. Filters were far more impactful. Applying a filter cut
               failed searches by a third and gave a top 3 result 66 to 70% of the time,
               regardless of the search engine used.
             </p>
-          </blockquote>
 
           <figure class="image-block image-block--full">
             <img width="3200" height="1800" src="/assets/images/i-exchange/i-exchange-test-result-search-testing.jpg" alt="Spreadsheet showing the results of 4,000 manual search tests comparing the old exact-match engine against the new AI search engine, with queries graded as promoter, neutral, or detractor using NPS framing" loading="lazy" />
@@ -556,17 +545,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           </figure>
 
           <div class="cs-phase__body">
-            <h3>Decision to proceed</h3>
             <p>
               Testing was complete, the new ideas were validated with users, and I was ready to
               polish the UI and implement the changes.
             </p>
-            <p>
-              Testing was more constrained than ideal: a required browser plug-in couldn't
-              be approved by IT, which ruled out unmoderated remote testing. I persevered
-              with in-person moderated sessions, but it reduced the sample size and the
-              confidence I could take into production. More on that in the retrospective.
-            </p>
+            
           </div>
           </div>
         </section>
@@ -590,15 +573,15 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               audiences and UI upgrades into smaller chunks in the short term. This meant frequent
               releases that put technology in the hands of users as early as possible.
             </p>
-            <p>
-              <strong>Long term - AI search.</strong> The search upgrade was an enormous piece
+            <h3>Long-term AI search upgrade</h3>
+            <p>The search upgrade was an enormous piece
               of work that took nearly a year to complete, including challenges with ServiceNow
               bugs found during development. In November 2024, I deployed the new AI search
               engine to i-Exchange. I saved months by launching a minimum viable product with an
               interim UI, then iterating over time as the back end upgrade completed.
             </p>
-            <p>
-              <strong>Short term - UI changes and saved audiences.</strong> I broke saved
+            <h3>Short-term UI changes and saved audiences</h3>
+            <p>I broke saved
               audiences into sprints so we could deliver changes much faster. First we created
               a space to store the data, then allowed users to select their saved audience, then
               displayed it, and finally applied it from the home page. The home page followed a
@@ -628,11 +611,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               were fixed along the way.
             </p>
 
-<div class="comparison-intro"><h3>Compare the original and redesigned screens</h3><p>Choose a screen to see its before-and-after comparison. Each image has its own explanation, and the full set of design notes is available if you want more detail.</p></div>
+<div class="comparison-intro"><p>Choose a screen to see its before-and-after comparison. Each image has its own explanation, and the full set of design notes is available if you want more detail.</p></div>
 <div class="comparison-gallery" aria-label="Before and after comparisons">
-<details class="comparison-panel" open><summary><span>Homepage</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div><details class="comparison-notes"><summary>Read the design annotations</summary><div class="comparison-note-columns"><div><h4>Before: issues identified</h4><ul><li><strong>Messy nav bar and no footer</strong>: Old nav bar had a messy kitchen drawer with all sorts of systems hidden in a coaching and development drop down.</li><li><strong>Wasted hero section</strong>: Hero section banner was decorative and overlayed with the search bar and welcome message. Additional banners below make Home feel like an advertising board.</li><li><strong>Missing filters</strong>: No options to filter audience from Home, so all initial searches were unfiltered.</li><li><strong>Confusing communications</strong>: Combined list of incidents and communications made it hard to distinguish messages. Manual filters were available but testing showed they were not used.</li></ul></div><div><h4>After: what changed</h4><ul><li><strong>Saved audience and AI search</strong>: Saved audience available from Home, promoting accurate searches of relevant content with a temporary prompt to encourage adoption on launch.</li><li><strong>Navbar and footer</strong>: Navigation options simplified. Useful links expanded and included in a new footer.</li><li><strong>Banner and cards</strong>: Clickable banner making use of the hero section. Smaller cards available to promote internal initiatives or events.</li><li><strong>Favourite processes</strong>: Added a favourite articles list to Home under My Processes, making sure users had access to their preferred articles.</li><li><strong>Communications and incidents</strong>: Communications and incidents separated and given colour and icon coding. Saved audiences apply to these lists automatically.</li><li><strong>Frequently viewed</strong>: Frequently viewed articles included under My Processes. Each user's list is personalised on their article view count.</li></ul></div></div></details></details>
-<details class="comparison-panel" ><summary><span>Search results</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div><details class="comparison-notes"><summary>Read the design annotations</summary><div class="comparison-note-columns"><div><h4>Before: issues identified</h4><ul><li><strong>Hopeless prompts</strong>: Users prompted to use filters after every search query, if only there was a simpler way to do this.</li><li><strong>Exact match search</strong>: Outdated exact match search bar that was buggy and often led to void results.</li><li><strong>Missing information</strong>: Article information limited to title, topic and ID. Not enough context to judge relevance before clicking through.</li><li><strong>Misplaced iconography</strong>: Iconography can help distinguish UI elements, but every result had the same book icon making them meaningless.</li></ul></div><div><h4>After: what changed</h4><ul><li><strong>Save my audience</strong>: Saved audience can be amended from the search page, allowing users to remove filters to see other business area processes.</li><li><strong>AI powered</strong>: AI search offers improved speed, machine learning and natural language interpretation.</li><li><strong>Genius suggestions</strong>: Pulling from processes directly, the engine provides AI generated summaries and suggests the best option.</li><li><strong>Spellcheck</strong>: Autocorrect suggestions for when users do not have time to go back and correct mistakes.</li><li><strong>Relevant data and buttons</strong>: View count, open in new tab and share link options now available directly from search results.</li><li><strong>Analytics reporting</strong>: Full reporting available on top queries, knowledge gaps, search synonyms and failed searches.</li></ul></div></div></details></details>
-<details class="comparison-panel" ><summary><span>Article pages</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1302" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-article-page.jpg" alt="Original i-Exchange article page showing collapsed accordions hiding content from the search engine, no version history, no feedback mechanism, and broken breadcrumb navigation" loading="lazy" /><figcaption>Original article pages</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1598" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-article-final-design.jpg" alt="Redesigned i-Exchange article page showing the new version history panel, feedback mechanism, digital adoption banner, expand-all accordions, and fixed copy and share features" loading="lazy" /><figcaption>Redesigned article pages</figcaption></figure></div><details class="comparison-notes"><summary>Read the design annotations</summary><div class="comparison-note-columns"><div><h4>Before: issues identified</h4><ul><li><strong>Broken breadcrumbs</strong>: Clicking the navigation options in the breadcrumbs was buggy and resulted in page not found errors.</li><li><strong>Missing article features</strong>: Users expect functions like sharing, expanding menus and copy to clipboard. Competing knowledge bases always made these available.</li><li><strong>Faulty accordions</strong>: Content held in accordions could only be searched if accordions were expanded. Users had to manually open multiple accordions to search for key terms.</li><li><strong>No version history</strong>: Challenging for QA when they needed to review a customer interaction completed on a previous version.</li></ul></div><div><h4>After: what changed</h4><ul><li><strong>Digital adoption</strong>: Purple banners on processes that can be self-served digitally, supporting the business goal of promoting digital adoption.</li><li><strong>Feedback</strong>: Feedback options allow users to provide their thoughts, helping knowledge managers know which articles need improving.</li><li><strong>Article links</strong>: Copy to clipboard, link share, expand all accordions and add to favourites updated in line with conventions for article documents.</li><li><strong>Version history</strong>: Full version history available for each article, allowing QA to do their work and users to experience less confusion during changes.</li></ul></div></div></details></details>
+<details class="comparison-panel" open><summary><span>Homepage</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div><details class="comparison-notes"><summary>Read the design annotations</summary><div class="comparison-note-columns"><div><p class="comparison-note-title">Before: issues identified</p><ul><li>Messy nav bar and no footer: Old nav bar had a messy kitchen drawer with all sorts of systems hidden in a coaching and development drop down.</li><li>Wasted hero section: Hero section banner was decorative and overlayed with the search bar and welcome message. Additional banners below make Home feel like an advertising board.</li><li>Missing filters: No options to filter audience from Home, so all initial searches were unfiltered.</li><li>Confusing communications: Combined list of incidents and communications made it hard to distinguish messages. Manual filters were available but testing showed they were not used.</li></ul></div><div><p class="comparison-note-title">After: what changed</p><ul><li>Saved audience and AI search: Saved audience available from Home, promoting accurate searches of relevant content with a temporary prompt to encourage adoption on launch.</li><li>Navbar and footer: Navigation options simplified. Useful links expanded and included in a new footer.</li><li>Banner and cards: Clickable banner making use of the hero section. Smaller cards available to promote internal initiatives or events.</li><li>Favourite processes: Added a favourite articles list to Home under My Processes, making sure users had access to their preferred articles.</li><li>Communications and incidents: Communications and incidents separated and given colour and icon coding. Saved audiences apply to these lists automatically.</li><li>Frequently viewed: Frequently viewed articles included under My Processes. Each user's list is personalised on their article view count.</li></ul></div></div></details></details>
+<details class="comparison-panel" ><summary><span>Search results</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div><details class="comparison-notes"><summary>Read the design annotations</summary><div class="comparison-note-columns"><div><p class="comparison-note-title">Before: issues identified</p><ul><li>Hopeless prompts: Users prompted to use filters after every search query, if only there was a simpler way to do this.</li><li>Exact match search: Outdated exact match search bar that was buggy and often led to void results.</li><li>Missing information: Article information limited to title, topic and ID. Not enough context to judge relevance before clicking through.</li><li>Misplaced iconography: Iconography can help distinguish UI elements, but every result had the same book icon making them meaningless.</li></ul></div><div><p class="comparison-note-title">After: what changed</p><ul><li>Save my audience: Saved audience can be amended from the search page, allowing users to remove filters to see other business area processes.</li><li>AI powered: AI search offers improved speed, machine learning and natural language interpretation.</li><li>Genius suggestions: Pulling from processes directly, the engine provides AI generated summaries and suggests the best option.</li><li>Spellcheck: Autocorrect suggestions for when users do not have time to go back and correct mistakes.</li><li>Relevant data and buttons: View count, open in new tab and share link options now available directly from search results.</li><li>Analytics reporting: Full reporting available on top queries, knowledge gaps, search synonyms and failed searches.</li></ul></div></div></details></details>
+<details class="comparison-panel" ><summary><span>Article pages</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1302" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-article-page.jpg" alt="Original i-Exchange article page showing collapsed accordions hiding content from the search engine, no version history, no feedback mechanism, and broken breadcrumb navigation" loading="lazy" /><figcaption>Original article pages</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1598" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-article-final-design.jpg" alt="Redesigned i-Exchange article page showing the new version history panel, feedback mechanism, digital adoption banner, expand-all accordions, and fixed copy and share features" loading="lazy" /><figcaption>Redesigned article pages</figcaption></figure></div><details class="comparison-notes"><summary>Read the design annotations</summary><div class="comparison-note-columns"><div><p class="comparison-note-title">Before: issues identified</p><ul><li>Broken breadcrumbs: Clicking the navigation options in the breadcrumbs was buggy and resulted in page not found errors.</li><li>Missing article features: Users expect functions like sharing, expanding menus and copy to clipboard. Competing knowledge bases always made these available.</li><li>Faulty accordions: Content held in accordions could only be searched if accordions were expanded. Users had to manually open multiple accordions to search for key terms.</li><li>No version history: Challenging for QA when they needed to review a customer interaction completed on a previous version.</li></ul></div><div><p class="comparison-note-title">After: what changed</p><ul><li>Digital adoption: Purple banners on processes that can be self-served digitally, supporting the business goal of promoting digital adoption.</li><li>Feedback: Feedback options allow users to provide their thoughts, helping knowledge managers know which articles need improving.</li><li>Article links: Copy to clipboard, link share, expand all accordions and add to favourites updated in line with conventions for article documents.</li><li>Version history: Full version history available for each article, allowing QA to do their work and users to experience less confusion during changes.</li></ul></div></div></details></details>
 </div>
             
 
@@ -679,17 +662,17 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <ul class="cs-metric-grid" role="list" aria-label="Outcome metrics">
             <li class="cs-metric-grid__item">
-              <h3 class="cs-metric-grid__label">Search accuracy improvement</h3>
+              <p class="cs-metric-grid__label">Search accuracy improvement</p>
               <p class="cs-metric-grid__value">35%</p>
               <p class="cs-metric-grid__body">The AI search pilot returned more relevant first-attempt results across the same high-volume query set.</p>
             </li>
             <li class="cs-metric-grid__item">
-              <h3 class="cs-metric-grid__label">NPS uplift in one year</h3>
+              <p class="cs-metric-grid__label">NPS uplift in one year</p>
               <p class="cs-metric-grid__value">12%</p>
               <p class="cs-metric-grid__body">A long-declining satisfaction trend reversed after the search and personalisation changes went live.</p>
             </li>
             <li class="cs-metric-grid__item">
-              <h3 class="cs-metric-grid__label">Hours saved every month</h3>
+              <p class="cs-metric-grid__label">Hours saved every month</p>
               <p class="cs-metric-grid__value">200+</p>
               <p class="cs-metric-grid__body">Fewer repeat searches and saved audience defaults reduced colleague effort across branch and contact centre teams.</p>
             </li>
@@ -709,31 +692,13 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               120 hours every month across the business, with the true benefit likely much
               higher when customer time, error reduction, and cognitive load are factored in.
             </p>
-            <p>
-              Over the 12-month period, i-Exchange NPS increased by 11.7%, turning around
-              a long-declining trend and bringing user sentiment back on track.
-            </p>
+            
 
-            <div class="cs-two-col cs-two-col--flip">
-              <div class="cs-two-col__content">
-                <h3 class="cs-two-col__heading">A declining trend turned around</h3>
-                <div class="cs-two-col__body">
-                  <p>
-                    The strongest outcome was not a single launch-day spike. It was the direction
-                    of travel: NPS had been declining, then recovered after search, saved audiences
-                    and the UI changes reached users.
-                  </p>
-                  <p class="cs-two-col__callout">
-                    This is the point where the story moves from shipped screens to measurable product impact.
-                  </p>
-                </div>
-              </div>
-
-              <figure class="cs-two-col__media">
+            <p>Over 12 months, i-Exchange NPS increased by 11.7%, reversing a long-declining trend after search, saved audiences and the UI changes reached users.</p>
+<figure class="cs-two-col__media">
                 <img width="1548" height="722" src="/assets/images/i-exchange/i-exchange-results-result-nps-chart.jpg" alt="Chart showing i-Exchange NPS scores over 12 months, demonstrating the 11.7% improvement and the turnaround of a previously declining trend following the search and personalisation changes" loading="lazy" />
                 <figcaption class="cs-two-col__caption">NPS over 12 months: a declining trend reversed, ending 11.7% higher than when the project started.</figcaption>
               </figure>
-            </div>
           </div>
           </div>
         </section>
@@ -800,61 +765,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   max-width: none;
   min-width: 0;
 }
-.case-study > .cs-phase > .container,
-.case-study > .cs-retro > .container {
-  width: 100%;
-  max-width: var(--reading-width);
-  margin: 0;
-  padding: 0;
-  min-width: 0;
-}
 .case-study p,
 .case-study li,
 .case-study blockquote { overflow-wrap: break-word; }
 .case-study figure { margin: 1.5rem 0 2rem; min-width: 0; }
-.case-study img { display: block; max-width: 100%; height: auto; }
-.case-study .cs-hero__metrics,
-.case-study .cs-retro__grid { list-style: none; padding: 0; margin: 1.5rem 0; }
-.case-study .cs-hero__metrics li {
-  display: flex; gap: 1rem; align-items: baseline;
-  border-bottom: 1px solid var(--line); padding: .75rem 0;
-}
-.case-study .cs-hero__metric-value { font-size: 24px; font-weight: 700; min-width: 96px; }
-.case-study .cs-hero__meta { margin: 1.5rem 0; }
-.case-study .cs-hero__meta-item {
-  display: grid; grid-template-columns: minmax(112px, 1fr) 2fr;
-  gap: .75rem; border-bottom: 1px solid var(--line); padding: .5rem 0;
-}
-.case-study dt { font-weight: 700; }
-.case-study dd { margin: 0; }
-.case-study .cs-outcomes { list-style: disc; padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
-.case-study .cs-outcomes li { padding-left: .25rem; margin-bottom: .75rem; }
-.case-study .contents { margin: 2rem 0 3rem; max-width: var(--reading-width); padding: 0; border: 0; }
-.case-study .contents ul { list-style: disc; padding-left: 1.5rem; margin: 0; }
-.case-study .contents li { margin: .5rem 0; }
-.case-study .cs-retro__item { margin-bottom: 1.5rem; }
+.case-study .cs-retro__item { margin: 0; }
 .case-study .cs-retro + p { margin-top: 2rem; }
-.case-study .team-grid { display: grid; gap: 1.5rem; margin: 1.5rem 0; }
-.case-study .cs-team-card { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: .5rem 1rem; align-items: start; }
-.case-study .cs-team-card h4 { grid-column: 2; margin: 0; }
-.case-study .cs-team-card img { grid-column: 1; grid-row: 1 / span 2; width: 96px; }
-.case-study .cs-team-card p { grid-column: 2; margin: 0; }
 .case-study .cs-editorial-list { list-style: none; padding: 0; }
-.case-study .cs-editorial-list li { border-bottom: 1px solid var(--line); padding: .75rem 0; }
-.case-study .cs-editorial-list--numbered { list-style: decimal; padding-left: 1.5rem; }
+.case-study .cs-editorial-list li { padding: 0; }
 .case-study .cs-editorial-list--findings { list-style: none; padding-left: 0; margin-left: 0; }
 .case-study .cs-editorial-list--findings > li { padding-left: 0; }
 .case-study .cs-research-methods {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 2rem; list-style: none; padding: 0; margin: 1.5rem 0 2rem;
 }
-.case-study .cs-research-methods > li { min-width: 0; padding: 1rem 0; border-bottom: 1px solid var(--line); }
-.case-study .cs-research-methods h4 { margin: 0 0 .35rem; font-size: 1.05rem; }
-.case-study .cs-research-methods p { margin: 0; font-size: .95rem; line-height: 1.5; }
-.case-study .annotation { margin: 1rem 0; padding: .75rem 0; border-top: 1px solid var(--line); }
-.case-study .annotation p { margin: .25rem 0 0; }
-.case-study blockquote { margin: 1.5rem 0; padding: .5rem 0; border: 0; font-weight: 700; }
-.case-study blockquote p { margin: 0; }
+.case-study .cs-research-methods > li { min-width: 0; padding: 0; }
+.case-study .cs-research-methods p { margin: 0; font-size: var(--type-16); line-height: 1.5; }
 .case-study .cs-artifact-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 1rem; width: 100%; min-width: 0;
@@ -866,18 +792,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cs-two-col__media,
 .case-study .cs-two-col__content { min-width: 0; }
 .case-study .cs-two-col figure { margin: 0 0 1.5rem; }
-.case-study .cs-two-col--evidence-below { display: block; margin: 2rem 0; }
+.case-study .cs-two-col--evidence-below { display: block; margin: var(--spacing-24) 0; }
 .case-study .cs-two-col--evidence-below .cs-two-col__media { margin-top: 1.25rem; }
 .case-study .cs-two-col--evidence-below .cs-two-col__media img { width: auto; max-width: 100%; height: auto; }
-.case-study .cs-two-col--evidence-below .cs-two-col__heading { margin-top: 0; }
-.case-study .comparison-intro { margin: 2rem 0 1rem; }
+.case-study .comparison-intro { margin: var(--spacing-16) 0; }
 .case-study .comparison-gallery { display: grid; gap: 1rem; margin: 1.5rem 0 2rem; }
-.case-study .comparison-panel { border: 1px solid var(--line); background: var(--canvas); min-width: 0; }
+.case-study .comparison-panel {  background: var(--canvas); min-width: 0; }
 .case-study .comparison-panel > summary,
 .case-study .prototype-gallery > summary {
-  cursor: pointer; padding: 1rem 1.25rem; font-weight: 700; font-size: 1rem;
-  display: flex; justify-content: space-between; gap: 1rem; align-items: center;
+  cursor: pointer; padding: var(--spacing-16); font-weight: 700; font-size: var(--type-16);
+  display: flex; justify-content: space-between; gap: var(--spacing-16); align-items: center;
+  background: var(--color-background); color: var(--color-link);
 }
+.case-study .comparison-panel > summary::after,
+.case-study .prototype-gallery > summary::after,
+.case-study .comparison-notes > summary::after { content: "+"; margin-left: auto; font-size: var(--type-24); }
+.case-study details[open] > summary::after { content: "−"; }
 .case-study .comparison-panel > summary:hover,
 .case-study .prototype-gallery > summary:hover { background: var(--surface); }
 .case-study .comparison-panel > summary:focus-visible,
@@ -885,26 +815,26 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .comparison-notes > summary:focus-visible {
   outline: 3px solid var(--accent); outline-offset: 2px;
 }
-.case-study .comparison-panel[open] > summary { background: var(--surface); border-bottom: 1px solid var(--line); }
-.case-study .comparison-summary-hint { font-size: .85rem; font-weight: 400; }
+.case-study .comparison-panel[open] > summary { background: var(--color-background); }
+.case-study .comparison-summary-hint { font-size: var(--type-16); font-weight: 400; }
 .case-study .comparison-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: 1.25rem; }
 .case-study .comparison-pair figure { margin: 0; min-width: 0; }
-.case-study .comparison-label { display: block; font-weight: 700; padding: .5rem .75rem; background: var(--surface); margin-bottom: .5rem; }
-.case-study .comparison-pair img { width: 100%; height: auto; border: 1px solid var(--line); }
+.case-study .comparison-label { display: block; font-weight: 700; margin-bottom: var(--spacing-8); }
+.case-study .comparison-pair img { width: 100%; height: auto;  }
 .case-study .comparison-pair figcaption { padding: .5rem 0; }
-.case-study .comparison-notes { margin: 0 1.25rem 1.25rem; border-top: 1px solid var(--line); }
-.case-study .comparison-notes > summary { cursor: pointer; padding: 1rem 0; font-weight: 700; }
+.case-study .comparison-notes { margin: 0 1.25rem 1.25rem;  }
+.case-study .comparison-notes > summary { display: flex; align-items: center; gap: var(--spacing-12); cursor: pointer; padding: var(--spacing-12) 0; font-weight: 700; color: var(--color-link); }
 .case-study .comparison-note-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .case-study .comparison-note-columns li { margin: .65rem 0; }
-.case-study .prototype-gallery { border: 1px solid var(--line); margin: 1rem 0; }
+.case-study .prototype-gallery {  margin: 1rem 0; }
 .case-study .prototype-gallery > .cs-before-after { padding: 1rem; }
 .case-study .cs-metric-grid { display: grid; grid-template-columns: 1fr; gap: 0; list-style: none; padding: 0; margin: 1.5rem 0 2.5rem; }
 .case-study .cs-metric-grid__item {
   display: grid; grid-template-columns: minmax(110px, 160px) minmax(0, 1fr);
-  gap: .35rem 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--line); align-items: start;
+  gap: .35rem 1.5rem; padding: 1.25rem 0;  align-items: start;
 }
-.case-study .cs-metric-grid__value { grid-column: 1; grid-row: 1 / span 2; font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 700; line-height: 1.1; }
-.case-study .cs-metric-grid__label { grid-column: 2; grid-row: 1; margin: 0; font-size: 1.15rem; }
+.case-study .cs-metric-grid__value { grid-column: 1; grid-row: 1 / span 2; font-size: var(--type-40); font-weight: 700; line-height: 1.1; }
+.case-study .cs-metric-grid__label { grid-column: 2; grid-row: 1; margin: 0; font-size: var(--type-20); font-weight: 700; }
 .case-study .cs-metric-grid__body { grid-column: 2; grid-row: 2; margin: 0; line-height: 1.55; }
 /* Background story: consistent image frames and caption baselines. */
 .case-study .cs-artifact-grid--story {
@@ -940,11 +870,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     margin-inline: auto;
   }
 }
-@media (min-width: 1500px) {
-  .case-study { --reading-width: 100%; }
-  .case-study > .cs-phase > .container,
-  .case-study > .cs-retro > .container { max-width: var(--reading-width); }
-}
+
 @media (max-width: 700px) {
   .case-study .cs-research-methods,
   .case-study .cs-two-col,
@@ -959,4 +885,25 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   .case-study .cs-metric-grid__label,
   .case-study .cs-metric-grid__body { grid-column: 1; grid-row: auto; }
 }
+
+/* Editorial hierarchy: component wrappers must not create a new type scale. */
+.case-study h3 { font-size: var(--type-24); line-height: 1.15; margin: var(--subheading-space) 0 var(--spacing-12); }
+.case-study h4 { font-size: var(--type-20); margin: var(--spacing-16) 0 var(--spacing-8); }
+.case-study .cs-editorial-list,
+.case-study .cs-retro__grid { list-style: none; padding: 0; margin: var(--spacing-24) 0; display: grid; gap: var(--spacing-24); }
+.case-study .cs-editorial-list__title,
+.case-study .comparison-note-title { font-size: var(--type-16); font-weight: 700; margin: 0 0 var(--spacing-8); }
+.case-study .cs-editorial-list__body { margin: 0; }
+.case-study .cs-retro__item-title { margin: 0 0 var(--spacing-12); }
+.case-study .cs-retro__item-body { margin: 0; }
+.case-study .cs-problem-statement { margin: var(--spacing-24) 0; }
+.case-study .cs-problem-statement .cs-emphasis__eyebrow { font-size: var(--type-16); font-weight: 700; margin: 0 0 var(--spacing-8); }
+.case-study .cs-problem-statement .cs-emphasis__text { font-size: var(--type-20); line-height: 1.4; margin: 0; }
+.case-study .cs-two-col__callout { font-weight: 400; }
+.case-study .cs-phase__body + .cs-phase__body { margin-top: var(--spacing-16); }
+.case-study .cs-phase__body > p:last-child:not(:only-child) { margin-bottom: var(--spacing-16); }
+.case-study .comparison-note-columns ul { padding-left: var(--spacing-24); list-style: disc; }
+.case-study .comparison-note-columns li { margin: 0 0 var(--spacing-12); }
+.case-study .cs-before-after__label { display: block; font-weight: 700; margin-bottom: var(--spacing-8); }
+.case-study .prototype-gallery { background: var(--color-background); }
 </style>

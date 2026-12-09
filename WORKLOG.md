@@ -118,3 +118,7 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Audited six case studies and documented shared visual rules in DESIGN-RULES.md, linked from AGENTS.md and DECISIONS.md; updated the visual reference.
 - Centralised section backgrounds, heading scale and editorial spacing using existing tokens. Removed conflicting page-level chapter rules while retaining specialist evidence styling. Alternating white/mist bands follow the hero and summary; confidentiality notes remain distinct.
 - Development only. Browser regression and visual review outstanding.
+
+## 9 December 2026 — i-Exchange editorial hierarchy
+- Implemented Sam-approved audit: removed redundant headings, promoted long/short-term delivery labels to H3, changed research and metric labels to non-heading text, reduced repeated prose and excessive emphasis, and simplified borders around evidence while retaining disclosure controls and all images. Kept 11.7% exact NPS outcome in prose and rounded metric in the outcome list.
+- Documented reference editorial rules in DESIGN-RULES.md. Development only; browser visual and keyboard regression checks outstanding.
