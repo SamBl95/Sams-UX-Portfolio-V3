@@ -10,7 +10,7 @@ Read alongside AGENTS.md, DECISIONS.md and /design-system/. The source of colour
 
 ## Case study formatting
 - Shared hero: back link, H1, organisation, lead, role/sector and relevant metadata. Keep the summary concise; no redundant outcome badges or decorative rules.
-- Alternate full-bleed white and mist chapter backgrounds, starting with white hero, mist project summary, white first story chapter. Reflection follows the same rhythm. Confidentiality notes are supporting content, not a chapter. Place them after the summary using the shared confidentiality-note aside, mist background, token-based padding and bold introductory label; do not use page-specific overrides.
+- Alternate full-bleed white and mist chapter backgrounds, starting with white hero, mist project summary, white first story chapter. Reflection follows the same rhythm. Confidentiality notes are supporting content, not a chapter. Place them after the summary using the shared confidentiality-note aside, mist background, token-based padding and no visible introductory label; do not use page-specific overrides.
 - Section padding 32px mobile, 64px desktop, fluid between; no additional section margins. H2 bottom 24px; editorial H3 top 24px mobile / 32px desktop and bottom 12px; paragraph bottom 16px; captions 12px from evidence. Avoid stacking margins. Remove trailing margin in each chapter.
 - Maintain semantic H1–H4 order. Component-specific labels, cards, comparison panels and metrics may have their own internal hierarchy and spacing.
 - No decorative single-edge borders or redundant dividers. Preserve purposeful controls, focus, tables, diagrams and evidence.

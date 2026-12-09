@@ -156,3 +156,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Audited all six pages. Fixed shared case-study route detection to work with the GitHub Pages base path as well as production; moved shared recommendations after contact/feedback, removed redundant trailing work links and link-only sections, and reduced recommendation section spacing. Added six browser regression checks and documented the shared ending rule. Development only; CI and rendered preview verification pending.
 
 - Standardised Capita and fraud reporting confidentiality callouts using shared token-based styling and matching labels. i-Exchange has no confidentiality callout in current source. No substantive confidentiality wording changed. Development only; visual verification pending.
+
+- Removed the visible introductory label from both confidentiality callouts at Sam's request; retained the note text, shared styling and accessible region label. Development only.
