@@ -172,7 +172,13 @@
 .case-study :is(.cs-phase__body,.cs-retro__body,.story-inner,.cs-summary__inner,.cs-phase > .container) > p { margin: 0 0 var(--spacing-16); }
 .case-study figcaption { font-size: var(--type-16); color: var(--color-text-muted); margin-top: var(--spacing-12); }
 .case-study :is(blockquote,.cs-emphasis,.cs-emphasis--evidence,.annotation,.aside) { border-left: 0; padding-left: 0; }
-.case-study > .confidentiality-note { margin-block: var(--spacing-24); }
+.case-study > .confidentiality-note {
+  margin-block: var(--spacing-24);
+  padding: var(--spacing-20) var(--spacing-24);
+  background: var(--color-surface);
+  border: 0;
+}
+.case-study > .confidentiality-note p { margin: 0; line-height: 1.55; }
 @media(min-width: 900px) {
   .case-study .cs-hero__title { font-size: var(--type-48); }
   .case-study .cs-hero__lede { font-size: var(--type-24); }
