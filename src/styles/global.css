@@ -94,3 +94,54 @@
   width: 100%;
   max-width: none;
 }
+
+/* Case-study media scale: images should be legible, never billboard-sized.
+   The shell controls page width; media has independent, responsive size limits. */
+.case-study.case-study img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 960px);
+  margin-inline: auto;
+}
+/* Wide UI captures and diagrams can be larger, but never fill the 1160px shell. */
+.case-study.case-study img[src*="site-map"],
+.case-study.case-study img[src*="search-testing"],
+.case-study.case-study img[src*="global-governance"],
+.case-study.case-study img[src*="affinity-mapping"],
+.case-study.case-study img[src*="leaderboards"],
+.case-study.case-study img[src*="pinned-posts"] {
+  max-width: min(100%, 1040px);
+}
+/* Portrait / long-scrolling screens need a narrower, inspectable presentation. */
+.case-study.case-study img[src*="handout-on-workshop"],
+.case-study.case-study img[src*="wireframe-home"],
+.case-study.case-study img[src*="hifi-home"],
+.case-study.case-study img[src*="responsive-breakpoint"],
+.case-study.case-study img[src*="before-home-design"],
+.case-study.case-study img[src*="after-home-design"],
+.case-study.case-study img[src*="after-form-design"],
+.case-study.case-study img[src*="before-form-design"] {
+  max-width: min(100%, 620px);
+}
+/* Very tall full-page screenshots benefit from a still narrower frame. */
+.case-study.case-study img[src*="community-final-after-home-design"],
+.case-study.case-study img[src*="community-final-after-form-design"] {
+  max-width: min(100%, 480px);
+}
+/* Comparisons must remain balanced within their own grid cells. */
+.case-study.case-study .comparison-pair img,
+.case-study.case-study .cs-before-after img,
+.case-study.case-study .cs-two-col:not(.cs-two-col--evidence-below) img,
+.case-study.case-study .cs-artifact-grid img {
+  max-width: 100%;
+}
+/* Small graphics and logos must not be upscaled. */
+.case-study.case-study .cs-team-card img {
+  width: 96px;
+  max-width: 96px;
+  margin-inline: 0;
+}
+@media (max-width: 700px) {
+  .case-study.case-study img { max-width: 100%; }
+}
