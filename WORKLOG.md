@@ -87,3 +87,8 @@ Check live repository files before editing. Record meaningful decisions, commits
 ## 9 December 2026 — related case studies stacked vertically
 - In response to feedback that the horizontal three-column layout felt cheap, switched `src/components/MoreCaseStudies.astro` to a single-column stack at every viewport width, using the existing shared `case-card` styles and keeping the three related recommendations and work-index link.
 - Commit: `13519cc`. Not manually deployed; build and visual verification outstanding.
+
+## 9 December 2026 — homepage section backgrounds (development)
+- Added alternating full-width white and pale blue-grey section bands using existing semantic colour tokens. Each section uses the shared shell for content alignment and responsive 32–64px vertical padding; removed inherited inter-section margins.
+- Case study cards use white on the shaded work section. Existing homepage content, order, logos, testimonials and other page layouts are preserved.
+- Development branch only; no manual deployment. Build and browser verification outstanding.

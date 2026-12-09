@@ -13,15 +13,21 @@ const homeSummaries = {
 ---
 <BaseLayout title="Services by Sam | Sam Blake, service designer" home={true}>
 <section class="intro" aria-labelledby="intro-title">
+<div class="shell">
+
 <h1 id="intro-title">Hello, I'm Sam.</h1>
 <p class="lead">I enjoy getting stuck into problems with people who care about making things better. I'm particularly interested in understanding why something isn't working before deciding how to fix it.</p>
 <p>I work across government, financial services and retail, helping teams understand what isn't working, agree on what needs to change and design better services.</p>
 <p>As you can probably tell from this website, I'm a bit of a GDS fan. I'd love to get stuck into some of the UK's more complex public services.</p>
 
 <div class="actions"><ActionLink href="/work" arrow={false}>Explore my work</ActionLink><a href="/cv">View my CV</a></div>
+
+</div>
 </section>
 
 <section id="work" aria-labelledby="work-title" class="home-work">
+<div class="shell">
+
 <h2 id="work-title">Things I've helped change</h2>
 <p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
 <div class="case-study-grid">
@@ -29,14 +35,22 @@ const homeSummaries = {
 <article class="project-card case-card"><p class="project-meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{project.title}</a></h3><p>{homeSummaries[project.slug]}</p></article>
 ))}
 </div>
+
+</div>
 </section>
 <section id="about" aria-labelledby="about-title" class="home-about">
+<div class="shell">
+
 <h2 id="about-title">How I work</h2>
 <p>I ask a lot of questions. Sometimes probably too many. But I've found that the first version of a problem isn't always the real one, and it's usually worth spending time understanding it before jumping into design.</p>
 <p>Outside work, I volunteer with the design community, mentor people in their careers, run and spend time with my dog, Pacman.</p>
 <p><a href="/about">A bit more about me</a></p>
+
+</div>
 </section>
 <section class="home-logos" aria-labelledby="logos-title">
+<div class="shell">
+
 <h2 id="logos-title">Organisations I've worked with</h2>
 <div class="home-logos__list">
 <img src="/logos/capita.svg" alt="Capita" loading="lazy" width="210" height="64" />
@@ -45,20 +59,42 @@ const homeSummaries = {
 <img src="/logos/rentokil.svg" alt="Rentokil Initial" loading="lazy" width="210" height="64" />
 <img src="/logos/nux.svg" alt="NUX, design community volunteering" loading="lazy" width="210" height="64" />
 </div>
+
+</div>
 </section>
 <section class="home-testimonials" aria-labelledby="testimonials-title">
+<div class="shell">
+
 <h2 id="testimonials-title">What people say</h2>
 <div class="home-testimonials__grid">
 <figure class="testimonial"><blockquote><p>Sam has turned the web experiences around for colleagues at Santander and had a huge impact on our presence in the bank's ecosystem.</p></blockquote><figcaption><img src="/testimonials/ellis-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Ellis Chaddock</strong><span>Business Manager · Santander</span></span></figcaption></figure>
 <figure class="testimonial"><blockquote><p>Sam has been a breath of fresh air for the team, his eagerness to help and build relationships with users and colleagues alike is admirable.</p></blockquote><figcaption><img src="/testimonials/stephen-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Stephen Fell</strong><span>CX Manager · Matalan</span></span></figcaption></figure>
 <figure class="testimonial"><blockquote><p>Sam has brought a huge amount of energy and momentum into our team, but most importantly, he always delivers.</p></blockquote><figcaption><img src="/testimonials/alan-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Alan Chadwick</strong><span>Head of Product · Matalan</span></span></figcaption></figure>
 </div>
+
+</div>
 </section>
-<section class="home-feedback" aria-labelledby="home-feedback-title"><h2 id="home-feedback-title">Help me improve this portfolio</h2><p>Had a look around? I’d value your feedback on what’s clear and what’s missing.</p><a class="primary" href="/feedback">Give feedback</a></section>
+<section class="home-feedback" aria-labelledby="home-feedback-title">
+<div class="shell">
+<h2 id="home-feedback-title">Help me improve this portfolio</h2><p>Had a look around? I’d value your feedback on what’s clear and what’s missing.</p><a class="primary" href="/feedback">Give feedback</a>
+</div>
+</section>
 </BaseLayout>
 <style>
+/* Full-width homepage bands; the shared shell still controls content alignment. */
+:global(main#main.home-main) { padding-block: 0; }
+section {
+  margin: 0;
+  padding-block: clamp(var(--spacing-32), 5vw, var(--spacing-64));
+  background: var(--color-background);
+}
+section + section { margin-top: 0; }
+section:nth-of-type(even) { background: var(--color-surface); }
+section > .shell > :last-child { margin-bottom: 0; }
+.home-work .project-card { background: var(--color-background); }
+
 .home-work{max-width:none}
-.home-work>.section-intro{max-width:65ch}
+.home-work .section-intro{max-width:65ch}
 .case-study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.75rem}
 .project-card{background:#f0f5fa;padding:1.5rem;border:0;border-radius:0;min-height:100%}
 
