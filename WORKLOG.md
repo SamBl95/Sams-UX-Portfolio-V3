@@ -125,3 +125,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 
 ## 9 December 2026 — About and CV background rhythm
 - Wrapped each of the five sections on About and CV in the shared shell; added a shared full-width editorial layout with white/mist alternation and 32–64px responsive section padding, matching the homepage. Preserved copy, work history, links, CV download, photo and credential badge. Development only; visual verification pending.
+
+- About page: added four semantic H3 subheadings to the How I got here narrative, using existing typography and spacing tokens. Original paragraphs, section backgrounds and links preserved. Development only; visual verification pending.
