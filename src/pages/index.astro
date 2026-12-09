@@ -2,14 +2,14 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActionLink from "../components/ActionLink.astro";
 import { projects } from "../data/projects.js";
-const homeSummaries = [
-  "What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.",
-  "Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.",
-  "Santander's internal knowledge base had thousands of articles, but colleagues were struggling to find what they needed. We tackled the search problems and improved accuracy by 35%.",
-  "Joining a team where user-centred design was still finding its feet, and helping make research and design a more regular part of how decisions were made.",
-  "Increasing feedback submissions by 30% in three weeks, without additional development cost.",
-  "Halving homepage load times and saving colleagues 97 hours a month."
-];
+const homeSummaries = {
+  "fraud-reporting": "What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.",
+  "capita": "Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.",
+  "i-exchange": "Santander's internal knowledge base had thousands of articles, but colleagues were struggling to find what they needed. We tackled the search problems and improved accuracy by 35%.",
+  "matalan": "Joining a team where user-centred design was still finding its feet, and helping make research and design a more regular part of how decisions were made.",
+  "cassi": "Increasing feedback submissions by 30% in three weeks, without additional development cost.",
+  "community": "Halving homepage load times and saving colleagues 97 hours a month."
+};
 ---
 <BaseLayout title="Services by Sam | Sam Blake, service designer" home={true}>
 <section class="intro" aria-labelledby="intro-title">
@@ -33,8 +33,8 @@ const homeSummaries = [
 <h2 id="work-title">Things I've helped change</h2>
 <p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
 <div class="case-study-grid">
-{projects.map((project, index) => (
-<article class="project-card"><p class="project-meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a href={project.href}>{project.title}</a></h3><p>{homeSummaries[index]}</p></article>
+{projects.map((project) => (
+<article class="project-card"><p class="project-meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a href={project.href}>{project.title}</a></h3><p>{homeSummaries[project.slug]}</p></article>
 ))}
 </div>
 </section>
