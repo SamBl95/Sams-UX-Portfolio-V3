@@ -62,3 +62,9 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Removed the six unused legacy `--space-1` through `--space-6` aliases from `src/styles/tokens.css`; retained the complete `--spacing-4` through `--spacing-96` scale because the design-system page demonstrates all twelve sizes.
 - Reformatted the token definitions into colour, typography and spacing sections. Existing values and references are unchanged. Commit: `3b23e67`.
 - No manual deployment. Build and browser verification remain outstanding; Vercel reported a daily deployment limit during the preceding attempt.
+
+## 9 December 2026 — future dark-theme token mode
+- Added semantic colour-role aliases in `src/styles/tokens.css` for text, muted text, background, surface, borders, links, accent, focus and on-accent text. The default aliases resolve to existing light-theme values.
+- Added an explicit `:root[data-theme="dark"]` override with proposed dark palette values. Commit: `0f9f88a`.
+- **Scaffolding only:** the website remains light, no theme switcher or automatic OS preference handling was added, and existing components still rely on legacy colour tokens or hardcoded colours. Dark mode must not be enabled until those are migrated and contrast, images, focus and layout are checked.
+- No manual deployment; build and visual verification outstanding.
