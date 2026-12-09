@@ -23,3 +23,13 @@ test('feedback submits role and handles success and failure (mocked API)',async(
  await page.unroute('**/api/feedback');await page.route('**/api/feedback',r=>r.fulfill({status:503}));await page.getByRole('radio',{name:'Other',exact:true}).check();await page.getByRole('radio',{name:'Yes',exact:true}).nth(0).check();await page.getByRole('radio',{name:'Yes',exact:true}).nth(1).check();await page.getByRole('button',{name:'Send feedback'}).click();await expect(page.getByRole('status')).toContainText('could not be saved');await expect(page.getByRole('radio',{name:'Other',exact:true})).toBeChecked();
 });
 test('case evidence keyboard dialog',async({page})=>{await page.goto('/case-studies/i-exchange/');const button=page.getByRole('button',{name:/Enlarge image/}).first();await button.focus();await page.keyboard.press('Enter');await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).not.toBeVisible();await expect(button).toBeFocused();});
+
+for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','community']) test(slug+' related case studies footer',async({page})=>{
+ await page.goto('/case-studies/'+slug+'/');
+ const related=page.getByRole('region',{name:'More case studies'});
+ await expect(related).toBeVisible();
+ await expect(related.locator('.next-work__card')).toHaveCount(3);
+ expect(await related.locator('.next-work__card a').evaluateAll(links=>links.map(a=>a.getAttribute('href').replace(/\\/$/,'')))).not.toContain('/case-studies/'+slug);
+ await expect(page.locator('main > section').last()).toHaveClass('next-work');
+ await expect(page.locator('.case-study a[href="/#work"]')).toHaveCount(1);
+});
