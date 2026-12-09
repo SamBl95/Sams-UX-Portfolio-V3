@@ -15,31 +15,13 @@ import ActionLink from "../components/ActionLink.astro";
 <section id="work" aria-labelledby="work-title" class="home-work">
 <h2 id="work-title">Things I've helped change</h2>
 <p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
-<div class="featured-projects">
-<article class="featured-project">
-<p class="project-meta">Santander UK <span aria-hidden="true">·</span> 6 min read</p>
-<h3><a href="/case-studies/fraud-reporting">Simplifying fraud and scam reporting</a></h3>
-<p>What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.</p>
-
-</article>
-<article class="featured-project">
-<p class="project-meta">Capita <span aria-hidden="true">·</span> 3 min read</p>
-<h3><a href="/case-studies/capita">Supporting GDS assessment and improving a government service</a></h3>
-<p>Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.</p>
-
-</article>
-<article class="featured-project">
-<p class="project-meta">Santander UK <span aria-hidden="true">·</span> 19 min read</p>
-<h3><a href="/case-studies/i-exchange">i-Exchange knowledge base overhaul</a></h3>
-<p>Improving search accuracy by 35% across a knowledge base handling around 5 million searches each year.</p>
-
-</article>
-</div>
-<h3 class="more-work-heading">More of my work</h3>
-<div class="more-projects">
-<article><p class="project-meta">Matalan <span aria-hidden="true">·</span> 7 min read</p><h4><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h4><p>Introducing research, shared design tools and clearer ways of working.</p></article>
-<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 10 min read</p><h4><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h4><p>Increasing feedback submissions by 30% in three weeks, without additional development cost.</p></article>
-<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 14 min read</p><h4><a href="/case-studies/community">Community support forum redesign</a></h4><p>Halving homepage load times and saving colleagues 97 hours a month.</p></article>
+<div class="case-study-grid">
+<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 6 min read</p><h3><a href="/case-studies/fraud-reporting">Simplifying fraud and scam reporting</a></h3><p>What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.</p></article>
+<article class="project-card"><p class="project-meta">Capita <span aria-hidden="true">·</span> 3 min read</p><h3><a href="/case-studies/capita">Supporting GDS assessment and improving a government service</a></h3><p>Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.</p></article>
+<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 19 min read</p><h3><a href="/case-studies/i-exchange">i-Exchange knowledge base overhaul</a></h3><p>Improving search accuracy by 35% across a knowledge base handling around 5 million searches each year.</p></article>
+<article class="project-card"><p class="project-meta">Matalan <span aria-hidden="true">·</span> 7 min read</p><h3><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h3><p>Introducing research, shared design tools and clearer ways of working.</p></article>
+<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 10 min read</p><h3><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h3><p>Increasing feedback submissions by 30% in three weeks, without additional development cost.</p></article>
+<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 14 min read</p><h3><a href="/case-studies/community">Community support forum redesign</a></h3><p>Halving homepage load times and saving colleagues 97 hours a month.</p></article>
 </div>
 </section>
 <section id="about" aria-labelledby="about-title" class="home-about">
@@ -53,20 +35,12 @@ import ActionLink from "../components/ActionLink.astro";
 <style>
 .home-work{max-width:none}
 .home-work>.section-intro{max-width:65ch}
-.featured-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0 36px}
-.featured-project{background:#f0f5fa;border:1px solid #d5e0eb;border-top:5px solid #245d91;padding:24px;display:flex;flex-direction:column;align-items:flex-start}
-.featured-project:first-child{grid-column:1/-1;background:#e7f0f8}
-.project-meta{font-size:.875rem;font-weight:650;color:#44576b;line-height:1.5;margin:0 0 10px}
-.featured-project h3{font-size:clamp(23px,3vw,30px);margin:0 0 12px}
-.featured-project h3 a,.more-projects h4 a{color:var(--link)}
-.featured-project>p:not(.project-meta){margin:0 0 18px}
-
-.more-work-heading{font-size:clamp(24px,3vw,29px);margin:0 0 16px}
-.more-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.more-projects article{border-top:3px solid var(--line);padding-top:15px}
-.more-projects h4{font-size:1.16rem;line-height:1.3;margin:0 0 10px}
-.more-projects article>p:last-child{font-size:.95rem;margin-bottom:0}
+.case-study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.75rem}
+.project-card{background:#f0f5fa;border:1px solid #d5e0eb;border-top:5px solid #245d91;padding:1.5rem;min-width:0}
+.project-meta{font-size:.875rem;font-weight:600;color:#44576b;line-height:1.5;margin:0 0 .75rem}
+.project-card h3{font-size:clamp(1.3rem,2.2vw,1.6rem);margin:0 0 .75rem}
+.project-card h3 a{color:var(--link)}
+.project-card>p:last-child{margin-bottom:0}
 .home-about{max-width:720px}
-@media(max-width:700px){.featured-projects,.more-projects{grid-template-columns:1fr}.featured-project:first-child{grid-column:auto}.featured-project{padding:20px}.more-projects{gap:20px}}
+@media(max-width:700px){.case-study-grid{grid-template-columns:1fr}.project-card{padding:1.25rem}}
 </style>
-<!-- Vercel deployment sync retry: AI copy cleanup -->
