@@ -29,3 +29,22 @@
   max-width: 760px;
   margin-inline: 0;
 }
+
+/* Large desktop: wider canvas and evidence, without excessively long text lines. */
+@media (min-width: 1500px) {
+  .shell { width: min(1160px, calc(100% - 128px)); }
+  .case-study > .cs-phase > .container,
+  .case-study > .cs-retro > .container {
+    max-width: 1080px;
+  }
+  .case-study > .cs-phase .cs-phase__body,
+  .case-study > .cs-retro .cs-retro__body,
+  .case-study .story-inner,
+  .case-study .cs-hero {
+    max-width: 860px;
+  }
+  .case-study .cs-phase__body > p,
+  .case-study .story-inner > p { max-width: 72ch; }
+  .case-study .cs-two-col--evidence-below .cs-two-col__content { max-width: 860px; }
+  .fraud-case .confidentiality-note { max-width: 860px; }
+}
