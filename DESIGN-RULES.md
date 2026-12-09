@@ -25,8 +25,8 @@ Compare all six case studies on mobile and desktop for backgrounds, heading size
 ## About and CV
 - Use the same full-width white/mist alternating section bands as the homepage, starting with white. Keep content inside the shared responsive shell. Section padding uses 32–64px tokens with no inter-section margin. Existing content and local evidence/credential presentation remain intact.
 
-- Every case study ends with the shared More case studies component (three other projects and a link to all work), after the contact/feedback prompt. Do not add a separate return-to-work chapter or standalone trailing link; the hero already provides one. The shared layout must recognise case-study routes in both production and prefixed development previews.
+- Every case study ends with compact previous/next text links, the shared More case studies component (three other projects and a link to all work), then the contact/feedback prompt immediately before the footer. Do not add a separate return-to-work chapter or standalone trailing link; the hero already provides one. The shared layout must recognise case-study routes in both production and prefixed development previews.
 
-- Case studies provide accessible previous/next links in shared work order, before contact and recommendations. Horizontal touch swipes are an optional enhancement: ignore vertical/short gestures, screen edges, zoom, multi-touch, interactive evidence and text selection; wrap from the last study to the first and vice versa, without preventing browser scrolling.
+- Case studies provide accessible previous/next text links in shared work order, without cards or a position counter, before recommendations and contact. Horizontal touch swipes are an optional enhancement: ignore vertical/short gestures, screen edges, zoom, multi-touch, interactive evidence and text selection; wrap from the last study to the first and vice versa, without preventing browser scrolling.
 
 - Display the discreet 12px muted “Swipe for next” hint at the top right of the hero, alongside the back link, on touch-capable mobile widths below 768px only. Keep it non-interactive and avoid repeating it in the footer.

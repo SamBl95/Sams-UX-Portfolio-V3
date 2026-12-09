@@ -30,7 +30,8 @@ for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','co
  await expect(related).toBeVisible();
  await expect(related.locator('.next-work__card')).toHaveCount(3);
  expect(await related.locator('.next-work__card a').evaluateAll(links=>links.map(a=>a.getAttribute('href').replace(/\\/$/,'')))).not.toContain('/case-studies/'+slug);
- await expect(page.locator('main > section').last()).toHaveClass('next-work');
+ await expect(page.locator('main > section').last()).toHaveClass('case-next-action');
+ await expect(page.locator('.next-work + .case-next-action')).toHaveCount(1);
  await expect(page.locator('.case-study a[href="/#work"]')).toHaveCount(1);
 });
 

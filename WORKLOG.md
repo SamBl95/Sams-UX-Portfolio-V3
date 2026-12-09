@@ -172,3 +172,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Reduced the mobile swipe hint to muted 12px “Swipe for next” text, aligned at the top right alongside the back link; no additional row or icon. Development only; visual verification pending.
 
 - Refined mobile case-study introductions across all six pages: generous separation between navigation, title, lead, and paired organisation/role metadata, 44px back-link target, and more space before and within the summary band. Kept desktop layout, existing content order, swipe hint and visual tokens. Development only; rendered verification pending.
+
+- Simplified case study endings across all six pages: removed position counter and bulky previous/next cards in favour of compact accessible text links, removed extra navigation/recommendation spacing, moved More case studies above the contact/feedback prompt. Circular swipe behavior retained. Updated regression assertions and design rules. Development only; rendered verification pending.

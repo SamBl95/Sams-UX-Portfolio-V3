@@ -6,10 +6,9 @@ const previous = index >= 0 && projects.length > 1 ? projects[(index - 1 + proje
 const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects.length] : null;
 ---
 {index >= 0 && <nav class="case-pagination" aria-label="Case study navigation">
-  <p class="case-pagination__position">Case study {index + 1} of {projects.length}</p>
   <div class="case-pagination__links">
-    {previous && <a rel="prev" href={previous.href}><span>← Previous case study</span><strong>{previous.title}</strong></a>}
-    {next && <a rel="next" href={next.href}><span>Next case study →</span><strong>{next.title}</strong></a>}
+    {previous && <a rel="prev" href={previous.href}><span>← Previous case study</span></a>}
+    {next && <a rel="next" href={next.href}><span>Next case study →</span></a>}
   </div>
 </nav>}
 <script is:inline>
@@ -54,11 +53,10 @@ const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects
 })();
 </script>
 <style>
-.case-pagination{display:block;margin-block:var(--spacing-32);font-size:var(--type-16)}
-.case-pagination__position{color:var(--color-text-muted);margin:0 0 var(--spacing-12)}
+.case-pagination{display:block;margin:0 0 var(--spacing-32);font-size:var(--type-16)}
 .case-pagination__links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-16)}
-.case-pagination__links a{display:flex;flex-direction:column;gap:var(--spacing-4);padding:var(--spacing-12);background:var(--color-surface);border:0;min-height:44px;text-decoration:underline;overflow-wrap:anywhere}
-.case-pagination__links a[rel="next"]{grid-column:2}
+.case-pagination__links a{display:flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--color-link);overflow-wrap:anywhere}
+.case-pagination__links a[rel="next"]{grid-column:2;justify-content:flex-end;text-align:right}
 .case-pagination__links a:focus-visible{background:var(--focus);color:var(--ink)}
-@media(max-width:480px){.case-pagination__links{grid-template-columns:1fr}.case-pagination__links a[rel="next"]{grid-column:1}}
+
 </style>
