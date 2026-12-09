@@ -19,4 +19,11 @@ const {title,organisation,role,intro,details=[]}=Astro.props;
 .cs-hero__top p{margin:0}
 .cs-swipe-hint{display:none;color:var(--color-text-muted);font-size:var(--type-12);font-weight:400;text-align:right;margin-left:auto}
 @media(max-width:767px) and (any-pointer:coarse){.cs-swipe-hint{display:block}}
+@media(max-width:767px){
+  .cs-hero__top{margin-bottom:var(--spacing-32)}
+  .cs-hero__top p{font-size:var(--type-16)}
+  .cs-hero__top a{display:inline-flex;align-items:center;min-height:44px}
+  .cs-hero__inner .overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-20) var(--spacing-24)}
+  .overview dd{overflow-wrap:anywhere}
+}
 </style>
