@@ -78,3 +78,8 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Updated the i-Exchange hero to foreground Sam's first-hand experience as a fraud colleague, his pitch to the Product Owner and the 12-month redesign; changed the displayed role to UX Designer / Business Analyst, matching the documented role in the case study.
 - Kept the two existing outcome statements (35% search accuracy, 200+ colleague hours monthly), and removed the now-repeated 'How did I get involved?' paragraph from the first section while retaining its context images and explanation of the knowledge base.
 - Commit: `80e78a7`. Not manually deployed; build and browser checks remain outstanding.
+
+## 9 December 2026 — related case-study navigation grid
+- Replaced the horizontal scroll-snap carousel in `src/components/MoreCaseStudies.astro` with a responsive grid (three columns wide, two at intermediate widths, one on mobile).
+- Show three suggestions rather than all five remaining projects; prioritise the same sector using existing shared project metadata, preserving original project order for ties. Retained existing card copy and the shared card styling. Updated the 'See all six case studies' link to the dedicated `/work` index.
+- Commit: `cf439ab`. Not manually deployed; build, browser and keyboard checks outstanding. Relatedness by sector is a simple heuristic and can be editorially curated later.
