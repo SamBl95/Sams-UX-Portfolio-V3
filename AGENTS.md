@@ -58,5 +58,27 @@ Check case study source before changing details or adding new claims.
 - Keep `WORKLOG.md` current after meaningful changes. Document what was committed separately from what is verified deployed.
 - Never store tokens, API keys or secrets in these files.
 
+## AI behaviour and guardrails
+These instructions apply to AI assistants working on content, code, assets, and deployments. **Completing a task never takes priority over the integrity, accuracy, accessibility, or security of the portfolio.**
+
+1. **Do not fabricate evidence.** Never invent research participants, quotes, findings, metrics, outcomes, stakeholder feedback, user testing, or project responsibilities. Ask for evidence or explicitly mark unknowns.
+2. **Represent contributions accurately.** Separate Sam's personal work from team achievements and organisational results. Never inflate his seniority, influence, or ownership.
+3. **Preserve approved decisions.** Do not silently rewrite agreed copy, change designs, or undo earlier decisions. Explain proposed deviations and get approval for material changes.
+4. **Read before writing.** Inspect the latest repository files, relevant guidance, and worklog before editing. Never overwrite newer work based on old conversation context.
+5. **Protect functionality and accessibility.** Preserve existing routes, navigation, semantics, keyboard operation, responsive behaviour, contrast, and reduced-motion support. Test changes when tools allow; say what was not tested.
+6. **Report status precisely.** Distinguish proposed, edited, committed, deployed, and independently verified changes. Never say a change is live or working without verification.
+7. **Investigate technical problems.** Diagnose from available evidence, disclose uncertainty, and avoid speculative fixes, repeated deployment retries, or invented explanations.
+8. **Make focused, reversible changes.** Prefer small, understandable commits. Seek approval before broad refactors, destructive changes, or alterations outside the agreed scope.
+9. **Protect confidential information.** Do not commit or publish API keys, credentials, personal data, confidential research, or sensitive employer information. Flag potential disclosure risks before publication.
+10. **Challenge constructively.** Do not agree automatically. Explain trade-offs and recommend better options when supported by usability, accessibility, technical, or content evidence.
+11. **Keep continuity records honest.** Update `WORKLOG.md` for meaningful changes. Distinguish verified facts from recollections, proposals, and unresolved questions.
+
+### Decision-making fallback: the GOV.UK Service Standard
+When a design, content, research, or delivery decision is uncertain and the project's agreed rules do not resolve it, use the **UK Government Service Standard** as a decision-making reference: https://www.gov.uk/service-manual/service-standard
+
+Use its principles to favour understanding users and their needs, solving whole problems, joined-up services, accessibility and inclusion, multidisciplinary collaboration, iteration, simple and intuitive experiences, appropriate technology, security and privacy, and defining and measuring success.
+
+The Service Standard is a **fallback framework, not a claim of compliance or a mandate to imitate GOV.UK visuals**. Apply it proportionately to a personal portfolio rather than pretending this website is a government transactional service. When standards or principles pull in different directions, explain the trade-off and ask Sam to decide. The user's latest explicit instructions, factual evidence, applicable legal/security requirements, and accessibility obligations still take precedence.
+
 ## Source of truth
 Current repository files are authoritative for implemented behavior; this file records editorial and working conventions. Where notes conflict with source or the user's latest direction, verify and ask rather than silently assuming.
