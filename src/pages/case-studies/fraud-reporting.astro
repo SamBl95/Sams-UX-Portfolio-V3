@@ -14,6 +14,8 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     details={[]}
   />
 
+  <aside class="confidentiality-note" aria-label="Confidentiality note"><p><strong>A note on confidentiality:</strong> Due to the sensitive nature of fraud reporting, some details of the process and the changes made have been omitted from this case study.</p></aside>
+
   <section class="story-section" aria-labelledby="origin"><div class="story-inner">
     <h2 id="origin">A problem I had wanted to solve for years</h2>
     <p>Before becoming a Business Analyst at Santander, I worked in its fraud contact centre. I knew first-hand how difficult the reporting guidance could be to use while helping customers through stressful situations.</p>
@@ -135,4 +137,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .fraud-case .unified-processes{display:grid;gap:16px}
 .fraud-case .unified-processes span{height:78px;border:3px solid var(--accent);background:var(--surface)}
 @media(max-width:600px){.fraud-case .visual-comparison{grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);gap:.5rem}.fraud-case .process-cluster{gap:4px}.fraud-case .process-cluster span{border-width:1px}.fraud-case .unified-processes span{height:52px;border-width:2px}}
+.fraud-case .confidentiality-note{max-width:760px;margin:0 auto 2rem;padding:1rem 1.25rem;border-left:4px solid var(--accent);background:var(--surface)}
+.fraud-case .confidentiality-note p{margin:0;line-height:1.55}
 </style>
