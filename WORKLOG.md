@@ -111,3 +111,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Refined logo optical sizing from Sam's Pixel 11 Pro screenshot: reduced dominant Capita and wide wordmarks, enlarged NUX and Rentokil relative to the other marks, and tightened mobile slots from 64px to 48px and gaps from 24px to 12px. Retained the single centered mobile column and five-column desktop row. Preview verification pending.
 
 - Further logo sizing iteration: measured visible dark artwork in the supplied 688px-wide mobile screenshot (Capita 240×80, Santander 278×48, Matalan 266×34, Rentokil 161×68, NUX 133×68 image pixels). Increased logo bounds with larger allowances for padded Rentokil and NUX; kept centered mobile stack and single desktop row. Screenshot depicts the earlier 19:17 layout, so new rendering remains to be checked. Development only.
+
+- Mobile spacing iteration from 19:23 screenshot: replaced uniform row gap with mark-specific slot heights and spacing adjustments to reduce excessive gaps between wordmarks and open the tight gap between Rentokil and NUX. Desktop unchanged; visual verification pending.

@@ -115,8 +115,19 @@ section > .shell > :last-child { margin-bottom: 0; }
 .home-logos__item--rentokil img{max-width:220px}
 .home-logos__item--nux img{max-width:250px}
 @media(max-width:700px){
-  .home-logos__list{grid-template-columns:minmax(0,1fr);gap:var(--spacing-8);margin-top:var(--spacing-24)}
-  .home-logos__item{width:250px;max-width:100%;height:76px}
+  .home-logos__list{grid-template-columns:minmax(0,1fr);gap:0;margin-top:var(--spacing-24)}
+  .home-logos__item{width:250px;max-width:100%;height:auto;padding-block:0}
+  /* Match the rendered artwork heights plus a consistent 24px optical gap.
+     Wordmarks have more transparent vertical padding than the stacked marks. */
+  .home-logos__item--capita{height:78px}
+  .home-logos__item--santander{height:72px}
+  .home-logos__item--matalan{height:64px}
+  .home-logos__item--rentokil{height:76px}
+  .home-logos__item--nux{height:76px}
+  .home-logos__item--capita{margin-bottom:0}
+  .home-logos__item--santander{margin-bottom:-8px}
+  .home-logos__item--matalan{margin-bottom:4px}
+  .home-logos__item--rentokil{margin-bottom:12px}
 }
 .home-testimonials__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
 .testimonial{margin:0;padding:1.5rem;display:flex;flex-direction:column;gap:1.5rem;background:#f0f5fa;border:0;border-radius:0}
