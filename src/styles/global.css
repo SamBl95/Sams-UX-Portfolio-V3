@@ -145,3 +145,34 @@
 @media (max-width: 700px) {
   .case-study.case-study img { max-width: 100%; }
 }
+
+/* Editorial rhythm: sections are distinguished by headings and spacing, not
+   a rule and a shaded panel at every transition. */
+.case-study.case-study > .cs-phase,
+.case-study.case-study > .cs-retro,
+.case-study.case-study > .story-section,
+.case-study.case-study > section:not(.cs-hero) {
+  border-top: 0;
+  box-shadow: none;
+  background: transparent;
+  clip-path: none;
+}
+.case-study.case-study > .cs-phase:nth-of-type(even),
+.case-study.case-study > .cs-phase:nth-of-type(odd),
+.case-study.case-study > .story-section:nth-of-type(even),
+.case-study.case-study > .story-section:nth-of-type(odd) {
+  background: transparent;
+  box-shadow: none;
+}
+.case-study.case-study > .cs-phase + .cs-phase,
+.case-study.case-study > .story-section + .story-section {
+  margin-top: clamp(1rem, 2vw, 2rem);
+}
+.case-study.case-study blockquote,
+.case-study.case-study .cs-emphasis,
+.case-study.case-study .cs-emphasis--evidence,
+.case-study.case-study .annotation,
+.case-study.case-study .aside {
+  border-left: 0;
+  padding-left: 0;
+}
