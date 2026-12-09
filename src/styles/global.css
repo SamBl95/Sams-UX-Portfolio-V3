@@ -10,3 +10,10 @@
 .case-study figure,.case-study .comparison-gallery{max-width:100%}
 .case-study img{max-width:100%;height:auto}
 @media(min-width:1000px){.case-study .cs-phase > .container,.case-study .cs-retro > .container{max-width:760px}}
+
+/* Shared case-study card details; layouts remain specific to each context. */
+:root{--case-card-border:#d5e0eb;--case-card-background:#f0f5fa}
+.case-card{border:1px solid var(--case-card-border);min-width:0}
+.case-card__meta{font-size:.875rem;font-weight:600;color:#44576b;line-height:1.5;margin:0 0 .75rem}
+.case-card__title-link{color:var(--link);text-underline-offset:3px}
+.case-card__title-link:focus-visible{outline:3px solid var(--ink);outline-offset:3px;background:var(--focus);color:var(--ink)}
