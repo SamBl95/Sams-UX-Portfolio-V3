@@ -11,6 +11,19 @@
   --hover: #19466e;
   --brand-accent: #a9d0f4;
 
+  /* Semantic colour roles: use these for new components.
+     Existing legacy colour tokens remain unchanged until migrated. */
+  --color-text: var(--ink);
+  --color-text-muted: var(--muted);
+  --color-background: var(--canvas);
+  --color-surface: var(--surface);
+  --color-border: var(--line);
+  --color-link: var(--link);
+  --color-accent: var(--accent);
+  --color-link-hover: var(--hover);
+  --color-focus: var(--focus);
+  --color-on-accent: #ffffff;
+
   /* Typography */
   --font: Arial,Helvetica,sans-serif;
   --type-12: 0.75rem;
@@ -34,4 +47,20 @@
   --spacing-64: 4rem;
   --spacing-80: 5rem;
   --spacing-96: 6rem;
+}
+
+/* Explicit opt-in theme mode. No automatic switching or toggle yet.
+   Set data-theme="dark" on <html> once all components are theme-ready. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-text: #eef4fa;
+  --color-text-muted: #b8c9d9;
+  --color-background: #101c2a;
+  --color-surface: #1b2d40;
+  --color-border: #60758a;
+  --color-link: #9bcfff;
+  --color-accent: #9bcfff;
+  --color-link-hover: #c8e6ff;
+  --color-focus: #ffdd75;
+  --color-on-accent: #101c2a;
 }
