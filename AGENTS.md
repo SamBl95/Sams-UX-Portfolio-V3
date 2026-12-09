@@ -35,7 +35,7 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 
 ## Case studies and supported claims
 - Santander fraud/scam reporting: consolidated 18 processes into two clearer reporting journeys.
-- Capita: supported GDS assessment preparation and improvements to a live government service.
+- Capita: supported GDS assessment preparation, established shared blueprinting standards and independently identified improvements handed to the lead designer for implementation; do not attribute implementation to Sam.
 - Santander i-Exchange: 35% search accuracy improvement; knowledge base handling approximately 5 million annual searches.
 - Matalan: introducing research, shared design tools and more user-centred ways of working.
 - Santander Cassi: 30% increase in feedback submissions in three weeks.

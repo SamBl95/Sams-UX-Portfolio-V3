@@ -180,3 +180,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Shortened the shared recommendations link to “View all”, retaining descriptive accessible name and existing destination. Development only.
 
 - Moved the shared More case studies “View all” link into its heading row, right-aligned to the content edge. Development only; visual verification pending.
+
+- Corrected Capita attribution following owner clarification: Sam independently identified issues and shared recommendations with the lead designer, who handled prioritisation and implementation. Removed claims of personal implementation; retained team assessment evidence and blueprinting contributions. Development only; rendered verification pending.
