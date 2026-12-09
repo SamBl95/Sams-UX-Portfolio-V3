@@ -60,6 +60,17 @@
 .case-card__title-link { color: var(--link); text-underline-offset: 3px; }
 .case-card__title-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; background: var(--focus); color: var(--ink); }
 
+/* The shell is the width authority at every breakpoint. */
+.case-study.case-study > .cs-phase > .container,
+.case-study.case-study > .cs-retro > .container,
+.case-study.case-study > .story-section > .story-inner,
+.case-study.case-study > .cs-hero,
+.case-study.case-study > .cs-hero > .cs-hero__inner,
+.case-study.case-study > .confidentiality-note {
+  width: 100%;
+  max-width: 100%;
+}
+
 /* The only large-screen page width breakpoint. */
 @media (min-width: 1500px) {
   .shell { width: min(1160px, calc(100% - 128px)); }
