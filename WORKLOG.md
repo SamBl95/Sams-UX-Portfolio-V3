@@ -97,3 +97,7 @@ Check live repository files before editing. Record meaningful decisions, commits
 - QA of development commit `537eddc`: production-style build passed (13 routes); Chromium Playwright checks at 375, 768, 1440 and 1600px (52 page checks), no detected horizontal page overflow, broken images or JS exceptions; internal link/anchor checks and i-Exchange image zoom/Escape passed.
 - Outstanding: Community team-grid list semantics (axe), dependency advisories (1 critical, 6 high, 1 low), manual visual review, keyboard and feedback submission checks, other browsers, performance and reusable regression suite.
 - Restored the previously approved homepage lead verbatim from `07d46817`; kept the remaining intro paragraphs, CTA and current layout unchanged. Development only; retest outstanding.
+
+## 9 December 2026 — Community accessibility correction
+- Added `role="listitem"` to the three research team cards within the existing named ARIA list, addressing the axe aria-required-children finding. No styling or content changes.
+- Development branch only; browser accessibility retest outstanding.
