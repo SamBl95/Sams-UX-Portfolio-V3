@@ -33,7 +33,7 @@ jobs:
                   continue
               text = path.read_text()
               # Astro already prefixes generated assets; only rewrite unprefixed paths.
-              negative = r'(?!/|Sams-UX-Portfolio-V3(?:/|["\\']))'
+              negative = r'(?!/|Sams-UX-Portfolio-V3(?:/|$))'
               text = re.sub(r'((?:href|src|action|poster)=["\'])/' + negative, lambda m: m.group(1) + prefix + '/', text)
               text = re.sub(r'url\((["\']?)/' + negative, lambda m: 'url(' + m.group(1) + prefix + '/', text)
               path.write_text(text)
