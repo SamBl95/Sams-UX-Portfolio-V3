@@ -58,3 +58,6 @@
   .case-study .cs-two-col--evidence-below .cs-two-col__content { max-width: 860px; }
   .fraud-case .confidentiality-note { max-width: 860px; }
 }
+
+/* Case-study paragraphs follow their parent reading/evidence column, not the global 66ch cap. */
+.case-study p { max-width: none; }
