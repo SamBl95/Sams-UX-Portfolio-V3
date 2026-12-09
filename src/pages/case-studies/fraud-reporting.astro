@@ -89,9 +89,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <style>
 .fraud-case{width:100%;max-width:none}
 .fraud-case .story-section{max-width:none;margin:0;padding:clamp(2rem,5vw,3.5rem) 0;border:0;position:relative}
-.fraud-case .story-section:nth-of-type(even){background:var(--surface)}
-.fraud-case .story-section:nth-of-type(odd){background:var(--canvas)}
+.fraud-case .story-section:nth-of-type(even){background:var(--canvas)}
+.fraud-case .story-section:nth-of-type(odd){background:var(--surface)}
 .fraud-case .story-section::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:inherit;z-index:0;pointer-events:none}
+.fraud-case .cs-hero{padding-bottom:clamp(2.25rem,5vw,3.5rem)}
+.fraud-case .cs-hero .outcomes{margin-bottom:0}
+.fraud-case .cs-hero .outcomes li:last-child{margin-bottom:0}
 .fraud-case .story-inner{max-width:760px;margin-inline:auto;position:relative;z-index:1}
 .fraud-case .story-inner>p,.fraud-case .story-inner>h2,.fraud-case .story-inner>h3{max-width:68ch}
 
