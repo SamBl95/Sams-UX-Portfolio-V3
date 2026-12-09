@@ -7,7 +7,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   <CaseStudyHero
     title="Simplifying fraud and scam reporting"
     organisation="Santander UK"
-    role="Business Analyst"
+    role="Service Designer"
     sector="Financial services"
     intro="I was asked to make a small update to internal reporting guidance. Having worked on the frontline myself, I knew the bigger problem was how difficult the whole experience had become. I used colleague feedback to make the case for redesigning it."
     outcomes={["Consolidated 18 interconnected knowledge processes into two complete reporting journeys.","Launched following a controlled live pilot, with overwhelmingly positive colleague feedback."]}
@@ -15,7 +15,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   />
 
   <section class="story-section" aria-labelledby="origin"><div class="story-inner">
-    <p class="eyebrow">01 / The opportunity</p>
     <h2 id="origin">A problem I had wanted to solve for years</h2>
     <p>Before becoming a Business Analyst at Santander, I worked in its fraud contact centre. I knew first-hand how difficult the reporting guidance could be to use while helping customers through stressful situations.</p>
     <p>Colleagues had been raising concerns for some time. The guidance was spread across 18 interconnected knowledge processes, with colleagues moving between different articles depending on the situation. This made it difficult to navigate and difficult to maintain when requirements changed. Other experienced colleagues had previously tried to tackle the problem, but the complexity made it hard to resolve.</p>
@@ -25,22 +24,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     <p>Fraud strategy asked me to update a piece of existing operational guidance. I made the change and published it as requested. Then I asked contact centre colleagues a simple question: did they understand what the updated guidance was asking them to do?</p>
     <p>Their feedback showed that the problem went far beyond the latest update. Colleagues were struggling to understand and navigate the wider process.</p>
     <p>That gave me the evidence to challenge the scope of the original request. Adding more information to an already complicated experience would only make it harder to use. I proposed addressing the underlying problem instead.</p>
-    <figure class="story-figure" aria-labelledby="opportunity-caption">
-      <div class="opportunity-flow" role="img" aria-label="A requested guidance update led to colleague feedback, which revealed a wider usability problem and created an opportunity for redesign.">
-        <div><span class="flow-tag">Requested work</span><strong>Update existing guidance</strong></div>
-        <span class="flow-arrow" aria-hidden="true">↓</span>
-        <div><span class="flow-tag">My initiative</span><strong>Ask colleagues whether it made sense</strong></div>
-        <span class="flow-arrow" aria-hidden="true">↓</span>
-        <div class="flow-emphasis"><span class="flow-tag">What we learned</span><strong>The wider experience was the problem</strong></div>
-        <span class="flow-arrow" aria-hidden="true">↓</span>
-        <div><span class="flow-tag">New opportunity</span><strong>Make the case for a wider redesign</strong></div>
-      </div>
-      <figcaption id="opportunity-caption">Retrospective illustration of how a routine request became a broader improvement project. Not an internal Santander artefact.</figcaption>
-    </figure>
+
   </div></section>
 
   <section class="story-section" aria-labelledby="mapping"><div class="story-inner">
-    <p class="eyebrow">02 / Understanding the service</p>
     <h2 id="mapping">Making the complexity visible</h2>
     <p>I worked with a colleague specialising in continuous improvement to map how the existing knowledge articles connected. We looked at where colleagues were directed, where the guidance branched and how those links affected the overall experience.</p>
     <p>It was closer to a frontstage service map than a full service blueprint. At the time, I didn't yet have the service design vocabulary or experience to investigate all the backstage dependencies.</p>
@@ -49,17 +36,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     <h3>The opportunity wasn't to remove requirements</h3>
     <p>Mapping also helped us recognise that much of the fragmentation came from how guidance was organised, not from a need to change the underlying policy. Information that colleagues needed during one interaction was distributed across multiple articles.</p>
     <p>That distinction mattered. I could simplify how people accessed and followed the guidance while keeping the mandatory requirements intact.</p>
-    <figure class="story-figure" aria-labelledby="simplification-caption">
-      <div class="comparison">
-        <div class="comparison-panel"><span class="comparison-label">Before</span><strong class="comparison-number">18</strong><p>Interconnected knowledge processes</p><div class="mini-nodes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><small>Frequent navigation between separate articles</small></div>
-        <div class="comparison-panel comparison-after"><span class="comparison-label">After</span><strong class="comparison-number">2</strong><p>Complete reporting journeys</p><div class="mini-journeys" aria-hidden="true"><span>Journey A</span><span>Journey B</span></div><small>Guidance brought together within each journey</small></div>
-      </div>
-      <figcaption id="simplification-caption">Conceptual comparison of the information structure. Shapes and labels are illustrative only and do not depict Santander's reporting logic, security checks or actual service map.</figcaption>
-    </figure>
+<figure class="story-figure simplification-figure"><div class="visual-comparison" role="img" aria-label="Eighteen separate small blocks are consolidated into two large blocks."><div class="process-cluster"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M8 20L39 40L8 60M8 40H68M56 28L68 40L56 52" stroke="currentColor" stroke-width="3"/></svg><div class="unified-processes"><span></span><span></span></div></div><figcaption>18 interconnected knowledge processes consolidated into two complete reporting journeys.</figcaption></figure>
   </div></section>
 
   <section class="story-section" aria-labelledby="frontline"><div class="story-inner">
-    <p class="eyebrow">03 / Research</p>
     <h2 id="frontline">Learning from colleagues who knew the service best</h2>
     <p>I ran a short workshop and a town hall-style discussion where contact centre colleagues could share their frustrations and ideas. I also visited the contact centre to shadow calls and watch how colleagues used the knowledge base while speaking with customers.</p>
     <p>My own experience gave me useful context, but I didn't want to assume everyone worked the same way I had.</p>
@@ -69,27 +49,24 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   </div></section>
 
   <section class="story-section" aria-labelledby="design"><div class="story-inner">
-    <p class="eyebrow">04 / Designing the improvement</p>
     <h2 id="design">Changing how the guidance worked, not what colleagues were required to do</h2>
     <p>I used what we had learned to restructure the knowledge experience around two complete reporting journeys. Rather than repeatedly sending colleagues into separate articles, the relevant guidance could be followed within the journey they had started.</p>
     <p>I used HTML, CSS and the capabilities of our ServiceNow knowledge base to bring related content together and improve how colleagues moved through it. This was a practical improvement to the delivery of an existing service, not a change to Santander's fraud policy.</p>
     <p>There was one additional approved customer-reassurance measure, informed by observed frontline practice and conversations with colleagues. Beyond that, the required actions were retained and reorganised rather than removed.</p>
     <p>Senior contact centre fraud managers reviewed the work throughout, and fraud strategy approved the changes. That ongoing collaboration was essential: the experience needed to be easier to use without compromising operational or security requirements.</p>
-    <aside class="security-note"><h3>About the examples in this case study</h3><p>I've deliberately left out the order of security controls, operational decision points and internal fraud instructions. The diagrams show the design problem and the information structure, not the actual reporting procedure.</p></aside>
+
   </div></section>
 
   <section class="story-section" aria-labelledby="validation"><div class="story-inner">
-    <p class="eyebrow">05 / Validation</p>
     <h2 id="validation">Testing in a way that protected the live service</h2>
     <p>I first shared a prototype in a private test environment with colleagues who had contributed to the research. They could explore the revised guidance and tell me where it still felt unclear.</p>
     <p>I gathered feedback through one-to-one conversations and group sessions, including live iterations during discussions. Senior fraud managers reviewed content as it evolved, with approval from fraud strategy before changes progressed.</p>
     <p>We then ran a small live pilot with approximately 12 contact centre colleagues. They used the redesigned guidance with real customers, but the original guidance remained available alongside it. If something wasn't working, they could return to the existing version.</p>
     <p>Feedback from the pilot was overwhelmingly positive. Following the testing and approvals, the revised journeys were published for wider use.</p>
-    <figure class="story-figure" aria-labelledby="testing-caption"><ol class="testing-steps"><li><strong>Prototype review</strong><span>Colleagues explore the draft in a private environment</span></li><li><strong>Iterate together</strong><span>One-to-one and group feedback, with fraud specialist review</span></li><li><strong>Controlled live pilot</strong><span>Approximately 12 colleagues, with existing guidance available</span></li><li><strong>Release</strong><span>Approved guidance published for wider use</span></li></ol><figcaption id="testing-caption">Retrospective summary of the validation approach, not an operational workflow.</figcaption></figure>
+
   </div></section>
 
   <section class="story-section" aria-labelledby="results"><div class="story-inner">
-    <p class="eyebrow">06 / Outcomes</p>
     <h2 id="results">A simpler experience, with an important measurement limitation</h2>
     <p>The redesign consolidated 18 interconnected knowledge processes into two complete journeys. Colleagues could work through the relevant guidance without repeatedly leaving one article to find another.</p>
     <p>The response from colleagues was overwhelmingly positive, both during testing and after release. I also monitored feedback through an internal community forum and saw no negative comments about the new experience.</p>
@@ -99,7 +76,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   </div></section>
 
   <section class="story-section" aria-labelledby="reflection"><div class="story-inner">
-    <p class="eyebrow">07 / Reflection</p>
     <h2 id="reflection">I was practising service design before I knew to call it that</h2>
     <p>There's surprisingly little I would change about the core approach. I already had plenty of experience improving knowledge articles. I understood the platform, listened to colleagues, involved the right specialists and tested the changes before launch.</p>
     <p>What I lacked was a broader service design perspective. If I approached the work today, I would look more closely at the backstage processes and use techniques such as ecosystem mapping to understand the dependencies beyond the colleague-facing guidance.</p>
@@ -118,7 +94,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .fraud-case .story-section::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:inherit;z-index:0;pointer-events:none}
 .fraud-case .story-inner{max-width:760px;margin-inline:auto;position:relative;z-index:1}
 .fraud-case .story-inner>p,.fraud-case .story-inner>h2,.fraud-case .story-inner>h3{max-width:68ch}
-.fraud-case .eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
+
 .fraud-case h2{font-size:clamp(1.75rem,3.5vw,2.25rem);margin-bottom:1.4rem}
 .fraud-case h3{font-size:1.3rem;margin:1.75rem 0 .7rem}
 .fraud-case .story-figure{margin:2rem 0 0;padding:clamp(1rem,3vw,1.5rem);background:#fff;border:1px solid var(--line);max-width:100%}
@@ -148,4 +124,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .fraud-case .testing-steps li span{font-size:.9rem}
 .fraud-case .back-link{margin-top:2.5rem}
 @media(max-width:600px){.fraud-case .comparison,.fraud-case .testing-steps{grid-template-columns:1fr}.fraud-case .comparison-panel p{min-height:0}}
+.fraud-case .visual-comparison{display:grid;grid-template-columns:minmax(0,1fr) 65px minmax(0,1fr);gap:1rem;align-items:center;padding:1.5rem 0}
+.fraud-case .process-cluster{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.fraud-case .process-cluster span{aspect-ratio:1.1;border:2px solid var(--line);background:var(--surface)}
+.fraud-case .process-cluster span:nth-child(3n){border-color:var(--accent)}
+.fraud-case .visual-comparison svg{width:100%;color:var(--accent)}
+.fraud-case .unified-processes{display:grid;gap:16px}
+.fraud-case .unified-processes span{height:78px;border:3px solid var(--accent);background:var(--surface)}
+@media(max-width:600px){.fraud-case .visual-comparison{grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);gap:.5rem}.fraud-case .process-cluster{gap:4px}.fraud-case .process-cluster span{border-width:1px}.fraud-case .unified-processes span{height:52px;border-width:2px}}
 </style>
