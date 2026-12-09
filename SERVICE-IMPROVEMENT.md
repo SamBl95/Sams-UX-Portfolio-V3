@@ -24,3 +24,5 @@ Purpose: help recruitment audiences assess Sam's suitability, find relevant evid
 - Added factual privacy information and links; retention period, lawful basis review and deletion procedure still require owner decisions. Not a legal compliance claim.
 - Added lightweight research guide; no participants recruited or results claimed.
 - Analytics dashboard must be checked by owner: available connector does not expose analytics enablement or counts.
+
+- Dependency upgrade and 78 browser checks passed in isolated environment with fonts installed; package versions and repeatable test suite committed. Lockfile transfer remains outstanding, so exact transitive versions may vary. CI checks added; actual CI and Vercel outcomes still to verify. No claim of full accessibility compliance.

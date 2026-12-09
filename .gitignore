@@ -3,3 +3,6 @@ dist/
 .astro/
 .vercel/
 .env*
+
+playwright-report/
+test-results/

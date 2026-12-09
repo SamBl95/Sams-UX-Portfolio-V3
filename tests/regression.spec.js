@@ -1,0 +1,25 @@
+import {test,expect} from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+const routes=['/','/work/','/about/','/cv/','/contact/','/feedback/','/privacy/','/how-this-was-built/','/design-system/',...['fraud-reporting','capita','i-exchange','matalan','cassi','community'].map(x=>'/case-studies/'+x+'/')];
+for(const route of routes){
+ for(const width of [375,768,1440,1600])test(route+' layout '+width,async({page})=>{
+  await page.setViewportSize({width,height:900});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  expect((await page.goto(route)).ok()).toBeTruthy();
+  await page.locator('img').evaluateAll(imgs=>imgs.forEach(i=>i.loading='eager'));
+  await page.waitForFunction(()=>Array.from(document.images).filter(i=>i.getAttribute('src')).every(i=>i.complete));
+  const issues=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,broken:Array.from(document.images).filter(i=>i.getAttribute('src')&&!i.naturalWidth).map(i=>i.src)}));
+  expect(issues).toEqual({overflow:false,broken:[]});expect(errors).toEqual([]);
+ });
+ test(route+' accessibility',async({page})=>{
+  await page.setViewportSize({width:375,height:900});await page.goto(route);
+  const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+  expect(results.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)}))).toEqual([]);
+ });
+}
+test('contact journey',async({page})=>{await page.goto('/');await page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Get in touch'}).press('Enter');await expect(page.getByRole('heading',{name:'Get in touch',exact:true})).toBeVisible();await expect(page.getByRole('link',{name:'Connect with me on LinkedIn'})).toHaveAttribute('href',/linkedin\.com/);});
+test('feedback submits role and handles success and failure (mocked API)',async({page})=>{
+ await page.goto('/feedback/');let payload;await page.route('**/api/feedback',async route=>{payload=route.request().postDataJSON();await route.fulfill({status:201,body:'{"ok":true}',contentType:'application/json'});});
+ await page.getByRole('radio',{name:'Hiring manager',exact:true}).check();await page.getByRole('radio',{name:'Yes',exact:true}).nth(0).check();await page.getByRole('radio',{name:'Yes',exact:true}).nth(1).check();await page.getByRole('button',{name:'Send feedback'}).click();await expect(page.getByRole('status')).toContainText('saved');expect(payload.respondentRole).toBe('hiring-manager');
+ await page.unroute('**/api/feedback');await page.route('**/api/feedback',r=>r.fulfill({status:503}));await page.getByRole('radio',{name:'Other',exact:true}).check();await page.getByRole('radio',{name:'Yes',exact:true}).nth(0).check();await page.getByRole('radio',{name:'Yes',exact:true}).nth(1).check();await page.getByRole('button',{name:'Send feedback'}).click();await expect(page.getByRole('status')).toContainText('could not be saved');await expect(page.getByRole('radio',{name:'Other',exact:true})).toBeChecked();
+});
+test('case evidence keyboard dialog',async({page})=>{await page.goto('/case-studies/i-exchange/');const button=page.getByRole('button',{name:/Enlarge image/}).first();await button.focus();await page.keyboard.press('Enter');await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).not.toBeVisible();await expect(button).toBeFocused();});
