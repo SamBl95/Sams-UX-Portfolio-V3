@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-const routes=['/','/work/','/about/','/cv/','/contact/','/feedback/','/privacy/','/how-this-was-built/','/design-system/',...['fraud-reporting','capita','i-exchange','matalan','cassi','community'].map(x=>'/case-studies/'+x+'/')];
+const routes=['/','/work/','/about/','/cv/','/contact/','/feedback/','/privacy/','/how-this-was-built/','/design-system/',...['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption'].map(x=>'/case-studies/'+x+'/')];
 for(const route of routes){
  for(const width of [375,768,1440,1600])test(route+' layout '+width,async({page})=>{
   await page.setViewportSize({width,height:900});const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -24,12 +24,12 @@ test('feedback submits role and handles success and failure (mocked API)',async(
 });
 test('case evidence keyboard dialog',async({page})=>{await page.goto('/case-studies/i-exchange/');const button=page.getByRole('button',{name:/Enlarge image/}).first();await button.focus();await page.keyboard.press('Enter');await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).not.toBeVisible();await expect(button).toBeFocused();});
 
-for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','community']) test(slug+' related case studies footer',async({page})=>{
+for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption']) test(slug+' related case studies footer',async({page})=>{
  await page.goto('/case-studies/'+slug+'/');
  const related=page.getByRole('region',{name:'More case studies'});
  await expect(related).toBeVisible();
  await expect(related.locator('.next-work__card')).toHaveCount(3);
- expect(await related.locator('.next-work__card a').evaluateAll(links=>links.map(a=>a.getAttribute('href').replace(/\\/$/,'')))).not.toContain('/case-studies/'+slug);
+ expect(await related.locator('.next-work__card a').evaluateAll(links=>links.map(a=>a.getAttribute('href').replace(/\/$/,'')))).not.toContain('/case-studies/'+slug);
  await expect(page.locator('main > section').last()).toHaveClass('case-next-action');
  await expect(page.locator('.next-work + .case-next-action')).toHaveCount(1);
  await expect(page.locator('.case-study a[href="/#work"]')).toHaveCount(1);
@@ -54,8 +54,8 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  await swipe(150,0,10); await expect(page).toHaveURL(/capita/);
  await swipe(-140,10); await expect(page).toHaveURL(/i-exchange/);
  await swipe(140,10); await expect(page).toHaveURL(/capita/);
- await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/community');
- await swipe(140,10);await expect(page).toHaveURL(/community/);
+ await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/digital-adoption');
+ await swipe(140,10);await expect(page).toHaveURL(/digital-adoption/);
  await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-next','/case-studies/fraud-reporting');
  await swipe(-140,10);await expect(page).toHaveURL(/fraud-reporting/);
  await context.close();

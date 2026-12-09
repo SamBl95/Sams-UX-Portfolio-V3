@@ -17,7 +17,7 @@ Read alongside AGENTS.md, DECISIONS.md and /design-system/. The source of colour
 - Shared stylesheet owns editorial formatting; page-level CSS only for specialist evidence layouts. Do not introduce another type scale or separate chapter background rules. Preserve approved copy, metrics, research and artefacts.
 
 ## Verification
-Compare all six case studies on mobile and desktop for backgrounds, heading sizes, spacing, alignment, overflow, image proportions and keyboard access. Record exceptions and testing limits in WORKLOG.md. Update the design-system reference when rules change. Development first; release only after approval.
+Compare all case studies on mobile and desktop for backgrounds, heading sizes, spacing, alignment, overflow, image proportions and keyboard access. Record exceptions and testing limits in WORKLOG.md. Update the design-system reference when rules change. Development first; release only after approval.
 
 ## Editorial hierarchy reference: i-Exchange
 - A heading introduces a meaningful topic, not every thought or a short list label. Use plain body text for transitions and evidence; convert real subsection labels from inline bold into H3. Keep list labels compact and distinct from headings. Preserve actual quotes; do not use blockquote for the author's own analysis or workshop prompts. Use selective emphasis for substantive problem statements or significant evidence. Interactive disclosure controls need clear affordances and focus, not decorative frames. Remove redundant repetition only where the original claim remains supported elsewhere.

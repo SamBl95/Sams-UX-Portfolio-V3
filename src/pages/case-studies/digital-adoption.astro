@@ -1,0 +1,54 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CaseStudyHero from "../../components/CaseStudyHero.astro";
+---
+<BaseLayout title="Encouraging digital adoption without compromising customer choice | Samuel Blake" description="Helping frontline banking colleagues support digital self-service while preserving customer choice.">
+<article class="case-study">
+<CaseStudyHero title="Encouraging digital adoption without compromising customer choice" organisation="Santander UK" role="Service Designer" sector="Financial services" intro="When I was asked how our internal knowledge service could help increase digital adoption, I wanted to understand what was stopping customers from using digital banking before deciding what to change." outcomes={["Updated more than 40 banking processes with digital self-service guidance.","Established a reusable component with clear publication standards."]} />
+<section class="cs-summary" aria-labelledby="cs-summary-heading"><div class="cs-summary__inner container">
+<h2 id="cs-summary-heading">Project summary</h2>
+<p>A senior retail banking manager approached me for support with a wider digital adoption initiative. Research with frontline colleagues revealed gaps in their knowledge of digital self-service options and the advice they could give customers. I introduced a reusable signposting component into our knowledge base, coordinated updates to more than 40 banking processes and launched an internal awareness campaign. Colleagues responded positively, and digital self-service completions increased alongside other bank-wide initiatives. Customers retained the choice to use traditional channels.</p>
+</div></section>
+<section class="cs-phase" aria-labelledby="problem"><div class="container"><h2 id="problem">Understanding what was stopping digital adoption</h2><div class="cs-phase__body">
+<p>I was working on <a href="/case-studies/i-exchange">i-Exchange, Santander's internal knowledge service</a>, when a senior retail banking manager asked how we could help improve digital adoption rates.</p>
+<p>My first question was what customers were telling us about why they didn't want to use digital banking. We didn't have an answer, so I suggested surveying frontline colleagues to understand the objections they encountered when offering digital journeys in branches.</p>
+<p>The survey highlighted a different problem. Many colleagues were themselves unaware of which journeys customers could complete digitally, and didn't know what advice to give when customers needed support. Training on those options was limited.</p>
+<p>Rather than assume the answer was to persuade customers to go digital, I wanted to equip the people who were already supporting them.</p>
+</div></div></section>
+<section class="cs-phase" aria-labelledby="intervention"><div class="container"><h2 id="intervention">Connecting human and digital service channels</h2><div class="cs-phase__body">
+<p>Colleagues already relied on i-Exchange to understand how to complete banking processes. I saw an opportunity to give them relevant digital self-service information at the point they needed it.</p>
+<p>I designed a purple banner at the beginning of eligible knowledge articles, highlighting the availability of a digital journey and linking to a guide that colleagues could share with customers.</p>
+<figure class="adoption-example"><div class="adoption-example__banner"><strong>Digital self-service available</strong><p>Help customers find the guidance they need to complete this journey through digital banking.</p></div><figcaption>Illustrative reconstruction of the signposting concept, not an original Santander artefact.</figcaption></figure>
+<h3>Preserving customer choice</h3>
+<p>The banner was signposting, not a mandatory step or a replacement for existing channels. If a customer preferred to complete a process with a colleague, that option remained available. The aim was to make digital services easier to discover and use, not to force customers into a channel that might not suit their circumstances.</p>
+<h3>Testing the component</h3>
+<p>I created several banner styles and shared them with frontline colleagues and internal stakeholders. I gathered feedback through Community, refined the design and shared the work at Design Council meetings so other teams could benefit from the approach.</p>
+</div></div></section>
+<section class="cs-phase" aria-labelledby="governance"><div class="container"><h2 id="governance">Making the change sustainable</h2><div class="cs-phase__body">
+<p>I added the banner to the available knowledge article component library and documented its use in the component guide. To prevent inconsistent or misleading signposting, I established two conditions for using it:</p>
+<ul class="adoption-rules" role="list"><li>The journey had to be available through online banking, mobile banking or both.</li><li>An accurate, up-to-date customer guide had to be available to support the journey.</li></ul>
+<p>I identified all eligible journeys and scheduled the updates across more than 40 banking processes. The rollout followed the existing change management governance so frontline teams could be briefed correctly.</p>
+<h3>Purple it</h3>
+<p>I initiated the 'Purple it' campaign to raise awareness of the digital adoption scheme, using an i-Exchange homepage banner and Community communications alongside formal frontline briefings. The reusable component and its guidance gave knowledge authors a consistent way to support the initiative.</p>
+</div></div></section>
+<section class="cs-phase" aria-labelledby="outcomes"><div class="container"><h2 id="outcomes">What changed</h2><div class="cs-phase__body">
+<p class="adoption-metric"><strong>40+</strong> banking processes updated with digital self-service guidance.</p>
+<p>Frontline colleagues responded positively, reporting that it was much clearer which journeys could be completed digitally and how they could support customers.</p>
+<p>We also saw an uplift in digital self-service completions, particularly for updating contact details and changing address. However, marketing campaigns and branch initiatives were running at the same time. I was one contributor to the wider digital adoption programme, so I cannot attribute that uplift to my work alone.</p>
+</div></div></section>
+<section class="cs-phase" aria-labelledby="reflection"><div class="container"><h2 id="reflection">Reflection</h2><div class="cs-phase__body">
+<p>What I enjoyed about this project was that the answer didn't require a new digital service. The journeys already existed; we needed to improve the connection between those journeys and the people helping customers access them.</p>
+<p>Research helped us move beyond an assumption about customer behaviour, and a relatively simple intervention became more useful through iteration, governance and a coordinated rollout.</p>
+<p>If I were approaching this today, I would agree measures at the outset to understand whether colleagues were more confident offering appropriate digital journeys, whether customers could complete them successfully and whether customers continued to receive the support they needed through other channels. I'd also look for ways to distinguish the effect of this intervention from the wider adoption programme.</p>
+</div></div></section>
+</article>
+</BaseLayout>
+<style>
+.adoption-example{margin:var(--spacing-24) 0}
+.adoption-example__banner{background:#eee6f7;color:#44256a;padding:var(--spacing-20);border-left:4px solid #68448d}
+.adoption-example__banner p{margin:var(--spacing-8) 0 0}
+.adoption-rules{list-style:disc;padding-left:var(--spacing-24);margin:0 0 var(--spacing-16)}
+.adoption-rules li+li{margin-top:var(--spacing-8)}
+.adoption-metric{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--spacing-8) var(--spacing-16)}
+.adoption-metric strong{font-size:var(--type-40);line-height:1.1}
+</style>

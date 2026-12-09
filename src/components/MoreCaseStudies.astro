@@ -6,7 +6,8 @@ const relatedSummaries = {
   "i-exchange": "Improving search accuracy by 35% across five million annual searches.",
   "matalan": "Helping customer research become part of everyday decisions.",
   "cassi": "Increasing feedback submissions by 30% in three weeks.",
-  "community": "Reducing load times and saving colleagues 97 hours a month."
+  "community": "Reducing load times and saving colleagues 97 hours a month.",
+  "digital-adoption": "Connecting human and digital service channels across more than 40 banking processes."
 };
 const relatedProjects = projects.map(project => ({...project,summary:relatedSummaries[project.slug]}));
 const current = Astro.url.pathname.split("/").filter(Boolean).pop();
