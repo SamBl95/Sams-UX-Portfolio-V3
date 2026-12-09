@@ -31,12 +31,62 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
 </section>
 </BaseLayout>
 <style>
-.work-intro{max-width:760px}.work-list{display:flex;flex-direction:column;gap:2rem;margin:2rem 0 3rem}
-.work-card{border-left:5px solid var(--accent);background:#fff}
-.work-card__content{padding:1.6rem 1.75rem}
-.work-card h2{font-size:clamp(1.35rem,2.5vw,1.85rem);line-height:1.25;margin:0 0 .8rem}
-.work-card__content>p:not(.work-card__meta){margin:.75rem 0;line-height:1.55}
-.work-card__skills{font-size:.9rem;color:#44576b}.work-card__arrow{display:inline-block;white-space:nowrap;margin-left:.15em;transition:transform .15s ease}.work-card h2 a:hover .work-card__arrow{transform:translateX(3px)}@media(prefers-reduced-motion:reduce){.work-card__arrow{transition:none}}
+.work-intro {
+  max-width: 760px;
+}
 
-@media(max-width:700px){.work-card__content{padding:1.25rem}}
+.work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0 3rem;
+}
+
+.work-card {
+  border-left: 5px solid var(--accent);
+  background: #fff;
+}
+
+.work-card__content {
+  padding: 1.6rem 1.75rem;
+}
+
+.work-card h2 {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  line-height: 1.25;
+  margin: 0 0 .8rem;
+}
+
+.work-card__content > p:not(.work-card__meta) {
+  margin: .75rem 0;
+  line-height: 1.55;
+}
+
+.work-card__skills {
+  font-size: .9rem;
+  color: #44576b;
+}
+
+.work-card__arrow {
+  display: inline-block;
+  white-space: nowrap;
+  margin-left: .15em;
+  transition: transform .15s ease;
+}
+
+.work-card h2 a:hover .work-card__arrow {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-card__arrow {
+    transition: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .work-card__content {
+    padding: 1.25rem;
+  }
+}
 </style>
