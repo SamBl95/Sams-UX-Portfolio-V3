@@ -4,14 +4,14 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 ---
 <BaseLayout title="Cassi: AI Chatbot Feedback Redesign | Samuel Blake" description="How I improved feedback submissions for Santander's AI colleague assistant by 30% in three weeks, with no additional development budget.">
 <article class="case-study">
-<CaseStudyHero title="Cassi: AI chatbot feedback redesign" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"Three weeks, zero budget and a graphic design competition later, I improved feedback form submissions by 30% on an AI colleague assistant."} outcomes={["Increased feedback submissions by 30% within three weeks, at no additional development cost.","Improved the completeness of audience selection for guard railed responses."]} details={[]}>
+<CaseStudyHero title="Cassi: AI chatbot feedback redesign" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"With three weeks and no additional development budget, I connected two existing services to improve how an AI colleague assistant received feedback and maintained reliable responses."} outcomes={["Increased feedback submissions by 30% within three weeks, at no additional development cost.","Improved the completeness of audience selection for guard railed responses."]} details={[]}>
 
 
 </CaseStudyHero>
 <section class="cs-summary" aria-labelledby="cs-summary-heading">
   <div class="cs-summary__inner container">
     <h2 id="cs-summary-heading">Project summary</h2>
-    <p>Cassi was Santander’s AI-powered colleague assistant, using the i-Exchange knowledge base to answer questions about customer service. I spotted an opportunity to improve how colleagues gave feedback and selected the audience relevant to their work. With just three weeks before a change freeze and no additional development budget, I focused on practical improvements within the existing interface. Working within those constraints, we made it easier to provide feedback and get more relevant responses. Feedback submissions increased by 30% in three weeks, without additional development cost.</p>
+    <p>Cassi was Santander’s AI-powered colleague assistant, using the i-Exchange knowledge base to answer questions about customer service. I spotted an opportunity to improve how colleagues gave feedback and selected the audience relevant to their work. With just three weeks before a change freeze and no additional development budget, I redesigned the feedback and audience selection journeys and negotiated a dedicated feedback forum with ongoing ownership. Feedback submissions increased by 30% in three weeks, and audience selection approached 100% in the first month following release.</p>
   </div>
 </section>
 
@@ -48,6 +48,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <h3>Joining the team</h3>
             <p>After speaking to the Product Owner I found out they were having trouble getting users to select their business area (audience) and only a fraction of responses were receiving feedback. They were happy for me to join the team. However there was a big problem.</p>
 
+            <p>The tool had grown from a technically driven proof of concept into a service used by frontline colleagues, without user research during its original development. There was a need to understand how people actually used it, and how their behaviour affected the teams maintaining it.</p>
             <h3>There was no money left!</h3>
             <p>The developers agreed that front end changes such as copy and styles would count as business as usual and not incur additional costs, but this limited my options for updating the tool. In addition, there was a long change freeze coming up in three weeks, so it was a race against time.</p>
 
@@ -87,7 +88,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
               <article class="cs-finding-grid__item" role="listitem">
                 <h4>Understanding</h4>
-                <p>Users were not aware that the model learns directly from their feedback. Once this was clear, they felt far more inclined to leave feedback.</p>
+                <p>Users were not aware of how their feedback informed improvements to the assistant. Once this was clear, they felt far more inclined to leave feedback.</p>
               </article>
 
               <article class="cs-finding-grid__item" role="listitem">
@@ -115,7 +116,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             <h3>The feedback problem</h3>
             <p>Users wanted to leave feedback about why the chatbot was wrong. The three available options were too broad. This meant they didn't get to share their true thoughts and feelings, so they dropped off the journey.</p>
-            <p>Cassi uses feedback to improve its responses, guard railing those that receive multiple thumbs down. This is really important to reduce risk, so feedback is vital. I needed to look at how we received feedback to inform the model.</p>
+            <p>A team of data analysts reviewed feedback, restricted responses where necessary and refined answers before releasing them again. Feedback was therefore an important part of maintaining the reliability of the service, not simply a measure of satisfaction. The existing journey offered little context for understanding why a response was unhelpful.</p>
 
             <figure class="image-block image-block--decorative">
               <img src="/assets/images/cassi/cassi-define-ev-feedback-prompt-problem.jpg" alt="Tiny original feedback prompt between Cassi responses" width="135" height="49" loading="lazy" />
@@ -131,7 +132,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             
 
-            <p>There needed to be a clearer journey and guidance for users to select their audience. Audience selection needed to become second nature, as all queries should be filtered by audience.</p>
+            <p>Automatically applying the audience was not feasible because of data constraints. I needed to make selecting the relevant business area a natural part of asking a question, using the capabilities already available.</p>
 
             <h3>The Root Cause: Understanding</h3>
           </div>
@@ -154,7 +155,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p>I was riding solo for this ideation phase. There were only three days before I needed to hand over designs to developers, so I had to move quickly and get mock ups ready super fast!</p>
 
             <h3>If only I had somewhere users could leave their feedback</h3>
-            <p>I had built a good relationship with the Community Forum team, so I enquired about creating a new feedback forum for Colleague Assist. They said yes! It was agreed that Community moderators would monitor the forum and triage feedback to the Colleague Assist team. The discrete feedback options were gone, and even better, the Community forum was free!</p>
+            <p>I had already built a relationship with the Community platform owner. I proposed using the existing platform to capture richer feedback for Cassi, but securing agreement still took some convincing. The proposal offered value to both services: Cassi would gain an established feedback channel, and Community would gain another useful way to support colleagues.</p>
+            <p>We agreed to create a dedicated forum with an approved owner from the Cassi development team. Community moderators would monitor and triage feedback to the appropriate team. This connected previously separate services and established ownership without requiring additional development expenditure.</p>
+            <h3>Connecting the feedback and improvement journey</h3>
+            <p>Colleagues could rate a response using a simple thumbs up or down and follow the link to provide open-text feedback. Moderators could triage that feedback, with data analysts reviewing issues and refining responses, and knowledge managers receiving feedback about the underlying guidance where relevant. The change gave colleagues a way to explain their concerns while making better use of the teams and platforms already in place.</p>
 
             <h3>Plugging the knowledge gap</h3>
             <p>I had noticed a complete lack of guidance on the tool. When colleagues were onboarded they were given training, but due to knowledge fade some might not recall the basics. Tooltips are commonly used to provide context where a user needs support, so I used one to keep things concise and provide key information.</p>
@@ -176,7 +180,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <div class="cs-phase__body">
             <h3>A clearer starting point for feedback</h3>
-            <p>Adjustments to the thumbs up and down UI made the feedback journey stand out more.</p>
+            <p>I made the thumbs up and down controls more prominent, simplified the rating to positive or negative, and offered the option to give open-text feedback through Community. This supported both quantitative ratings and richer qualitative insight.</p>
             
 
             <h3>A new tooltip</h3>
@@ -297,7 +301,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-results" class="cs-phase__heading">Cassi launches: what changed</h2>
 
           <div class="cs-phase__body">
-            <p>The changes were delivered just before the change freeze and received plenty of positive feedback on the new Community forum page. A month after release, audience selections were close to 100% adherence and the feedback count was higher than ever. Best of all, I achieved this with no additional development cost.</p>
+            <p>The changes were delivered just before the change freeze, with no additional development cost. In the first month following release, audience selection was close to 100% and approximately 80% of recorded ratings were positive. There was no measured pre-release baseline for positive ratings, so I cannot establish how much satisfaction changed.</p>
 
             <h3>Community support</h3>
             <p>By providing a dedicated forum for colleagues, they started sharing their thoughts and we were able to increase feedback engagement. Experienced colleagues were helping new starters and we gained more context for bad responses. Often the feedback was about a process on i-Exchange, so i-Exchange managers had the information they needed to improve processes.</p>
@@ -306,7 +310,9 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p>The new thumbs up and down UI clearly signalled the start of the feedback journey. The tooltip and toast provided colleagues with the guidance they needed. We also linked up with training teams to communicate this further. Combined with the new forum, these changes meant that feedback rates increased by 30%.</p>
 
             <h3>Adherence improved</h3>
-            <p>Prior to the update, 1 in 3 guard railed responses did not have an audience selected. In the first month following Cassi's deployment, there were 30 guard railed responses. In all cases, the user had selected their audience. This was a marked improvement and meant the team were spending more time reviewing the responses that really needed their attention.</p>
+            <p>Prior to the update, one in three restricted responses did not have an audience selected. In the first month following deployment, 30 responses were restricted and all had an audience selected. No restricted responses were identified as correct answers that had been restricted because of missing audience context. This removed an identified source of unnecessary restrictions during that period, allowing the team to focus on genuine response issues. It does not mean every answer was accurate.</p>
+            <h3>Keeping the feedback service going</h3>
+            <p>The Cassi team continued using the forum and monitoring feedback after the changes were delivered. My contract ended and I left Santander, but the feedback arrangements had an agreed owner and did not depend on me to continue operating.</p>
 
             <h3>And the winner is...</h3>
             <p>The competition to design a new logo went down a hit. We received dozens of submissions and even a new name suggestion! The designs were shown to a panel of judges. Aishat Arowosegbe won the competition by designing the Cassi logo.</p>
@@ -339,6 +345,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p class="cs-retro__item-body">I made the assumption that I was building for a web screen. This was a bad assumption! Finding out about the minimised view so close to handover was almost a big problem. This taught me to set up designs to be responsive for web, tablet, mobile and narrow working views.</p>
           </li>
 
+          <li class="cs-retro__item">
+            <h3 class="cs-retro__item-title">Establishing a baseline</h3>
+            <p class="cs-retro__item-body">The original interface already captured ratings, but positive feedback had not been measured before the redesign. Today I would agree the baseline and measures of success with the team at the outset, covering response ratings, audience selection, feedback quality and unnecessary response restrictions. That would help distinguish changes in user behaviour from changes in service reliability.</p>
+          </li>
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Putting my bias aside</h3>
             <p class="cs-retro__item-body">I had my own thoughts about the overlay vs toast decision. I would have much preferred the overlay, but when colleagues made it clear that it could hamper their ability to serve a customer, it was an easy choice.</p>
