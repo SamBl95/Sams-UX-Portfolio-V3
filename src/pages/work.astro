@@ -1,13 +1,15 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-const projects = [
-  {org:"Santander UK",sector:"Financial services",readTime:"6 min read",title:"Simplifying fraud and scam reporting",href:"/case-studies/fraud-reporting",summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",detail:"Service mapping · Colleague research · Process redesign"},
-  {org:"Capita",sector:"Government services",readTime:"3 min read",title:"Supporting GDS assessment and improving a government service",href:"/case-studies/capita",summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",detail:"Service design · GDS assessment · Continuous improvement"},
-  {org:"Santander UK",sector:"Financial services",readTime:"19 min read",title:"i-Exchange knowledge base overhaul",href:"/case-studies/i-exchange",summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",detail:"User research · Information architecture · Search"},
-  {org:"Matalan",sector:"Retail",readTime:"7 min read",title:"Establishing a user-centred design culture",href:"/case-studies/matalan",summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",detail:"UX strategy · Research operations · Collaboration"},
-  {org:"Santander UK",sector:"Financial services",readTime:"10 min read",title:"Cassi: AI chatbot feedback redesign",href:"/case-studies/cassi",summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",detail:"Interaction design · Experimentation · Feedback"},
-  {org:"Santander UK",sector:"Financial services",readTime:"14 min read",title:"Community support forum redesign",href:"/case-studies/community",summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",detail:"Service improvement · Usability · Performance"}
+import { projects as caseStudies } from "../data/projects.js";
+const descriptions = [
+  {summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",detail:"Service mapping · Colleague research · Process redesign"},
+  {summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",detail:"Service design · GDS assessment · Continuous improvement"},
+  {summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",detail:"User research · Information architecture · Search"},
+  {summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",detail:"UX strategy · Research operations · Collaboration"},
+  {summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",detail:"Interaction design · Experimentation · Feedback"},
+  {summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",detail:"Service improvement · Usability · Performance"}
 ];
+const projects = caseStudies.map((project, index) => ({...project,...descriptions[index]}));
 ---
 <BaseLayout title="My work | Services by Sam" description="Explore Sam Blake's service design and UX case studies across government, financial services and retail." work={true}>
 <section aria-labelledby="work-heading" class="work-intro">
@@ -19,7 +21,7 @@ const projects = [
   {projects.map((project) => (
     <article class="work-card">
       <div class="work-card__content">
-        <p class="work-card__meta">{project.org} <span aria-hidden="true">·</span> {project.sector} <span aria-hidden="true">·</span> {project.readTime}</p>
+        <p class="work-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.sector} <span aria-hidden="true">·</span> {project.readTime}</p>
         <h2><a href={project.href}>{project.title}</a></h2>
         <p>{project.summary}</p>
         <p class="work-card__skills">{project.detail}</p>
