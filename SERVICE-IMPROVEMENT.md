@@ -26,3 +26,5 @@ Purpose: help recruitment audiences assess Sam's suitability, find relevant evid
 - Analytics dashboard must be checked by owner: available connector does not expose analytics enablement or counts.
 
 - Dependency upgrade and 78 browser checks passed in isolated environment with fonts installed; package versions and repeatable test suite committed. Lockfile transfer remains outstanding, so exact transitive versions may vary. CI checks added; actual CI and Vercel outcomes still to verify. No claim of full accessibility compliance.
+
+- Lockfile generation and audit succeeded in GitHub Actions; verified file committed to development. CI switched to npm ci; final CI verification pending.
