@@ -101,3 +101,7 @@ Check live repository files before editing. Record meaningful decisions, commits
 ## 9 December 2026 — Community accessibility correction
 - Added `role="listitem"` to the three research team cards within the existing named ARIA list, addressing the axe aria-required-children finding. No styling or content changes.
 - Development branch only; browser accessibility retest outstanding.
+
+## 9 December 2026 — homepage organisation logo strip
+- Scoped monochrome navy treatment to homepage organisation logos, retaining the original source assets and alt text. Added flexible centered logo slots and mark-specific optical sizing for stacked and symbol-heavy logos, with balanced wrapping on smaller screens and spacing tokens.
+- Development only; visual verification outstanding. Previous release `8f11aff` confirmed READY on servicesbysam.com. Dependency upgrade and regression-suite transfer remain outstanding.
