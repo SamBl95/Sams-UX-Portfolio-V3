@@ -90,13 +90,13 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               for colleagues to make customers' better happen.
             </p>
 
-            <h3>Research methods</h3>
+            <h3>How we approached the research</h3>
             <p>
               In order to fulfil my research plan, I used a variety of research methods. I spent
               time with many different colleagues from contact centre to branch to really
               understand their needs.
             </p>
-            <ul class="cs-editorial-list cs-editorial-list--grid" role="list" aria-label="Research methods used">
+            <ul class="cs-editorial-list cs-research-methods" aria-label="Research methods used">
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">Surveys</h4>
                 <p class="cs-editorial-list__body">Surveyed colleagues to understand their experience with the current system.</p>
@@ -791,4 +791,33 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .team-grid{display:grid;gap:24px;margin:24px 0}.cs-team-card{display:grid;grid-template-columns:96px 1fr;gap:8px 16px;align-items:start}.cs-team-card h4{grid-column:2;margin:0}.cs-team-card img{grid-column:1;grid-row:1 / span 2;width:96px}.cs-team-card p{grid-column:2;margin:0}.cs-editorial-list{list-style:none;padding:0}.cs-editorial-list li{border-bottom:1px solid var(--line);padding:12px 0}.cs-artifact-grid{display:grid;gap:16px}.cs-artifact-grid figure{margin:12px 0}.case-study .cs-phase:nth-of-type(even){background:transparent}.case-study .cs-retro:nth-of-type(odd){background:transparent;box-shadow:none;clip-path:none}
 .case-study .cs-two-col__media{min-width:0}.case-study .cs-two-col__content{min-width:0}.case-study .cs-artifact-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.case-study .cs-hero__meta-item dd{grid-column:2}.case-study .cs-hero__meta-item dt{grid-row:1}.case-study .cs-editorial-list--numbered{list-style:decimal;padding-left:24px}.comparison-intro{margin:2rem 0 1rem}.comparison-gallery{display:grid;gap:1rem;margin:1.5rem 0 2rem}.comparison-panel{border:2px solid var(--line);background:var(--canvas)}.comparison-panel>summary,.prototype-gallery>summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;font-size:1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}.comparison-panel>summary:hover,.prototype-gallery>summary:hover{background:var(--surface)}.comparison-panel>summary:focus-visible,.prototype-gallery>summary:focus-visible,.comparison-notes>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.comparison-panel[open]>summary{background:var(--surface);border-bottom:1px solid var(--line)}.comparison-summary-hint{font-size:.85rem;font-weight:400}.comparison-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding:1.25rem}.comparison-pair figure{margin:0;min-width:0}.comparison-label{display:block;font-weight:700;padding:.5rem .75rem;background:var(--surface);margin-bottom:.5rem}.comparison-pair img{width:100%;height:auto;display:block;border:1px solid var(--line)}.comparison-pair figcaption{padding:.5rem 0}.comparison-notes{margin:0 1.25rem 1.25rem;border-top:1px solid var(--line)}.comparison-notes>summary{cursor:pointer;padding:1rem 0;font-weight:700}.comparison-note-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.comparison-note-columns li{margin:.65rem 0}.prototype-gallery{border:1px solid var(--line);margin:1rem 0}.prototype-gallery>.cs-before-after{padding:1rem}.prototype-gallery>summary{font-size:1rem}@media(max-width:700px){.comparison-pair,.comparison-note-columns{grid-template-columns:1fr}.comparison-summary-hint{font-size:.75rem}.comparison-pair{padding:.75rem}.comparison-notes{margin:0 .75rem .75rem}}
 .case-study .cs-metric-grid__item{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}.case-study .cs-metric-grid__label{order:0;margin:0;font-size:1.1rem;line-height:1.35}.case-study .cs-metric-grid__value{order:1;margin:0;line-height:1.1}.case-study .cs-metric-grid__body{order:2;margin:0;line-height:1.55}
+
+/* Research activities: an editorial two-column list, not a collection of decorative cards. */
+.case-study .cs-research-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  row-gap: 0;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 2rem;
+}
+.case-study .cs-research-methods > li {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.case-study .cs-research-methods h4 {
+  margin: 0 0 .35rem;
+  font-size: 1.05rem;
+}
+.case-study .cs-research-methods p {
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+@media (max-width: 640px) {
+  .case-study .cs-research-methods { grid-template-columns: 1fr; }
+}
 </style>
