@@ -107,3 +107,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Development only; visual verification outstanding. Previous release `8f11aff` confirmed READY on servicesbysam.com. Dependency upgrade and regression-suite transfer remain outstanding.
 
 - Follow-up: mobile logos now stack in one centered column through 700px; above that breakpoint five equal grid columns keep all marks on one line, with optical sizing and original proportions retained. Development only; visual verification pending.
+
+- Refined logo optical sizing from Sam's Pixel 11 Pro screenshot: reduced dominant Capita and wide wordmarks, enlarged NUX and Rentokil relative to the other marks, and tightened mobile slots from 64px to 48px and gaps from 24px to 12px. Retained the single centered mobile column and five-column desktop row. Preview verification pending.

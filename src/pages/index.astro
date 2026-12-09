@@ -105,16 +105,22 @@ section > .shell > :last-child { margin-bottom: 0; }
 .home-feedback p{margin-bottom:1.25rem}
 @media(max-width:700px){.case-study-grid{grid-template-columns:1fr}.project-card{padding:1.25rem}}
 .home-logos__list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:var(--spacing-24);margin-top:var(--spacing-32)}
-.home-logos__item{display:flex;align-items:center;justify-content:center;width:100%;max-width:180px;min-width:0;height:64px}
+.home-logos__item{display:flex;align-items:center;justify-content:center;width:100%;max-width:200px;min-width:0;height:60px}
 .home-logos__item img{display:block;width:100%;height:100%;object-fit:contain;filter:brightness(0) saturate(100%) invert(13%) sepia(18%) saturate(1740%) hue-rotate(170deg) brightness(94%) contrast(91%)}
-/* Optical sizing keeps wider wordmarks and taller symbols in balance. */
-.home-logos__item--capita img{max-width:150px}
-.home-logos__item--santander img,.home-logos__item--matalan img{max-width:180px}
-.home-logos__item--rentokil img{max-width:150px;height:48px}
-.home-logos__item--nux img{max-width:150px;height:48px}
+/* Balance visible artwork rather than the padded SVG canvases. */
+.home-logos__item--capita img{max-width:112px}
+.home-logos__item--santander img{max-width:156px}
+.home-logos__item--matalan img{max-width:166px}
+.home-logos__item--rentokil img{max-width:180px;height:56px}
+.home-logos__item--nux img{max-width:200px;height:60px}
 @media(max-width:700px){
-  .home-logos__list{grid-template-columns:minmax(0,1fr);gap:var(--spacing-24)}
-  .home-logos__item{width:180px;max-width:100%;height:64px}
+  .home-logos__list{grid-template-columns:minmax(0,1fr);gap:var(--spacing-12);margin-top:var(--spacing-24)}
+  .home-logos__item{width:200px;max-width:100%;height:48px}
+  .home-logos__item--capita img{max-width:110px}
+  .home-logos__item--santander img{max-width:140px}
+  .home-logos__item--matalan img{max-width:150px}
+  .home-logos__item--rentokil img{max-width:180px;height:48px}
+  .home-logos__item--nux img{max-width:200px;height:48px}
 }
 .home-testimonials__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
 .testimonial{margin:0;padding:1.5rem;display:flex;flex-direction:column;gap:1.5rem;background:#f0f5fa;border:0;border-radius:0}
