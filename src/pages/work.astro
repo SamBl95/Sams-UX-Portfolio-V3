@@ -1,15 +1,15 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { projects as caseStudies } from "../data/projects.js";
-const descriptions = [
-  {summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",detail:"Service mapping · Colleague research · Process redesign"},
-  {summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",detail:"Service design · GDS assessment · Continuous improvement"},
-  {summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",detail:"User research · Information architecture · Search"},
-  {summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",detail:"UX strategy · Research operations · Collaboration"},
-  {summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",detail:"Interaction design · Experimentation · Feedback"},
-  {summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",detail:"Service improvement · Usability · Performance"}
-];
-const projects = caseStudies.map((project, index) => ({...project,...descriptions[index]}));
+const descriptions = {
+  "fraud-reporting": {summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",detail:"Service mapping · Colleague research · Process redesign"},
+  "capita": {summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",detail:"Service design · GDS assessment · Continuous improvement"},
+  "i-exchange": {summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",detail:"User research · Information architecture · Search"},
+  "matalan": {summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",detail:"UX strategy · Research operations · Collaboration"},
+  "cassi": {summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",detail:"Interaction design · Experimentation · Feedback"},
+  "community": {summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",detail:"Service improvement · Usability · Performance"}
+};
+const projects = caseStudies.map(project => ({...project,...descriptions[project.slug]}));
 ---
 <BaseLayout title="My work | Services by Sam" description="Explore Sam Blake's service design and UX case studies across government, financial services and retail." work={true}>
 <section aria-labelledby="work-heading" class="work-intro">
