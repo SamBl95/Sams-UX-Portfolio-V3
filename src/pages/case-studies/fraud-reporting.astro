@@ -17,7 +17,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   <section class="cs-summary" aria-labelledby="cs-summary-heading">
   <div class="cs-summary__inner container">
     <h2 id="cs-summary-heading">Project summary</h2>
-    <p>Having worked in Santander’s fraud contact centre, I knew how difficult its reporting guidance was to follow while supporting customers. A small request to update the content gave me the chance to investigate a wider problem: 18 interconnected processes that were difficult to navigate and maintain. I gathered feedback from frontline colleagues, mapped the existing journeys and worked with stakeholders to simplify the guidance. We consolidated the 18 processes into two clearer reporting journeys, tested the changes through a controlled live pilot and received positive colleague feedback. Some details are omitted because of the sensitive nature of fraud reporting.</p>
+    <p>Having worked in Santander’s fraud contact centre, I knew how difficult its reporting guidance was to follow while supporting customers. A small request to update the content gave me the chance to investigate a wider problem: 18 interconnected processes that were difficult to navigate and maintain. I gathered feedback from frontline colleagues, mapped the existing journeys and worked with stakeholders to simplify the guidance. We consolidated the 18 processes into two clearer reporting journeys, with a greater focus on reassuring customers and improving the information passed to investigation teams. We tested and refined the changes through a six-week live pilot before securing sign-off for wider release. Some details are omitted because of the sensitive nature of fraud reporting.</p>
   </div>
 </section>
 
@@ -54,7 +54,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     <p>My own experience gave me useful context, but I didn't want to assume everyone worked the same way I had.</p>
     <p>One of the most useful observations came from experienced colleagues. They understood the requirements well enough to adapt the way they navigated the guidance, responding to what customers needed rather than rigidly following the order in which information happened to be presented.</p>
     <p>I recognised some of those behaviours from my own time on the phones. By discussing them with colleagues, I could establish which approaches genuinely helped customers feel supported and which parts of the documented experience were creating unnecessary friction.</p>
-    <p>The research helped me focus on the experience of delivering the service, not just the readability of individual articles.</p>
+    <h3>Bringing humanity back into fraud reporting</h3>
+    <p>My research highlighted how overwhelming an unexpected conversation about fraud and account security could be. Customers could be frightened, confused or angry, particularly when disability, age-related needs or other circumstances made it harder to process the information.</p>
+    <p>I wanted colleagues to be able to reassure customers and give them peace of mind, rather than focus solely on completing the required actions. An additional protective measure, agreed with fraud strategy, enabled colleagues to offer meaningful reassurance whilst also addressing the needs of risk stakeholders.</p>
+    <p>For me, this was about bringing humanity back into a heavily regulated process, without compromising the safeguards that were there to protect customers.</p>
   </div></section>
 
   <section class="story-section" aria-labelledby="design"><div class="story-inner">
@@ -62,7 +65,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     <p>I used what we had learned to restructure the knowledge experience around two complete reporting journeys. Rather than repeatedly sending colleagues into separate articles, the relevant guidance could be followed within the journey they had started.</p>
     <p>I used HTML, CSS and the capabilities of our ServiceNow knowledge base to bring related content together and improve how colleagues moved through it. This was a practical improvement to the delivery of an existing service, not a change to Santander's fraud policy.</p>
     <p>There was one additional approved customer-reassurance measure, informed by observed frontline practice and conversations with colleagues. Beyond that, the required actions were retained and reorganised rather than removed.</p>
-    <p>Senior contact centre fraud managers reviewed the work throughout, and fraud strategy approved the changes. That ongoing collaboration was essential: the experience needed to be easier to use without compromising operational or security requirements.</p>
+    <h3>Designing beyond the initial conversation</h3>
+    <p>I refined the guidance throughout the journey so colleagues could understand what information was needed and provide clearer, more complete case submissions. I also introduced templates to support note-taking and make the information handed over to back-office investigators more consistent.</p>
+    <p>At the end of the journey, context-specific guidance helped colleagues explain what would happen after the call, when customers could expect further contact and what they should expect next. The aim was to reduce uncertainty for customers and improve the quality of the handover to the teams resolving their cases.</p>
+    <p>I worked closely with two senior contact centre fraud managers who had progressed from frontline fraud roles and still managed frontline teams. Their operational expertise, combined with my own experience, helped shape the redesigned journeys without compromising existing requirements.</p>
 
   </div></section>
 
@@ -70,8 +76,9 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     <h2 id="validation">Testing in a way that protected the live service</h2>
     <p>I first shared a prototype in a private test environment with colleagues who had contributed to the research. They could explore the revised guidance and tell me where it still felt unclear.</p>
     <p>I gathered feedback through one-to-one conversations and group sessions, including live iterations during discussions. Senior fraud managers reviewed content as it evolved, with approval from fraud strategy before changes progressed.</p>
-    <p>We then ran a small live pilot with approximately 12 contact centre colleagues. They used the redesigned guidance with real customers, but the original guidance remained available alongside it. If something wasn't working, they could return to the existing version.</p>
-    <p>Feedback from the pilot was overwhelmingly positive. Following the testing and approvals, the revised journeys were published for wider use.</p>
+    <p>We then ran a six-week controlled live pilot with approximately 12 contact centre colleagues. The original guidance remained available alongside the redesigned journeys so colleagues could return to it if necessary.</p>
+    <p>We shared slightly different versions with the frontline teams managed by the two subject matter experts, gathered feedback and tested further iterations. Rather than choosing one version outright, we combined the elements of each that colleagues found helpful.</p>
+    <p>I presented the changes and our approach to senior fraud strategy leadership. All original requirements were retained, and the pilot gave us a way to introduce change while managing risk. Leadership supported the approach, and after securing sign-off we released the updated journeys. Feedback from colleagues was overwhelmingly positive.</p>
 
   </div></section>
 
@@ -88,7 +95,17 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     <h2 id="reflection">I was practising service design before I knew to call it that</h2>
     <p>There's surprisingly little I would change about the core approach. I already had plenty of experience improving knowledge articles. I understood the platform, listened to colleagues, involved the right specialists and tested the changes before launch.</p>
     <p>What I lacked was a broader service design perspective. If I approached the work today, I would look more closely at the backstage processes and use techniques such as ecosystem mapping to understand the dependencies beyond the colleague-facing guidance.</p>
-    <p>I would also challenge the launch plan. Staggering the redesign and contact centre software releases by a couple of weeks could have given us a much cleaner opportunity to measure the impact.</p>
+    <h3>How I would measure success today</h3>
+    <p>I would challenge the launch plan and agree a baseline before making changes. Staggering the redesign and contact centre software releases could have given us a better opportunity to isolate their respective effects.</p>
+    <p>I would measure performance across the conversation and the subsequent investigation, rather than treating speed alone as success:</p>
+    <ul style="padding-left:var(--spacing-24);margin:0 0 var(--spacing-16);list-style:disc" role="list">
+      <li><strong>Average handling time:</strong> how long colleagues spend completing the reporting journey.</li>
+      <li><strong>Case resolution and information quality:</strong> whether submitted information is valid, complete and sufficient for investigators to progress the case.</li>
+      <li><strong>Complaint volume:</strong> whether customers experience problems that lead to complaints.</li>
+      <li><strong>Callback rate:</strong> whether customers need to make further contact following the initial conversation.</li>
+      <li><strong>Hold time:</strong> how long customers spend waiting during the call.</li>
+    </ul>
+    <p>These are measures I would use to evaluate the redesign today, not results I can retrospectively attribute to it.</p>
     <p>And I'd be more confident challenging the original brief. At the time, I knew the experience needed improving, but I was cautious about pushing for a bigger change. That confidence has come with experience.</p>
     <p>For me, the most important lesson was that improving a service sometimes starts with doing the small thing you were asked to do, then asking the question nobody else has asked.</p>
     
