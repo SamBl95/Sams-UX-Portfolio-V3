@@ -50,3 +50,9 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Updated four homepage passages: opening lead, i-Exchange card, Matalan card, and How I work paragraph.
 - Commit: `53e5e49` (GitHub `main`).
 - Changes are committed, **not yet verified deployed**. Review wording in context and adjust if the self-deprecating line does not sound like Sam.
+
+## 9 December 2026 — incremental code readability pass
+- Reformatted CSS in `src/pages/work.astro` and `src/components/MoreCaseStudies.astro` into readable rules, preserving the existing selectors and declarations.
+- Commits: `e51d499`, `6acfa65` on GitHub `main`.
+- No manual deployment requested or triggered by the assistant. Build and visual verification are still outstanding.
+- Other compressed files, including homepage CSS and longer case-study pages, remain for separate small reviews; do not treat this as a complete codebase formatting pass.
