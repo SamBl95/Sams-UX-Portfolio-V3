@@ -6,7 +6,7 @@ const {title,organisation,role,intro,details=[]}=Astro.props;
 <div class="cs-hero__top"><p><a href="/#work">Back to my work</a></p><span class="cs-swipe-hint">Swipe for next</span></div>
 <h1 id="cs-title" class="cs-hero__title">{title}</h1>
 <p class="cs-hero__lede">{intro}</p>
-<dl class="overview"><div><dt>Organisation</dt><dd>{organisation}</dd></div><div><dt>My role</dt><dd>{role}</dd></div>{details.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+<dl class="overview"><div><dt>Organisation</dt><dd>{organisation}</dd></div><div><dt>My role</dt><dd>{role}</dd></div>{details.filter(([label])=>!["timeline","status"].includes(label.trim().toLowerCase())).map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
 <slot />
 
 </div></section>

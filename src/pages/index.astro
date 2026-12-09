@@ -67,9 +67,9 @@ const homeSummaries = {
 
 <h2 id="testimonials-title">What people say</h2>
 <div class="home-testimonials__grid">
-<figure class="testimonial"><blockquote><p>Sam has turned the web experiences around for colleagues at Santander and had a huge impact on our presence in the bank's ecosystem.</p></blockquote><figcaption><img src="/testimonials/ellis-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Ellis Chaddock</strong><span>Business Manager · Santander</span></span></figcaption></figure>
-<figure class="testimonial"><blockquote><p>Sam has been a breath of fresh air for the team, his eagerness to help and build relationships with users and colleagues alike is admirable.</p></blockquote><figcaption><img src="/testimonials/stephen-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Stephen Fell</strong><span>CX Manager · Matalan</span></span></figcaption></figure>
-<figure class="testimonial"><blockquote><p>Sam has brought a huge amount of energy and momentum into our team, but most importantly, he always delivers.</p></blockquote><figcaption><img src="/testimonials/alan-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Alan Chadwick</strong><span>Head of Product · Matalan</span></span></figcaption></figure>
+<figure class="testimonial"><figcaption><img src="/testimonials/ellis-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Ellis Chaddock</strong><span>Business Manager · Santander</span></span></figcaption><blockquote><p>Sam has turned the web experiences around for colleagues at Santander and had a huge impact on our presence in the bank's ecosystem.</p></blockquote></figure>
+<figure class="testimonial"><figcaption><img src="/testimonials/stephen-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Stephen Fell</strong><span>CX Manager · Matalan</span></span></figcaption><blockquote><p>Sam has been a breath of fresh air for the team, his eagerness to help and build relationships with users and colleagues alike is admirable.</p></blockquote></figure>
+<figure class="testimonial"><figcaption><img src="/testimonials/alan-headshot.jpg" alt="" loading="lazy" width="64" height="64" /><span><strong>Alan Chadwick</strong><span>Head of Product · Matalan</span></span></figcaption><blockquote><p>Sam has brought a huge amount of energy and momentum into our team, but most importantly, he always delivers.</p></blockquote></figure>
 </div>
 
 </div>
@@ -104,7 +104,7 @@ section > .shell > :last-child { margin-bottom: 0; }
 .home-about,.home-feedback{width:100%;max-width:none}
 .home-feedback p{margin-bottom:1.25rem}
 @media(max-width:700px){.case-study-grid{grid-template-columns:1fr}.project-card{padding:1.25rem}}
-.home-logos__list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:var(--spacing-16);margin-top:var(--spacing-32)}
+.home-logos__list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:var(--spacing-32);margin-top:var(--spacing-32)}
 .home-logos__item{display:flex;align-items:center;justify-content:center;width:100%;max-width:250px;min-width:0;height:76px}
 .home-logos__item img{display:block;width:100%;height:100%;object-fit:contain;filter:brightness(0) saturate(100%) invert(13%) sepia(18%) saturate(1740%) hue-rotate(170deg) brightness(94%) contrast(91%)}
 /* The source canvases include different amounts of transparent space.
@@ -115,7 +115,7 @@ section > .shell > :last-child { margin-bottom: 0; }
 .home-logos__item--rentokil img{max-width:220px}
 .home-logos__item--nux img{max-width:250px}
 @media(max-width:700px){
-  .home-logos__list{grid-template-columns:minmax(0,1fr);gap:0;margin-top:var(--spacing-24)}
+  .home-logos__list{grid-template-columns:minmax(0,1fr);gap:var(--spacing-24);margin-top:var(--spacing-32)}
   .home-logos__item{width:250px;max-width:100%;height:auto;padding-block:0}
   /* Match the rendered artwork heights plus a consistent 24px optical gap.
      Wordmarks have more transparent vertical padding than the stacked marks. */
