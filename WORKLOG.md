@@ -160,3 +160,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Removed the visible introductory label from both confidentiality callouts at Sam's request; retained the note text, shared styling and accessible region label. Development only.
 
 - Simplified Matalan case study role to UX Designer throughout, and updated the shared hero on all six case studies to place the organisation alongside My role instead of displaying it beneath the heading or showing Sector. Preserved sector data for project recommendations and all other page content. Development only; visual verification pending.
+
+- Reordered shared case study hero metadata to Organisation first, My role second, as requested. Development only.
