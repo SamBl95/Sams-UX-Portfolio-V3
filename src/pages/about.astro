@@ -14,5 +14,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 <section aria-labelledby="beyond"><h2 id="beyond">Outside work</h2><div class="personal"><p>Outside of design, I love running, travelling and spending time with my Cockapoo, Pax. You'll often find us walking around Sefton Park in Liverpool.</p><img src="/Sam/picture-with-pax.png" alt="Sam Blake holding Pax" width="473" height="556" loading="lazy" /></div></section>
 </BaseLayout>
 <style>
-.personal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px);gap:32px;align-items:start}img{display:block;width:100%;height:auto}@media(max-width:600px){.personal{grid-template-columns:1fr;gap:16px}img{max-width:240px}}
+.personal{display:flex;flex-direction:column;align-items:flex-start;gap:1rem}
+.personal p{margin:0}
+.personal img{display:block;width:min(100%,300px);height:auto;margin:0;border-radius:4px}
+@media(max-width:600px){.personal img{width:min(100%,260px)}}
 </style>
