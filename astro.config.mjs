@@ -1,4 +1,8 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import tailwind from '@tailwindcss/vite';
-export default defineConfig({ integrations: [react()], vite: { plugins: [tailwind()] } });
+export default defineConfig({
+  integrations: [react()],
+  vite: { plugins: [tailwind()] },
+  base: process.env.GITHUB_PAGES === 'true' ? '/Sams-UX-Portfolio-V3' : '/',
+});
