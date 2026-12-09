@@ -12,5 +12,5 @@ const {title,organisation,role,sector,intro,outcomes,details=[]}=Astro.props;
 <div class="outcomes"><h2>Project outcomes</h2><ul>{outcomes.map(outcome=><li>{outcome}</li>)}</ul></div>
 </div></section>
 <style>
-.organisation{font-size:1rem;font-weight:600;margin:1.5rem 0 .35rem}.overview{display:flex;flex-wrap:wrap;gap:.65rem 2rem;padding:.85rem 0;border-block:1px solid currentColor;margin:1rem 0}.overview dt{font-size:.875rem;opacity:.85}.overview dd{margin:.2rem 0 0;font-weight:600}.outcomes{margin:1.25rem 0 0}.outcomes h2{font-size:1.25rem;margin:0 0 .5rem}.outcomes ul{margin:0;padding-left:1.25rem;max-width:70ch}.outcomes li{margin:.35rem 0;line-height:1.5}
+.organisation{font-size:1rem;font-weight:600;margin:1.5rem 0 .35rem}.overview{display:flex;flex-wrap:wrap;gap:.65rem 2rem;padding:.85rem 0;border-block:1px solid currentColor;margin:1rem 0}.overview dt{font-size:.875rem;opacity:.85}.overview dd{margin:.2rem 0 0;font-weight:600}.outcomes{display:block;width:100%;margin:1.25rem 0 0;padding:0}.outcomes h2{font-size:1.25rem;font-weight:700;margin:0 0 .75rem}.outcomes ul{display:block;list-style:none;margin:0;padding:0;max-width:70ch}.outcomes li{display:block;margin:0 0 .65rem;padding:0 0 0 .85rem;border-left:3px solid currentColor;line-height:1.5}.outcomes li:last-child{margin-bottom:0}
 </style>
