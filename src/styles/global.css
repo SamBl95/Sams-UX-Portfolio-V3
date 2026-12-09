@@ -223,3 +223,27 @@
   outline-offset: 2px;
 }
 .case-study.case-study .cs-summary__answer { margin: 0; padding: 0 0 1rem; max-width: none; }
+
+/* Case-study opening: one continuous editorial block, without decorative rules
+   or the oversized gap previously caused by stacked section padding. */
+.case-study.case-study > .cs-hero {
+  margin: 0;
+  padding: 0 0 clamp(1.5rem, 3vw, 2.25rem);
+}
+.case-study.case-study > .cs-summary {
+  margin: 0;
+  padding: 0 0 clamp(1.5rem, 3vw, 2.25rem);
+}
+.case-study.case-study > .cs-summary > .cs-summary__inner {
+  margin: 0;
+  padding: 0;
+}
+.case-study.case-study > .cs-summary h2 {
+  margin: 0 0 .75rem;
+}
+.case-study.case-study > .cs-summary p:last-child {
+  margin-bottom: 0;
+}
+.case-study.case-study > .cs-summary + .confidentiality-note {
+  margin-top: 0;
+}
