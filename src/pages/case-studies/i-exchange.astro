@@ -920,6 +920,40 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cs-metric-grid__value { grid-column: 1; grid-row: 1 / span 2; font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 700; line-height: 1.1; }
 .case-study .cs-metric-grid__label { grid-column: 2; grid-row: 1; margin: 0; font-size: 1.15rem; }
 .case-study .cs-metric-grid__body { grid-column: 2; grid-row: 2; margin: 0; line-height: 1.55; }
+/* Background story: consistent image frames and caption baselines. */
+.case-study .cs-artifact-grid--story {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(.75rem, 2vw, 1.5rem);
+}
+.case-study .cs-artifact-grid--story > figure {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  align-content: start;
+  min-width: 0;
+  margin: 0;
+}
+.case-study .cs-artifact-grid--story > figure > img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: contain;
+  object-position: center;
+  max-width: 100%;
+  margin: 0;
+}
+.case-study .cs-artifact-grid--story > figure > figcaption {
+  margin-top: .75rem;
+}
+@media (max-width: 700px) {
+  .case-study .cs-artifact-grid--story { grid-template-columns: 1fr; }
+  .case-study .cs-artifact-grid--story > figure > img {
+    width: min(100%, 420px);
+    margin-inline: auto;
+  }
+}
 @media (min-width: 1500px) {
   .case-study { --reading-width: 100%; }
   .case-study > .cs-phase > .container,
