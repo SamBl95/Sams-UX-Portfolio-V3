@@ -25,7 +25,6 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
         <h2><a class="case-card__title-link" href={project.href}>{project.title} <span class="work-card__arrow" aria-hidden="true">→</span></a></h2>
         <p>{project.summary}</p>
         <p class="work-card__skills">{project.detail}</p>
-        <a class="work-card__cta" href={project.href} aria-label={`Read case study: ${project.title}`}>Read case study <span aria-hidden="true">→</span></a>
       </div>
     </article>
   ))}
