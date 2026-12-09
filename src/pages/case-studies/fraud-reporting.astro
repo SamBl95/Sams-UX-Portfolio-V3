@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CaseStudyHero from "../../components/CaseStudyHero.astro";
+---
+<BaseLayout title="Simplifying fraud and scam reporting | Samuel Blake">
+  <article class="case-study">
+    <CaseStudyHero
+      title="Simplifying fraud and scam reporting"
+      organisation="Santander UK"
+      role="Business Analyst"
+      sector="Financial services"
+      intro="I spotted an opportunity to make a complex reporting service easier for contact centre colleagues to use. What began as a routine content update became a colleague-led redesign, shaped by frontline research and reviewed with fraud specialists."
+      outcomes={["Consolidated 18 fragmented processes into two end-to-end reporting journeys.","Released the redesigned guidance to colleagues after a controlled live pilot.","Received overwhelmingly positive qualitative feedback from colleagues."]}
+      details={[]}
+    />
+    <section class="cs-phase" aria-labelledby="fraud-context"><div class="container"><h2 id="fraud-context" class="cs-phase__heading">The problem was bigger than the brief</h2><div class="cs-phase__body">
+      <p>At Santander, my job title was Business Analyst, but much of my work involved improving the tools and experiences that colleagues relied on to support customers.</p>
+      <p>I had previously worked in the contact centre myself. I knew the reporting guidance could be difficult to follow, but I needed evidence to make the case for changing it.</p>
+      <p>When I was asked to make a small update to existing guidance, I completed and published the requested change. I then asked frontline colleagues whether they understood what the update required. Their feedback exposed a much wider problem: the overall reporting guidance was fragmented and difficult to navigate.</p>
+      <p>I used that feedback to build support for a more substantial redesign that nobody had originally commissioned.</p>
+    </div></div></section>
+    <section class="cs-phase" aria-labelledby="fraud-research"><div class="container"><h2 id="fraud-research" class="cs-phase__heading">Learning from the people doing the work</h2><div class="cs-phase__body">
+      <p>I spent time in the contact centre, listened to calls and shadowed colleagues. I also spoke to experienced agents about the ways they supported customers through difficult conversations.</p>
+      <p>Something stood out: experienced colleagues often adapted how they navigated the guidance to meet customers' needs. They understood the requirements well enough to respond naturally rather than treating the documentation as a rigid script.</p>
+      <p>These observations, together with my own frontline experience, helped me distinguish the essential controls from the way the information was presented. The opportunity was to make the approved service easier to follow, without weakening its requirements.</p>
+    </div></div></section>
+    <section class="cs-phase" aria-labelledby="fraud-design"><div class="container"><h2 id="fraud-design" class="cs-phase__heading">Redesigning the journey, not the policy</h2><div class="cs-phase__body">
+      <p>I reorganised the existing guidance around two complete reporting journeys, rather than sending colleagues between numerous separate processes. The mandatory requirements remained in place. Any proposed changes were reviewed with senior fraud colleagues and approved through fraud strategy.</p>
+      <p>The design was informed by the way experienced colleagues already worked and by what customers needed from sensitive conversations, including clarity and reassurance.</p>
+      <p>For security reasons, this case study deliberately does not reproduce internal decision points, operational instructions or the order of fraud controls.</p>
+    </div></div></section>
+    <section class="cs-phase" aria-labelledby="fraud-testing"><div class="container"><h2 id="fraud-testing" class="cs-phase__heading">Testing with colleagues before release</h2><div class="cs-phase__body">
+      <p>I shared a prototype in a private test environment with the colleagues who had helped shape the work. I gathered feedback in one-to-one conversations and group sessions, making changes with colleagues as we reviewed it together.</p>
+      <p>We then ran a controlled pilot with approximately 12 colleagues using the new guidance during real customer interactions. The existing process remained available alongside it, so colleagues could fall back if necessary.</p>
+      <p>Feedback from the pilot was overwhelmingly positive, and the revised guidance was subsequently published.</p>
+    </div></div></section>
+    <section class="cs-phase" aria-labelledby="fraud-outcomes"><div class="container"><h2 id="fraud-outcomes" class="cs-phase__heading">What changed — and what I could measure</h2><div class="cs-phase__body">
+      <p>The work consolidated 18 separate processes into two complete reporting journeys. Colleagues could follow the relevant guidance without repeatedly moving between different articles.</p>
+      <p>Feedback after launch was strongly positive, including responses on the colleague community forum, where I saw no negative comments about the change.</p>
+      <p>There is an important limitation to the results: a major contact centre software change went live on the same day. That made it impossible to isolate the redesign's impact on operational performance. I can confidently describe the change delivered and colleagues' response, but I cannot claim a measured reduction in handling time or other performance improvements.</p>
+    </div></div></section>
+    <section class="cs-phase" aria-labelledby="fraud-reflection"><div class="container"><h2 id="fraud-reflection" class="cs-phase__heading">What I'd do differently now</h2><div class="cs-phase__body">
+      <p>I was experienced in improving knowledge content, but I did not recognise at the time how much of this work was service design. With hindsight, I would have explored the backstage service in more depth, perhaps using ecosystem mapping to understand dependencies beyond the guidance itself.</p>
+      <p>I would also have pushed to stagger the launch dates, allowing a cleaner baseline and more reliable measurement of the redesign's impact.</p>
+      <p>The experience helped me become more confident challenging the scope of a brief when frontline evidence points to a bigger problem worth solving.</p>
+    </div></div></section>
+  </article>
+</BaseLayout>
