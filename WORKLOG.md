@@ -44,3 +44,9 @@ On 9 December 2026, Vercel reported a 402 daily deployment limit for manual depl
 
 ## Editing protocol
 Check live repository files before editing. Record meaningful decisions, commits and unresolved issues here. Distinguish `committed` from `deployed`. Never claim a feature is live until verified. Do not invent missing historical details.
+
+## 9 December 2026 — homepage voice refinement
+- Compared the V2 homepage source with V3 and reviewed generic/AI-polished phrasing.
+- Updated four homepage passages: opening lead, i-Exchange card, Matalan card, and How I work paragraph.
+- Commit: `53e5e49` (GitHub `main`).
+- Changes are committed, **not yet verified deployed**. Review wording in context and adjust if the self-deprecating line does not sound like Sam.
