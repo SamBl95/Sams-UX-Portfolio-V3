@@ -1,53 +1,16 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import CaseStudyHero from "../../components/CaseStudyHero.astro";
 ---
 <BaseLayout title="i-Exchange Knowledge Base Overhaul | Samuel Blake"><article class="case-study">
 
     
 
-    <section class="cs-hero" aria-labelledby="cs-title">
-      <div class="cs-hero__inner container">
+    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, pitched my own ideas and spent a year overhauling a knowledge base handling 5 million annual searches, improving NPS by 12% and saving 200+ hours a month."}>
 
-        <p><a href="/#work">Back to my work</a></p>
-
-        <h1 id="cs-title" class="cs-hero__title">i-Exchange Knowledge Base Overhaul</h1>
-
-        <p class="cs-hero__lede">
-          "I joined the team as a user, pitched my own ideas and spent a year overhauling
-          a knowledge base handling 5 million annual searches, improving NPS by 12% and
-          saving 200+ hours a month."
-        </p>
-
-        
-
-        <dl class="cs-hero__meta">
-          <div class="cs-hero__meta-item">
-            <dt class="cs-hero__meta-label">Organisation</dt>
-            <dd class="cs-hero__meta-value">Santander UK</dd>
-          </div>
-          <div class="cs-hero__meta-item">
-            <dt class="cs-hero__meta-label">Role</dt>
-            <dd class="cs-hero__meta-value">Service Designer</dd>
-          </div>
-          <div class="cs-hero__meta-item">
-            <dt class="cs-hero__meta-label">Timeline</dt>
-            <dd class="cs-hero__meta-value">12 months</dd>
-          </div>
-          <div class="cs-hero__meta-item">
-            <dt class="cs-hero__meta-label">Platform</dt>
-            <dd class="cs-hero__meta-value">ServiceNow</dd>
-          </div>
-          <div class="cs-hero__meta-item">
-            <dt class="cs-hero__meta-label">Team</dt>
-            <dd class="cs-hero__meta-value">Product Owner</dd>
-            <dd class="cs-hero__meta-value">Developer</dd>
-            <dd class="cs-hero__meta-value">UX Researcher</dd>
-            <dd class="cs-hero__meta-value">Business Analyst</dd>
-          </div>
-        </dl><h2>Project outcomes</h2><ul class="cs-outcomes"><li><strong>35% improvement in search accuracy</strong></li><li><strong>12% NPS uplift</strong></li><li><strong>200+ hours saved every month</strong></li><li><strong>5 million annual searches affected</strong></li></ul>
-
-      </div>
-    </section>
+<h2>Project outcomes</h2><ul class="cs-outcomes"><li><strong>35% improvement in search accuracy</strong></li><li><strong>12% NPS uplift</strong></li><li><strong>200+ hours saved every month</strong></li><li><strong>5 million annual searches affected</strong></li></ul>
+</CaseStudyHero>
+<section class="cs-phase" aria-label="Project details"><div class="container"><h2 class="cs-phase__heading">Project details</h2><div class="cs-phase__body"><ul><li><strong>Timeline:</strong> 12 months</li><li><strong>Platform:</strong> ServiceNow</li><li><strong>Team:</strong> Product Owner, Developer, UX Researcher, Business Analyst</li></ul></div></div></section>
 
 
     

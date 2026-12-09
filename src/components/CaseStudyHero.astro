@@ -1,0 +1,15 @@
+---
+interface Props { title:string; organisation:string; role:string; sector:string; intro:string; }
+const {title,organisation,role,sector,intro}=Astro.props;
+---
+<section class="cs-hero" aria-labelledby="cs-title">
+  <div class="cs-hero__inner container">
+    <p><a href="/#work">Back to my work</a></p>
+    <h1 id="cs-title" class="cs-hero__title">{title}</h1>
+    <p class="cs-hero__lede">{intro}</p>
+    <dl class="cs-hero__meta">
+      {Object.entries({Organisation:organisation,Role:role,Sector:sector}).map(([label,value])=><div class="cs-hero__meta-item"><dt class="cs-hero__meta-label">{label}</dt><dd class="cs-hero__meta-value">{value}</dd></div>)}
+    </dl>
+    <slot />
+  </div>
+</section>
