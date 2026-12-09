@@ -29,7 +29,6 @@ const homeSummaries = {
 <div class="shell">
 
 <h2 id="work-title">Things I've helped change</h2>
-<p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
 <div class="case-study-grid">
 {projects.map((project) => (
 <article class="project-card case-card"><p class="project-meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{project.title}</a></h3><p>{homeSummaries[project.slug]}</p></article>
