@@ -68,3 +68,8 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Added an explicit `:root[data-theme="dark"]` override with proposed dark palette values. Commit: `0f9f88a`.
 - **Scaffolding only:** the website remains light, no theme switcher or automatic OS preference handling was added, and existing components still rely on legacy colour tokens or hardcoded colours. Dark mode must not be enabled until those are migrated and contrast, images, focus and layout are checked.
 - No manual deployment; build and visual verification outstanding.
+
+## 9 December 2026 — i-Exchange introduction simplification
+- Removed the redundant seven-question expandable Project summary from `src/pages/case-studies/i-exchange.astro`. Its background, research, problem statement, implementation and outcomes are already covered in the narrative sections.
+- Removed summary-only CSS and adjusted section parity selectors to preserve the alternating background treatment after removing a section. No changes to the case-study hero, supporting evidence, outcome details or other case studies.
+- Commit: `e9a1359`. Not manually deployed. Build and browser checks outstanding.
