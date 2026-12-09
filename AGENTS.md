@@ -27,11 +27,11 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 - Use descriptive links and headings; avoid repetitive, unnecessarily long page introductions.
 
 ## Homepage and navigation
-- Home: introduction; organisation logo strip; case study selection; how Sam works; testimonials; portfolio feedback (currently present).
+- Home: introduction; organisation logo strip; case study selection; how Sam works; testimonials; contact CTA with a secondary feedback link.
 - Work index: text-first case study cards; avoid inconsistent thumbnails.
 - About and CV: complementary, not duplicate pages.
 - Footer: dark background matching header, accordion chevrons, with Case studies before About this portfolio.
-- The homepage currently lists six studies. Reducing to three featured studies and replacing the homepage's final feedback CTA with a contact CTA were **ideas discussed, not approved changes**.
+- The homepage currently lists six studies. Reducing to three featured studies remains an unapproved idea. A dedicated contact journey and respondent-role feedback question were approved on 9 December 2026. Do not publish an email address until Sam confirms it.
 
 ## Case studies and supported claims
 - Santander fraud/scam reporting: consolidated 18 processes into two clearer reporting journeys.
