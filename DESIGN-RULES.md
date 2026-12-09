@@ -27,4 +27,4 @@ Compare all six case studies on mobile and desktop for backgrounds, heading size
 
 - Every case study ends with the shared More case studies component (three other projects and a link to all work), after the contact/feedback prompt. Do not add a separate return-to-work chapter or standalone trailing link; the hero already provides one. The shared layout must recognise case-study routes in both production and prefixed development previews.
 
-- Case studies provide accessible previous/next links in shared work order, before contact and recommendations. Horizontal touch swipes are an optional enhancement: ignore vertical/short gestures, screen edges, zoom, multi-touch, interactive evidence and text selection; do not wrap at the first/last study or prevent browser scrolling.
+- Case studies provide accessible previous/next links in shared work order, before contact and recommendations. Horizontal touch swipes are an optional enhancement: ignore vertical/short gestures, screen edges, zoom, multi-touch, interactive evidence and text selection; wrap from the last study to the first and vice versa, without preventing browser scrolling.

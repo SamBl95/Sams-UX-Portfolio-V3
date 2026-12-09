@@ -2,8 +2,8 @@
 import { projects } from "../data/projects.js";
 const slug = Astro.url.pathname.split("/").filter(Boolean).pop();
 const index = projects.findIndex(project => project.slug === slug);
-const previous = index > 0 ? projects[index - 1] : null;
-const next = index >= 0 && index < projects.length - 1 ? projects[index + 1] : null;
+const previous = index >= 0 && projects.length > 1 ? projects[(index - 1 + projects.length) % projects.length] : null;
+const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects.length] : null;
 ---
 {index >= 0 && <nav class="case-pagination" aria-label="Case study navigation">
   <p class="case-pagination__position">Case study {index + 1} of {projects.length}</p>
