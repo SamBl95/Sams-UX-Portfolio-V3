@@ -17,3 +17,15 @@
 .case-card__meta{font-size:.875rem;font-weight:600;color:#44576b;line-height:1.5;margin:0 0 .75rem}
 .case-card__title-link{color:var(--link);text-underline-offset:3px}
 .case-card__title-link:focus-visible{outline:3px solid var(--ink);outline-offset:3px;background:var(--focus);color:var(--ink)}
+
+/* Keep all case-study reading columns aligned with their hero on desktop. */
+.case-study > .cs-phase,
+.case-study > .cs-retro {
+  max-width: none;
+}
+.case-study > .cs-phase > .container,
+.case-study > .cs-retro > .container {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: 0;
+}
