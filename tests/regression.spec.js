@@ -39,9 +39,10 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  const context=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
  const page=await context.newPage();
  await page.goto('/case-studies/capita/');
- const nav=page.getByRole('navigation',{name:'Case study navigation'});
- await expect(nav.locator('a[rel="prev"]')).toHaveAttribute('href','/case-studies/fraud-reporting');
- await expect(nav.locator('a[rel="next"]')).toHaveAttribute('href','/case-studies/i-exchange');
+ const nav=page.locator('[data-case-swipe]');
+ await expect(nav).toBeHidden();
+ await expect(nav).toHaveAttribute('data-previous','/case-studies/fraud-reporting');
+ await expect(nav).toHaveAttribute('data-next','/case-studies/i-exchange');
  const swipe=async(dx,dy,x=195)=>page.locator('.cs-hero__lede').evaluate((el,{dx,dy,x})=>{
   const start=new Touch({identifier:1,target:el,clientX:x,clientY:200});
   const end=new Touch({identifier:1,target:el,clientX:x+dx,clientY:200+dy});
@@ -53,9 +54,9 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  await swipe(150,0,10); await expect(page).toHaveURL(/capita/);
  await swipe(-140,10); await expect(page).toHaveURL(/i-exchange/);
  await swipe(140,10); await expect(page).toHaveURL(/capita/);
- await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('.case-pagination a[rel="prev"]')).toHaveAttribute('href','/case-studies/community');
+ await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/community');
  await swipe(140,10);await expect(page).toHaveURL(/community/);
- await expect(page.locator('.case-pagination a[rel="next"]')).toHaveAttribute('href','/case-studies/fraud-reporting');
+ await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-next','/case-studies/fraud-reporting');
  await swipe(-140,10);await expect(page).toHaveURL(/fraud-reporting/);
  await context.close();
 });

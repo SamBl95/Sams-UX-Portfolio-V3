@@ -5,15 +5,10 @@ const index = projects.findIndex(project => project.slug === slug);
 const previous = index >= 0 && projects.length > 1 ? projects[(index - 1 + projects.length) % projects.length] : null;
 const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects.length] : null;
 ---
-{index >= 0 && <nav class="case-pagination" aria-label="Case study navigation">
-  <div class="case-pagination__links">
-    {previous && <a rel="prev" href={previous.href}><span>← Previous case study</span></a>}
-    {next && <a rel="next" href={next.href}><span>Next case study →</span></a>}
-  </div>
-</nav>}
+{index >= 0 && <div hidden data-case-swipe data-previous={previous?.href} data-next={next?.href}></div>}
 <script is:inline>
 (() => {
-  const nav = document.querySelector('.case-pagination');
+  const nav = document.querySelector('[data-case-swipe]');
   const article = document.querySelector('.case-study');
   if (!nav || !article) return;
   let start = null;
@@ -47,16 +42,12 @@ const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects
     if (!t) return;
     const dx = t.clientX-origin.x, dy = t.clientY-origin.y;
     if (performance.now()-origin.time > 800 || Math.abs(dx) < 100 || Math.abs(dy) > 48 || Math.abs(dx) < Math.abs(dy)*2.5) return;
-    const link = nav.querySelector(dx < 0 ? 'a[rel="next"]' : 'a[rel="prev"]');
-    if (link) window.location.assign(link.href);
+    const destination = dx < 0 ? nav.dataset.next : nav.dataset.previous;
+    if (destination) {
+      const base = window.location.pathname.split('/case-studies/')[0];
+      window.location.assign(base + destination);
+    }
   }, {passive:true});
 })();
 </script>
-<style>
-.case-pagination{display:block;margin:0 0 var(--spacing-32);font-size:var(--type-16)}
-.case-pagination__links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-16)}
-.case-pagination__links a{display:flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--color-link);overflow-wrap:anywhere}
-.case-pagination__links a[rel="next"]{grid-column:2;justify-content:flex-end;text-align:right}
-.case-pagination__links a:focus-visible{background:var(--focus);color:var(--ink)}
 
-</style>
