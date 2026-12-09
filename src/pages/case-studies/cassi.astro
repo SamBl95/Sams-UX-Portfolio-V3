@@ -4,15 +4,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 ---
 <BaseLayout title="Cassi: AI Chatbot Feedback Redesign | Samuel Blake">
 <article class="case-study">
-<CaseStudyHero title="Cassi: AI chatbot feedback redesign" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"Three weeks, zero budget and a graphic design competition later, I improved feedback form submissions by 30% on an AI colleague assistant."}>
+<CaseStudyHero title="Cassi: AI chatbot feedback redesign" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"Three weeks, zero budget and a graphic design competition later, I improved feedback form submissions by 30% on an AI colleague assistant."} metrics={[["30%","Increase in feedback submissions"],["3 weeks","Delivery window"],["30 of 30","Guard railed responses had an audience selected in the first month"]]} contents={[["cs-summary-heading","Project summary"],["phase-background","Background: A new problem to solve"],["phase-empathise","Empathise: Quick research, clear findings"],["phase-define","Define: Understanding the problem"],["phase-ideate","Ideate: Three days to hand over designs"],["phase-prototype","Prototype: Turning ideas into something testable"],["phase-test","Test: Rapid validation on the final day"],["phase-solution","Final product: Cassi"],["phase-results","Results: Right on time!"],["cs-retro-heading","Retrospective: What I'd do differently"]]} details={[]}>
 
-<h2>Project outcomes</h2>
-<ul class="cs-outcomes">
-<li><strong>30% increase in feedback submissions</strong>, delivered within three weeks at no additional development cost.</li>
-<li><strong>All 30 guard railed responses had an audience selected</strong> in the first month after release. Before the update, 1 in 3 had no audience selected.</li>
-</ul>
+
 </CaseStudyHero>
-<section class="cs-phase" aria-label="Project details"><div class="container"><h2 class="cs-phase__heading">Project details</h2><div class="cs-phase__body"><ul><li><strong>Platform:</strong> Colleague Assist (web)</li></ul></div></div></section>
+
+
 
 
 
@@ -396,7 +393,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
     
 <p><a href="/#work">Back to my work</a></p>
-</article>
+<section class="cs-phase" aria-label="Additional outcomes"><div class="container"><h2 class="cs-phase__heading">Project outcomes in detail</h2><div class="cs-phase__body">
+<ul class="cs-outcomes">
+<li><strong>30% increase in feedback submissions</strong>, delivered within three weeks at no additional development cost.</li>
+<li><strong>All 30 guard railed responses had an audience selected</strong> in the first month after release. Before the update, 1 in 3 had no audience selected.</li>
+</ul><p><strong>Platform:</strong> Colleague Assist (web)</p></div></div></section></article>
 </BaseLayout>
 <style>
 .case-study{max-width:960px}.case-study section{max-width:760px}.case-study h1{font-size:clamp(36px,5vw,52px)}.case-study h3{margin-top:28px}.case-study h4{font-size:18px;font-weight:700;margin:16px 0 8px}.case-study .cs-hero__lede{font-size:24px;line-height:1.4}.case-study .cs-hero__metrics,.case-study .cs-retro__grid{list-style:none;padding:0;margin:24px 0}.cs-hero__metrics li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}.cs-hero__metric-value{font-size:24px;font-weight:700;min-width:96px}.cs-hero__meta,.cs-summary__list{margin:24px 0}.cs-hero__meta-item{display:grid;grid-template-columns:minmax(112px,1fr) 2fr;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.case-study dt{font-weight:700}.case-study dd{margin:0}.cs-summary__item{margin:0 0 24px}.cs-summary__item dt{margin-bottom:8px}.contents{margin:32px 0 48px;max-width:760px;border-left:4px solid var(--accent);padding-left:20px}.contents ul{list-style:disc;padding-left:24px;margin:0}.contents li{margin:8px 0}.case-study figure{margin:24px 0 32px}.case-study img{display:block;max-width:100%;height:auto}.case-study figcaption{font-size:16px;color:var(--muted);margin-top:12px;max-width:66ch}.case-study .cs-two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.case-study .cs-two-col figure{margin:0 0 24px}.annotation{border-left:4px solid var(--line);padding-left:16px;margin:16px 0}.annotation p{margin:4px 0 0}.case-study blockquote{border-left:4px solid var(--accent);padding:8px 0 8px 20px;margin:24px 0}.case-study blockquote p{margin:0;font-weight:700}.case-study section{scroll-margin-top:24px}.case-study .cs-retro__item{margin-bottom:24px}@media(max-width:640px){.case-study .cs-two-col{grid-template-columns:1fr;gap:0}.cs-hero__metric-value{min-width:80px;font-size:22px}.case-study .cs-hero__lede{font-size:20px}}
