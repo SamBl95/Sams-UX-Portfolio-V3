@@ -122,3 +122,6 @@ Check live repository files before editing. Record meaningful decisions, commits
 ## 9 December 2026 — i-Exchange editorial hierarchy
 - Implemented Sam-approved audit: removed redundant headings, promoted long/short-term delivery labels to H3, changed research and metric labels to non-heading text, reduced repeated prose and excessive emphasis, and simplified borders around evidence while retaining disclosure controls and all images. Kept 11.7% exact NPS outcome in prose and rounded metric in the outcome list.
 - Documented reference editorial rules in DESIGN-RULES.md. Development only; browser visual and keyboard regression checks outstanding.
+
+## 9 December 2026 — About and CV background rhythm
+- Wrapped each of the five sections on About and CV in the shared shell; added a shared full-width editorial layout with white/mist alternation and 32–64px responsive section padding, matching the homepage. Preserved copy, work history, links, CV download, photo and credential badge. Development only; visual verification pending.

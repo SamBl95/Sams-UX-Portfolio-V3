@@ -21,3 +21,6 @@ Compare all six case studies on mobile and desktop for backgrounds, heading size
 
 ## Editorial hierarchy reference: i-Exchange
 - A heading introduces a meaningful topic, not every thought or a short list label. Use plain body text for transitions and evidence; convert real subsection labels from inline bold into H3. Keep list labels compact and distinct from headings. Preserve actual quotes; do not use blockquote for the author's own analysis or workshop prompts. Use selective emphasis for substantive problem statements or significant evidence. Interactive disclosure controls need clear affordances and focus, not decorative frames. Remove redundant repetition only where the original claim remains supported elsewhere.
+
+## About and CV
+- Use the same full-width white/mist alternating section bands as the homepage, starting with white. Keep content inside the shared responsive shell. Section padding uses 32–64px tokens with no inter-section margin. Existing content and local evidence/credential presentation remain intact.

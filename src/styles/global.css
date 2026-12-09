@@ -204,3 +204,13 @@
 .case-study.case-study .cs-summary__item:last-child {
   border-bottom: 0;
 }
+
+/* About and CV share the homepage's full-width editorial section rhythm. */
+main.editorial-main { padding-block: 0; }
+.editorial-main > section {
+  margin: 0;
+  padding-block: clamp(var(--spacing-32), 5vw, var(--spacing-64));
+  background: var(--color-background);
+}
+.editorial-main > section:nth-of-type(even) { background: var(--color-surface); }
+.editorial-main > section > .shell > :last-child { margin-bottom: 0; }
