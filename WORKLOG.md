@@ -146,3 +146,6 @@ Check live repository files before editing. Record meaningful decisions, commits
 - GitHub Actions one-off lockfile generation succeeded; verified committed package-lock.json (177092 bytes) at 3e7de20. Removed temporary workflow and switched both CI builds to npm ci. Final CI verification pending.
 
 - Expanded GDS to Government Digital Service (GDS) on the homepage for readers unfamiliar with the acronym. Development only.
+
+## 9 December 2026 — Capita case study evidence
+- Expanded the case study with owner-confirmed evidence of triangulation, handling uncertainty, multidisciplinary validation, reusable Smaply blueprinting standards, supplier feedback and independently delivered live-service improvements included in assessment evidence. Distinguished expert review from direct user research; no assessment result claimed. Retained anonymisation and omitted reasons for access restrictions and sensitive project specifics. Development only; CI and owner confidentiality review pending.
