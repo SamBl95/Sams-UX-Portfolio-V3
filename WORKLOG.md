@@ -162,3 +162,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Simplified Matalan case study role to UX Designer throughout, and updated the shared hero on all six case studies to place the organisation alongside My role instead of displaying it beneath the heading or showing Sector. Preserved sector data for project recommendations and all other page content. Development only; visual verification pending.
 
 - Reordered shared case study hero metadata to Organisation first, My role second, as requested. Development only.
+
+- Added shared sequential case study navigation and optional deliberate horizontal touch swipes, using the existing project order without wraparound. Preserved related recommendations, normal links and native gesture defaults; added synthetic touch and navigation regression test. Development only; CI and real-device gesture verification pending.

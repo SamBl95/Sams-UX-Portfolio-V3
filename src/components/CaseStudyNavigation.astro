@@ -1,0 +1,67 @@
+---
+import { projects } from "../data/projects.js";
+const slug = Astro.url.pathname.split("/").filter(Boolean).pop();
+const index = projects.findIndex(project => project.slug === slug);
+const previous = index > 0 ? projects[index - 1] : null;
+const next = index >= 0 && index < projects.length - 1 ? projects[index + 1] : null;
+---
+{index >= 0 && <nav class="case-pagination" aria-label="Case study navigation">
+  <p class="case-pagination__position">Case study {index + 1} of {projects.length}</p>
+  <div class="case-pagination__links">
+    {previous && <a rel="prev" href={previous.href}><span>← Previous case study</span><strong>{previous.title}</strong></a>}
+    {next && <a rel="next" href={next.href}><span>Next case study →</span><strong>{next.title}</strong></a>}
+  </div>
+  <p class="case-pagination__hint">You can also swipe left or right to move between case studies.</p>
+</nav>}
+<script is:inline>
+(() => {
+  const nav = document.querySelector('.case-pagination');
+  const article = document.querySelector('.case-study');
+  if (!nav || !article) return;
+  let start = null;
+  const interactive = 'a,button,input,textarea,select,label,summary,details,figure,img,svg,table,[contenteditable],[role="button"],[data-no-swipe]';
+  const blocked = target => {
+    if (!(target instanceof Element) || target.closest(interactive) || document.querySelector('dialog[open]')) return true;
+    for (let el = target; el && el !== article; el = el.parentElement) {
+      if (el.scrollWidth > el.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true;
+    }
+    return false;
+  };
+  article.addEventListener('touchstart', event => {
+    start = null;
+    if (event.touches.length !== 1 || blocked(event.target) || (window.visualViewport && window.visualViewport.scale > 1.01) || window.getSelection()?.toString()) return;
+    const t = event.touches[0];
+    if (t.clientX < 32 || t.clientX > innerWidth - 32) return;
+    start = {x:t.clientX,y:t.clientY,id:t.identifier,time:performance.now()};
+  }, {passive:true});
+  article.addEventListener('touchmove', event => {
+    if (!start) return;
+    if (event.touches.length !== 1) { start = null; return; }
+    const t = event.touches[0];
+    if (t.identifier !== start.id || Math.abs(t.clientY-start.y) > 48) start = null;
+  }, {passive:true});
+  article.addEventListener('touchcancel', () => { start = null; }, {passive:true});
+  article.addEventListener('touchend', event => {
+    const origin = start;
+    start = null;
+    if (!origin || event.touches.length || blocked(event.target) || window.getSelection()?.toString()) return;
+    const t = Array.from(event.changedTouches).find(t => t.identifier === origin.id);
+    if (!t) return;
+    const dx = t.clientX-origin.x, dy = t.clientY-origin.y;
+    if (performance.now()-origin.time > 800 || Math.abs(dx) < 100 || Math.abs(dy) > 48 || Math.abs(dx) < Math.abs(dy)*2.5) return;
+    const link = nav.querySelector(dx < 0 ? 'a[rel="next"]' : 'a[rel="prev"]');
+    if (link) window.location.assign(link.href);
+  }, {passive:true});
+})();
+</script>
+<style>
+.case-pagination{display:block;margin-block:var(--spacing-32);font-size:var(--type-16)}
+.case-pagination__position{color:var(--color-text-muted);margin:0 0 var(--spacing-12)}
+.case-pagination__links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-16)}
+.case-pagination__links a{display:flex;flex-direction:column;gap:var(--spacing-4);padding:var(--spacing-12);background:var(--color-surface);border:0;min-height:44px;text-decoration:underline;overflow-wrap:anywhere}
+.case-pagination__links a[rel="next"]{grid-column:2}
+.case-pagination__links a:focus-visible{background:var(--focus);color:var(--ink)}
+.case-pagination__hint{display:none;color:var(--color-text-muted);margin:var(--spacing-12) 0 0}
+@media(any-pointer:coarse){.case-pagination__hint{display:block}}
+@media(max-width:480px){.case-pagination__links{grid-template-columns:1fr}.case-pagination__links a[rel="next"]{grid-column:1}}
+</style>

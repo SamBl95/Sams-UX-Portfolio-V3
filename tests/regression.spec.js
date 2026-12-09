@@ -33,3 +33,26 @@ for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','co
  await expect(page.locator('main > section').last()).toHaveClass('next-work');
  await expect(page.locator('.case-study a[href="/#work"]')).toHaveCount(1);
 });
+
+test('case study sequential navigation and touch gestures',async({browser})=>{
+ const context=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
+ const page=await context.newPage();
+ await page.goto('/case-studies/capita/');
+ const nav=page.getByRole('navigation',{name:'Case study navigation'});
+ await expect(nav.locator('a[rel="prev"]')).toHaveAttribute('href','/case-studies/fraud-reporting');
+ await expect(nav.locator('a[rel="next"]')).toHaveAttribute('href','/case-studies/i-exchange');
+ const swipe=async(dx,dy,x=195)=>page.locator('.cs-hero__lede').evaluate((el,{dx,dy,x})=>{
+  const start=new Touch({identifier:1,target:el,clientX:x,clientY:200});
+  const end=new Touch({identifier:1,target:el,clientX:x+dx,clientY:200+dy});
+  el.dispatchEvent(new TouchEvent('touchstart',{bubbles:true,touches:[start],changedTouches:[start]}));
+  el.dispatchEvent(new TouchEvent('touchmove',{bubbles:true,touches:[end],changedTouches:[end]}));
+  el.dispatchEvent(new TouchEvent('touchend',{bubbles:true,touches:[],changedTouches:[end]}));
+ },{dx,dy,x});
+ await swipe(-20,140); await expect(page).toHaveURL(/capita/);
+ await swipe(150,0,10); await expect(page).toHaveURL(/capita/);
+ await swipe(-140,10); await expect(page).toHaveURL(/i-exchange/);
+ await swipe(140,10); await expect(page).toHaveURL(/capita/);
+ await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('.case-pagination a[rel="prev"]')).toHaveCount(0);
+ await page.goto('/case-studies/community/');await expect(page.locator('.case-pagination a[rel="next"]')).toHaveCount(0);
+ await context.close();
+});
