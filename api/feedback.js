@@ -9,10 +9,17 @@ export default async function handler(req,res) {
   let body=req.body;
   try { if(typeof body==='string') body=JSON.parse(body); } catch { return res.status(400).json({error:'Invalid response'}); }
   if(!body || typeof body!=='object') return res.status(400).json({error:'Invalid response'});
-  const {clarityRating,feedback,device,website}=body;
+  const {understanding,concerns,answered,feedback,device,website}=body;
   if(website) return res.status(400).json({error:'Unable to submit'});
-  if(!['1','2','3','4','5'].includes(clarityRating)||typeof feedback!=='string'||feedback.length>1000||!['mobile','tablet','desktop'].includes(device)) return res.status(400).json({error:'Check your response'});
-  const record={clarityRating:Number(clarityRating),feedback:feedback.trim(),viewportCategory:device,page:'/feedback',submittedAt:new Date().toISOString()};
+  const validConcerns=['contribution','outcomes','process','relevance','nothing','other'];
+  if(!['yes','partially','no','not-looking'].includes(understanding)
+  || !['yes','partially','no','no-questions'].includes(answered)
+  || !Array.isArray(concerns) || concerns.length>validConcerns.length
+  || !concerns.every(v=>validConcerns.includes(v)) || new Set(concerns).size!==concerns.length
+  || (concerns.includes('nothing')&&concerns.length>1)
+  || typeof feedback!=='string'||feedback.length>1000
+  || !['mobile','tablet','desktop'].includes(device)) return res.status(400).json({error:'Check your response'});
+  const record={understanding,concerns,answered,feedback:feedback.trim(),viewportCategory:device,page:'/feedback',submittedAt:new Date().toISOString()};
   try {
     await put('feedback/'+randomUUID()+'.json',JSON.stringify(record),{access:'private',contentType:'application/json'});
     return res.status(201).json({ok:true});
