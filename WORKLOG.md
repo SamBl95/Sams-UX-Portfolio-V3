@@ -168,3 +168,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Updated sequential case study navigation to loop in both directions, including previous/next links; updated regression test for both boundary swipes and design rules. Existing gesture safeguards retained. Development only; CI and real-device verification pending.
 
 - Moved swipe instruction into the shared case study hero above the title, visible only on touch-capable viewports below 768px. Removed the duplicate footer hint and added mobile/desktop visibility regression coverage. Development only; browser verification pending.
+
+- Reduced the mobile swipe hint to muted 12px “Swipe for next” text, aligned at the top right alongside the back link; no additional row or icon. Development only; visual verification pending.

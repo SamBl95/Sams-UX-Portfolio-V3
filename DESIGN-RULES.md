@@ -29,4 +29,4 @@ Compare all six case studies on mobile and desktop for backgrounds, heading size
 
 - Case studies provide accessible previous/next links in shared work order, before contact and recommendations. Horizontal touch swipes are an optional enhancement: ignore vertical/short gestures, screen edges, zoom, multi-touch, interactive evidence and text selection; wrap from the last study to the first and vice versa, without preventing browser scrolling.
 
-- Display a concise swipe hint above the case study title on touch-capable mobile widths below 768px only. Keep it non-interactive and avoid repeating the hint in the footer.
+- Display the discreet 12px muted “Swipe for next” hint at the top right of the hero, alongside the back link, on touch-capable mobile widths below 768px only. Keep it non-interactive and avoid repeating it in the footer.
