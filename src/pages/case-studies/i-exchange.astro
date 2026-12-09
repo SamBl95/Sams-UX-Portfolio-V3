@@ -16,56 +16,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
     
 
-    <section class="cs-summary" aria-labelledby="cs-summary-heading">
-      <div class="cs-summary__inner container">
 
-        <h2 id="cs-summary-heading" class="cs-summary__heading">Project summary</h2>
-
-        <div class="cs-summary__list">
-
-          <details class="cs-summary__item"><summary>What's i-Exchange?</summary><p class="cs-summary__answer">
-              i-Exchange (or information exchange) is a process knowledge base used by frontline
-              colleagues at Santander during every customer interaction. Simply put, it's a big
-              instruction manual for banking processes.
-            </p></details>
-
-          <details class="cs-summary__item"><summary>How did I get involved?</summary><p class="cs-summary__answer">
-              While working in fraud prevention, I used i-Exchange to serve customers. I thought
-              I could improve i-Exchange, so I approached the Product Owner, who recruited me as
-              a UX Designer / Business Analyst.
-            </p></details>
-
-          <details class="cs-summary__item"><summary>What was the problem statement?</summary><p class="cs-summary__answer">
-              "i-Exchange is not effectively providing colleagues with the information they need
-              to carry out their work, preventing customers from receiving support."
-            </p></details>
-
-          <details class="cs-summary__item"><summary>What did my research show?</summary><p class="cs-summary__answer">
-              My research revealed two major pain points: trouble with the search engine and
-              difficulty finding relevant content. Additionally, the navigation was confusing
-              and the UI outdated.
-            </p></details>
-
-          <details class="cs-summary__item"><summary>Why does this matter?</summary><p class="cs-summary__answer">
-              With 5 million searches every year, i-Exchange was costing the business money in
-              wasted time. Every time a colleague was struggling to use i-Exchange, a customer
-              was waiting longer to have their query resolved.
-            </p></details>
-
-          <details class="cs-summary__item"><summary>What did I do?</summary><p class="cs-summary__answer">
-              Over 12 months, I implemented a new AI search engine, personalisation features,
-              a UI overhaul, and solved 34 usability issues and bugs.
-            </p></details>
-
-          <details class="cs-summary__item"><summary>What was the result?</summary><p class="cs-summary__answer">
-              I achieved a 12% increase in Net Promoter Score (NPS), 35% improvement in search
-              accuracy, and a 50% drop in searches. My work saved several hundred hours per month
-              for the business, and significantly enhanced user and customer experience.
-            </p></details>
-
-        </div>
-      </div>
-    </section>
 
 
     
@@ -842,11 +793,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
     <p><a href="/#work">Back to my work</a></p></article></BaseLayout>
 <style>
-.case-study{max-width:960px}.case-study section{max-width:760px}.case-study h1{font-size:clamp(36px,5vw,52px)}.case-study h3{margin-top:28px}.case-study h4{font-size:18px;font-weight:700;margin:16px 0 8px}.case-study .cs-hero__lede{font-size:24px;line-height:1.4}.case-study .cs-hero__metrics,.case-study .cs-retro__grid{list-style:none;padding:0;margin:24px 0}.cs-hero__metrics li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}.cs-hero__metric-value{font-size:24px;font-weight:700;min-width:96px}.cs-hero__meta,.cs-summary__list{margin:24px 0}.cs-hero__meta-item{display:grid;grid-template-columns:minmax(112px,1fr) 2fr;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.case-study dt{font-weight:700}.case-study dd{margin:0}.cs-summary__item{margin:0 0 24px}.cs-summary__item dt{margin-bottom:8px}.contents{margin:32px 0 48px;max-width:760px;border-left:4px solid var(--accent);padding-left:20px}.contents ul{list-style:disc;padding-left:24px;margin:0}.contents li{margin:8px 0}.case-study figure{margin:24px 0 32px}.case-study img{display:block;max-width:100%;height:auto}.case-study figcaption{font-size:16px;color:var(--muted);margin-top:12px;max-width:66ch}.case-study .cs-two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.case-study .cs-two-col figure{margin:0 0 24px}.annotation{border-left:4px solid var(--line);padding-left:16px;margin:16px 0}.annotation p{margin:4px 0 0}.case-study blockquote{border-left:4px solid var(--accent);padding:8px 0 8px 20px;margin:24px 0}.case-study blockquote p{margin:0;font-weight:700}.case-study section{scroll-margin-top:24px}.case-study .cs-retro__item{margin-bottom:24px}@media(max-width:640px){.case-study .cs-two-col{grid-template-columns:1fr;gap:0}.cs-hero__metric-value{min-width:80px;font-size:22px}.case-study .cs-hero__lede{font-size:20px}}
-.case-study .cs-phase,.case-study .cs-retro{max-width:none;margin-top:0;padding:48px 0;border-top:1px solid var(--line)}.case-study .cs-phase:nth-of-type(even),.case-study .cs-retro{background:var(--surface);box-shadow:0 0 0 100vmax var(--surface);clip-path:inset(0 -100vmax)}.case-study .cs-phase>.container,.case-study .cs-retro>.container{max-width:760px;margin:0}.case-study .cs-phase h2,.case-study .cs-retro h2{margin-bottom:28px}.case-study .cs-phase h3{margin-top:32px}.case-study .contents{margin-bottom:48px}.case-study .cs-retro+ p{margin-top:32px}@media(max-width:640px){.case-study .cs-phase,.case-study .cs-retro{padding-block:32px}.case-study .cs-phase h2,.case-study .cs-retro h2{margin-bottom:24px}}
-.case-study .cs-summary__list{margin:16px 0 0}.case-study .cs-summary__item{margin:0;border-bottom:1px solid var(--line)}.case-study .cs-summary__item:first-child{border-top:1px solid var(--line)}.case-study .cs-summary__item summary{cursor:pointer;color:var(--link);font-weight:700;padding:16px 32px 16px 0;position:relative;list-style:none}.case-study .cs-summary__item summary::-webkit-details-marker{display:none}.case-study .cs-summary__item summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px}.case-study .cs-summary__item[open] summary::after{content:"−"}.case-study .cs-summary__item summary:focus-visible{outline:3px solid var(--ink);background:var(--focus);color:var(--ink)}.case-study .cs-summary__answer{padding:0 0 16px;margin:0}.case-study .cs-summary{margin-bottom:48px}.case-study .cs-hero__meta-item{padding:8px 0}
+.case-study{max-width:960px}.case-study section{max-width:760px}.case-study h1{font-size:clamp(36px,5vw,52px)}.case-study h3{margin-top:28px}.case-study h4{font-size:18px;font-weight:700;margin:16px 0 8px}.case-study .cs-hero__lede{font-size:24px;line-height:1.4}.case-study .cs-hero__metrics,.case-study .cs-retro__grid{list-style:none;padding:0;margin:24px 0}.cs-hero__metrics li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}.cs-hero__metric-value{font-size:24px;font-weight:700;min-width:96px}.cs-hero__meta{margin:24px 0}.cs-hero__meta-item{display:grid;grid-template-columns:minmax(112px,1fr) 2fr;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.case-study dt{font-weight:700}.case-study dd{margin:0}.contents{margin:32px 0 48px;max-width:760px;border-left:4px solid var(--accent);padding-left:20px}.contents ul{list-style:disc;padding-left:24px;margin:0}.contents li{margin:8px 0}.case-study figure{margin:24px 0 32px}.case-study img{display:block;max-width:100%;height:auto}.case-study figcaption{font-size:16px;color:var(--muted);margin-top:12px;max-width:66ch}.case-study .cs-two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.case-study .cs-two-col figure{margin:0 0 24px}.annotation{border-left:4px solid var(--line);padding-left:16px;margin:16px 0}.annotation p{margin:4px 0 0}.case-study blockquote{border-left:4px solid var(--accent);padding:8px 0 8px 20px;margin:24px 0}.case-study blockquote p{margin:0;font-weight:700}.case-study section{scroll-margin-top:24px}.case-study .cs-retro__item{margin-bottom:24px}@media(max-width:640px){.case-study .cs-two-col{grid-template-columns:1fr;gap:0}.cs-hero__metric-value{min-width:80px;font-size:22px}.case-study .cs-hero__lede{font-size:20px}}
+.case-study .cs-phase,.case-study .cs-retro{max-width:none;margin-top:0;padding:48px 0;border-top:1px solid var(--line)}.case-study .cs-phase:nth-of-type(odd),.case-study .cs-retro{background:var(--surface);box-shadow:0 0 0 100vmax var(--surface);clip-path:inset(0 -100vmax)}.case-study .cs-phase>.container,.case-study .cs-retro>.container{max-width:760px;margin:0}.case-study .cs-phase h2,.case-study .cs-retro h2{margin-bottom:28px}.case-study .cs-phase h3{margin-top:32px}.case-study .contents{margin-bottom:48px}.case-study .cs-retro+ p{margin-top:32px}@media(max-width:640px){.case-study .cs-phase,.case-study .cs-retro{padding-block:32px}.case-study .cs-phase h2,.case-study .cs-retro h2{margin-bottom:24px}}.case-study .cs-hero__meta-item{padding:8px 0}
 .case-study .cs-outcomes{list-style:disc;padding-left:24px;margin:16px 0 24px;max-width:66ch}.case-study .cs-outcomes li{padding-left:4px;margin-bottom:12px}
-.team-grid{display:grid;gap:24px;margin:24px 0}.cs-team-card{display:grid;grid-template-columns:96px 1fr;gap:8px 16px;align-items:start}.cs-team-card h4{grid-column:2;margin:0}.cs-team-card img{grid-column:1;grid-row:1 / span 2;width:96px}.cs-team-card p{grid-column:2;margin:0}.cs-editorial-list{list-style:none;padding:0}.cs-editorial-list li{border-bottom:1px solid var(--line);padding:12px 0}.cs-artifact-grid{display:grid;gap:16px}.cs-artifact-grid figure{margin:12px 0}.case-study .cs-phase:nth-of-type(odd){background:transparent}.case-study .cs-retro:nth-of-type(odd){background:transparent;box-shadow:none;clip-path:none}
+.team-grid{display:grid;gap:24px;margin:24px 0}.cs-team-card{display:grid;grid-template-columns:96px 1fr;gap:8px 16px;align-items:start}.cs-team-card h4{grid-column:2;margin:0}.cs-team-card img{grid-column:1;grid-row:1 / span 2;width:96px}.cs-team-card p{grid-column:2;margin:0}.cs-editorial-list{list-style:none;padding:0}.cs-editorial-list li{border-bottom:1px solid var(--line);padding:12px 0}.cs-artifact-grid{display:grid;gap:16px}.cs-artifact-grid figure{margin:12px 0}.case-study .cs-phase:nth-of-type(even){background:transparent}.case-study .cs-retro:nth-of-type(odd){background:transparent;box-shadow:none;clip-path:none}
 .case-study .cs-two-col__media{min-width:0}.case-study .cs-two-col__content{min-width:0}.case-study .cs-artifact-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.case-study .cs-hero__meta-item dd{grid-column:2}.case-study .cs-hero__meta-item dt{grid-row:1}.case-study .cs-editorial-list--numbered{list-style:decimal;padding-left:24px}.comparison-intro{margin:2rem 0 1rem}.comparison-gallery{display:grid;gap:1rem;margin:1.5rem 0 2rem}.comparison-panel{border:2px solid var(--line);background:var(--canvas)}.comparison-panel>summary,.prototype-gallery>summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;font-size:1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}.comparison-panel>summary:hover,.prototype-gallery>summary:hover{background:var(--surface)}.comparison-panel>summary:focus-visible,.prototype-gallery>summary:focus-visible,.comparison-notes>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.comparison-panel[open]>summary{background:var(--surface);border-bottom:1px solid var(--line)}.comparison-summary-hint{font-size:.85rem;font-weight:400}.comparison-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding:1.25rem}.comparison-pair figure{margin:0;min-width:0}.comparison-label{display:block;font-weight:700;padding:.5rem .75rem;background:var(--surface);margin-bottom:.5rem}.comparison-pair img{width:100%;height:auto;display:block;border:1px solid var(--line)}.comparison-pair figcaption{padding:.5rem 0}.comparison-notes{margin:0 1.25rem 1.25rem;border-top:1px solid var(--line)}.comparison-notes>summary{cursor:pointer;padding:1rem 0;font-weight:700}.comparison-note-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.comparison-note-columns li{margin:.65rem 0}.prototype-gallery{border:1px solid var(--line);margin:1rem 0}.prototype-gallery>.cs-before-after{padding:1rem}.prototype-gallery>summary{font-size:1rem}@media(max-width:700px){.comparison-pair,.comparison-note-columns{grid-template-columns:1fr}.comparison-summary-hint{font-size:.75rem}.comparison-pair{padding:.75rem}.comparison-notes{margin:0 .75rem .75rem}}
 .case-study .cs-metric-grid__item{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}.case-study .cs-metric-grid__label{order:0;margin:0;font-size:1.1rem;line-height:1.35}.case-study .cs-metric-grid__value{order:1;margin:0;line-height:1.1}.case-study .cs-metric-grid__body{order:2;margin:0;line-height:1.55}
 </style>
