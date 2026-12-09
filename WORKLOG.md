@@ -56,3 +56,9 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Commits: `e51d499`, `6acfa65` on GitHub `main`.
 - No manual deployment requested or triggered by the assistant. Build and visual verification are still outstanding.
 - Other compressed files, including homepage CSS and longer case-study pages, remain for separate small reviews; do not treat this as a complete codebase formatting pass.
+
+## 9 December 2026 — spacing token consolidation
+- Audited CSS custom-property references in Astro/CSS/JS source files and inspected the design-system spacing demonstration, including dynamically constructed token names.
+- Removed the six unused legacy `--space-1` through `--space-6` aliases from `src/styles/tokens.css`; retained the complete `--spacing-4` through `--spacing-96` scale because the design-system page demonstrates all twelve sizes.
+- Reformatted the token definitions into colour, typography and spacing sections. Existing values and references are unchanged. Commit: `3b23e67`.
+- No manual deployment. Build and browser verification remain outstanding; Vercel reported a daily deployment limit during the preceding attempt.
