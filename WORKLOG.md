@@ -144,3 +144,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Added temporary development-only workflow to generate and audit a lockfile in GitHub, then commit only that file without force-pushing. Awaiting verified result; remove workflow and switch to npm ci after success.
 
 - GitHub Actions one-off lockfile generation succeeded; verified committed package-lock.json (177092 bytes) at 3e7de20. Removed temporary workflow and switched both CI builds to npm ci. Final CI verification pending.
+
+- Expanded GDS to Government Digital Service (GDS) on the homepage for readers unfamiliar with the acronym. Development only.
