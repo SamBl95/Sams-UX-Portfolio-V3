@@ -147,7 +147,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               The heuristic review surfaced problems across Home, Search and Articles. To include
               all of my findings here would be too much, but the biggest issues were clear.
             </p>
-            <ol class="cs-editorial-list cs-editorial-list--numbered" aria-label="Heuristic analysis findings">
+            <ul class="cs-editorial-list cs-editorial-list--findings" aria-label="Heuristic analysis findings">
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">The homepage lacked hierarchy</h4>
                 <p class="cs-editorial-list__body">A cluttered navigation bar, no audience filters, a decorative hero section, and a mixed communications list made important information harder to scan than it needed to be.</p>
@@ -160,7 +160,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
                 <h4 class="cs-editorial-list__title">Results did not support confident decisions</h4>
                 <p class="cs-editorial-list__body">Article metadata was limited to title and ID, so colleagues had to open articles before judging relevance. Role and audience context were invisible at the moment of choice.</p>
               </li>
-            </ol>
+            </ul>
 
             
 
@@ -858,6 +858,8 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cs-editorial-list { list-style: none; padding: 0; }
 .case-study .cs-editorial-list li { border-bottom: 1px solid var(--line); padding: .75rem 0; }
 .case-study .cs-editorial-list--numbered { list-style: decimal; padding-left: 1.5rem; }
+.case-study .cs-editorial-list--findings { list-style: none; padding-left: 0; margin-left: 0; }
+.case-study .cs-editorial-list--findings > li { padding-left: 0; }
 .case-study .cs-research-methods {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 2rem; list-style: none; padding: 0; margin: 1.5rem 0 2rem;
