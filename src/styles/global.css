@@ -176,3 +176,50 @@
   border-left: 0;
   padding-left: 0;
 }
+
+/* Shared expandable project summary, matching the original Community pattern. */
+.case-study.case-study > .cs-summary {
+  width: 100%;
+  max-width: 100%;
+  margin: 2rem 0 2.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.case-study.case-study > .cs-summary > .cs-summary__inner {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.case-study.case-study .cs-summary__list { margin: 1rem 0 0; }
+.case-study.case-study .cs-summary__item {
+  margin: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+}
+.case-study.case-study .cs-summary__item:last-child { border-bottom: 1px solid var(--line); }
+.case-study.case-study .cs-summary__item > summary {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+  padding: 1rem 2.5rem 1rem 0;
+  color: var(--link);
+  font-weight: 700;
+}
+.case-study.case-study .cs-summary__item > summary::-webkit-details-marker { display: none; }
+.case-study.case-study .cs-summary__item > summary::after {
+  content: "+";
+  position: absolute;
+  right: .25rem;
+  top: .7rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+.case-study.case-study .cs-summary__item[open] > summary::after { content: "−"; }
+.case-study.case-study .cs-summary__item > summary:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.case-study.case-study .cs-summary__answer { margin: 0; padding: 0 0 1rem; max-width: none; }
