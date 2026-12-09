@@ -10,13 +10,17 @@ const relatedSummaries = {
 };
 const relatedProjects = projects.map(project => ({...project,summary:relatedSummaries[project.slug]}));
 const current = Astro.url.pathname.split("/").filter(Boolean).pop();
-const remaining = relatedProjects.filter(project => project.slug !== current);
+const currentProject = relatedProjects.find(project => project.slug === current);
+const remaining = relatedProjects
+  .filter(project => project.slug !== current)
+  .sort((a, b) => Number(b.sector === currentProject?.sector) - Number(a.sector === currentProject?.sector))
+  .slice(0, 3);
 ---
 <section class="next-work" aria-labelledby="next-work-heading">
   <div class="next-work__top">
     <h2 id="next-work-heading">Keep exploring</h2>
   </div>
-  <div class="next-work__track" tabindex="0" role="region" aria-label="More case studies, horizontally scrollable">
+  <div class="next-work__grid">
     {remaining.map(project => (
       <article class="next-work__card case-card">
         <p class="next-work__meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p>
@@ -25,7 +29,7 @@ const remaining = relatedProjects.filter(project => project.slug !== current);
       </article>
     ))}
   </div>
-  <p class="next-work__all"><a href="/#work">See all six case studies</a></p>
+  <p class="next-work__all"><a href="/work">See all six case studies</a></p>
 </section>
 <style>
 .next-work {
@@ -48,25 +52,13 @@ const remaining = relatedProjects.filter(project => project.slug !== current);
   margin-bottom: .45rem;
 }
 
-.next-work__track {
-  display: flex;
+.next-work__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: 2px;
-  overscroll-behavior-inline: contain;
-  padding: 2px 2px 1rem;
-  scrollbar-width: thin;
-}
-
-.next-work__track:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
 }
 
 .next-work__card {
-  scroll-snap-align: start;
-  flex: 0 0 clamp(250px, 36%, 340px);
   background: var(--case-card-background);
   border-top: 4px solid var(--accent);
   padding: 1.25rem;
@@ -88,13 +80,17 @@ const remaining = relatedProjects.filter(project => project.slug !== current);
   font-size: .95rem;
 }
 
+@media (min-width: 641px) and (max-width: 900px) {
+  .next-work__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 640px) {
   .next-work__top {
     display: block;
   }
 
-  .next-work__card {
-    flex-basis: min(82vw, 310px);
+  .next-work__grid {
+    grid-template-columns: 1fr;
   }
 }
 </style>
