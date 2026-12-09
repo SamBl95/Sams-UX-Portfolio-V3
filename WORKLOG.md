@@ -178,3 +178,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Removed visible previous/next links and their layout space entirely. Retained circular swipe navigation with non-rendered destination data and prefixed preview path handling. More case studies followed by contact/feedback remains the only visible ending navigation. Updated tests and design rules. Development only; browser verification pending.
 
 - Shortened the shared recommendations link to “View all”, retaining descriptive accessible name and existing destination. Development only.
+
+- Moved the shared More case studies “View all” link into its heading row, right-aligned to the content edge. Development only; visual verification pending.
