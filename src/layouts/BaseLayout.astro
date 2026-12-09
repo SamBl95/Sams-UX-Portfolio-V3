@@ -4,8 +4,10 @@ import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 interface Props {title:string; home?:boolean; cv?:boolean; about?:boolean}
 const {title,home=false,cv=false,about=false}=Astro.props;
+const description = "I'm Sam, a service designer working across government, financial services and retail. I love working with great people to solve complex problems.";
+const canonical = new URL(Astro.url.pathname, "https://www.samsux.co.uk").toString();
 ---
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><link rel="icon" type="image/svg+xml" href="/favicon.svg"/><title>{title}</title></head><body><a class="skip" href="#main">Skip to main content</a><SiteHeader home={home} cv={cv} about={about}/><main id="main" class="shell"><slot /></main><SiteFooter />
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="description" content={description}/><link rel="canonical" href={canonical}/><meta property="og:type" content="website"/><meta property="og:site_name" content="Sam Blake"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:image" content="https://www.samsux.co.uk/og-image.svg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content="https://www.samsux.co.uk/og-image.svg"/><link rel="icon" type="image/svg+xml" href="/favicon.svg"/><title>{title}</title></head><body><a class="skip" href="#main">Skip to main content</a><SiteHeader home={home} cv={cv} about={about}/><main id="main" class="shell"><slot /></main><SiteFooter />
 <dialog id="case-image-dialog" class="case-image-dialog" aria-label="Enlarged case study image">
   <div class="case-image-dialog__content">
     <button type="button" class="case-image-dialog__close" aria-label="Close enlarged image">Close ✕</button>
