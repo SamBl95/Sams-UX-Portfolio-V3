@@ -313,7 +313,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               analytics, natural language interpretation, autocorrect, and genius results.
             </p>
 
-            <div class="cs-two-col cs-two-col--narrow-media">
+            <div class="cs-two-col cs-two-col--evidence-below">
               <div class="cs-two-col__content">
                 <h3 class="cs-two-col__heading">So why wasn't it being used?</h3>
                 <div class="cs-two-col__body">
@@ -631,7 +631,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             
 
-            <div class="cs-two-col">
+            <div class="cs-two-col cs-two-col--evidence-below">
               <div class="cs-two-col__content">
                 <h3 class="cs-two-col__heading">Saved audience in practice</h3>
                 <div class="cs-two-col__body">
@@ -819,5 +819,74 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 }
 @media (max-width: 640px) {
   .case-study .cs-research-methods { grid-template-columns: 1fr; }
+}
+
+/* Keep supporting evidence below the explanation, not squeezed beside it. */
+.case-study .cs-two-col--evidence-below {
+  display: block;
+  max-width: 100%;
+  margin: 2rem 0;
+}
+.case-study .cs-two-col--evidence-below .cs-two-col__content {
+  max-width: 760px;
+}
+.case-study .cs-two-col--evidence-below .cs-two-col__media {
+  margin: 1.25rem 0 0;
+  max-width: 100%;
+}
+.case-study .cs-two-col--evidence-below .cs-two-col__media img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+}
+.case-study .cs-two-col--evidence-below .cs-two-col__heading {
+  margin-top: 0;
+}
+/* Outcome figures read as three evidence-led rows at desktop sizes. */
+.case-study .cs-metric-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 2.5rem;
+}
+.case-study .cs-metric-grid__item {
+  display: grid;
+  grid-template-columns: minmax(110px, 160px) minmax(0, 1fr);
+  column-gap: 1.5rem;
+  row-gap: .35rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+.case-study .cs-metric-grid__value {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  order: initial;
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  font-weight: 700;
+}
+.case-study .cs-metric-grid__label {
+  grid-column: 2;
+  grid-row: 1;
+  order: initial;
+  margin: 0;
+  font-size: 1.15rem;
+}
+.case-study .cs-metric-grid__body {
+  grid-column: 2;
+  grid-row: 2;
+  order: initial;
+  margin: 0;
+}
+@media (max-width: 520px) {
+  .case-study .cs-metric-grid__item {grid-template-columns: 1fr;gap: .4rem;}
+  .case-study .cs-metric-grid__value,
+  .case-study .cs-metric-grid__label,
+  .case-study .cs-metric-grid__body {grid-column: 1;grid-row: auto;}
+  .case-study .cs-metric-grid__value {order: 0;}
+  .case-study .cs-metric-grid__label {order: 1;}
+  .case-study .cs-metric-grid__body {order: 2;}
 }
 </style>
