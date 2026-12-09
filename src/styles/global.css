@@ -75,3 +75,22 @@
 @media (min-width: 1500px) {
   .shell { width: min(1160px, calc(100% - 128px)); }
 }
+
+/* Center standalone case-study imagery without changing text alignment.
+   Images retain their natural proportions and never exceed their container. */
+.case-study figure:not(.cs-two-col figure):not(.comparison-pair figure) > img,
+.case-study .story-figure > img,
+.case-study .cs-two-col--evidence-below .cs-two-col__media img {
+  display: block;
+  margin-inline: auto;
+}
+.case-study figure:not(.cs-two-col figure):not(.comparison-pair figure) > picture,
+.case-study figure:not(.cs-two-col figure):not(.comparison-pair figure) > picture > img {
+  margin-inline: auto;
+}
+.case-study .cs-hero .outcomes,
+.case-study .cs-hero .outcomes ul,
+.case-study .cs-hero .outcomes li {
+  width: 100%;
+  max-width: none;
+}
