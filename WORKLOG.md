@@ -92,3 +92,8 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Added alternating full-width white and pale blue-grey section bands using existing semantic colour tokens. Each section uses the shared shell for content alignment and responsive 32–64px vertical padding; removed inherited inter-section margins.
 - Case study cards use white on the shaded work section. Existing homepage content, order, logos, testimonials and other page layouts are preserved.
 - Development branch only; no manual deployment. Build and browser verification outstanding.
+
+## 9 December 2026 — pre-release QA and homepage copy
+- QA of development commit `537eddc`: production-style build passed (13 routes); Chromium Playwright checks at 375, 768, 1440 and 1600px (52 page checks), no detected horizontal page overflow, broken images or JS exceptions; internal link/anchor checks and i-Exchange image zoom/Escape passed.
+- Outstanding: Community team-grid list semantics (axe), dependency advisories (1 critical, 6 high, 1 low), manual visual review, keyboard and feedback submission checks, other browsers, performance and reusable regression suite.
+- Restored the previously approved homepage lead verbatim from `07d46817`; kept the remaining intro paragraphs, CTA and current layout unchanged. Development only; retest outstanding.
