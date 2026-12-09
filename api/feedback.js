@@ -9,10 +9,10 @@ export default async function handler(req,res) {
   let body=req.body;
   try { if(typeof body==='string') body=JSON.parse(body); } catch { return res.status(400).json({error:'Invalid response'}); }
   if(!body || typeof body!=='object') return res.status(400).json({error:'Invalid response'});
-  const {rating,feedback,device,website}=body;
+  const {purpose,clarity,missing,device,website}=body;
   if(website) return res.status(400).json({error:'Unable to submit'});
-  if(!['very','somewhat','not'].includes(rating)||typeof feedback!=='string'||feedback.length>1000||!['mobile','tablet','desktop'].includes(device)) return res.status(400).json({error:'Check your response'});
-  const record={rating,feedback:feedback.trim(),viewportCategory:device,page:'/',submittedAt:new Date().toISOString()};
+  if(![purpose,clarity,missing].every(v=>typeof v==='string'&&v.length<=1000)||![purpose,clarity,missing].some(v=>v.trim())||!['mobile','tablet','desktop'].includes(device)) return res.status(400).json({error:'Check your response'});
+  const record={purpose:purpose.trim(),clarity:clarity.trim(),missing:missing.trim(),viewportCategory:device,page:'/feedback',submittedAt:new Date().toISOString()};
   try {
     await put('feedback/'+randomUUID()+'.json',JSON.stringify(record),{access:'private',contentType:'application/json'});
     return res.status(201).json({ok:true});
