@@ -247,3 +247,31 @@
 .case-study.case-study > .cs-summary + .confidentiality-note {
   margin-top: 0;
 }
+
+/* Border audit: avoid doubling section colour changes with decorative rules.
+   Keep borders on interactive controls, data tables and actual diagrams. */
+.case-study.case-study .cs-phase,
+.case-study.case-study .cs-retro,
+.case-study.case-study .story-section,
+.case-study.case-study .cs-hero__meta-item,
+.case-study.case-study .cs-hero__metrics li,
+.case-study.case-study .cs-editorial-list li,
+.case-study.case-study .cs-research-methods > li,
+.case-study.case-study .annotation,
+.case-study.case-study .contents,
+.case-study.case-study .roadmap li {
+  border-top: 0;
+  border-bottom: 0;
+  border-left: 0;
+}
+.case-study.case-study .annotation,
+.case-study.case-study .contents {
+  padding-left: 0;
+}
+.case-study.case-study .cs-summary__item {
+  border-top: 0;
+  border-bottom: 0;
+}
+.case-study.case-study .cs-summary__item:last-child {
+  border-bottom: 0;
+}
