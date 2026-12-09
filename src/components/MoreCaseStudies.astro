@@ -1,14 +1,16 @@
 ---
-const projects = [
-  {slug:"fraud-reporting",title:"Simplifying fraud and scam reporting",organisation:"Santander UK",time:"6 min read",summary:"Turning 18 reporting processes into two clearer journeys."},
-  {slug:"capita",title:"Supporting GDS assessment and improving a government service",organisation:"Capita",time:"3 min read",summary:"Improving a live government service within real-world constraints."},
-  {slug:"i-exchange",title:"i-Exchange knowledge base overhaul",organisation:"Santander UK",time:"19 min read",summary:"Improving search accuracy by 35% across five million annual searches."},
-  {slug:"matalan",title:"Establishing a user-centred design culture",organisation:"Matalan",time:"7 min read",summary:"Helping customer research become part of everyday decisions."},
-  {slug:"cassi",title:"Cassi: AI chatbot feedback redesign",organisation:"Santander UK",time:"10 min read",summary:"Increasing feedback submissions by 30% in three weeks."},
-  {slug:"community",title:"Community support forum redesign",organisation:"Santander UK",time:"14 min read",summary:"Reducing load times and saving colleagues 97 hours a month."}
+import { projects } from "../data/projects.js";
+const relatedSummaries = [
+  "Turning 18 reporting processes into two clearer journeys.",
+  "Improving a live government service within real-world constraints.",
+  "Improving search accuracy by 35% across five million annual searches.",
+  "Helping customer research become part of everyday decisions.",
+  "Increasing feedback submissions by 30% in three weeks.",
+  "Reducing load times and saving colleagues 97 hours a month."
 ];
+const relatedProjects = projects.map((project, index) => ({...project,summary:relatedSummaries[index]}));
 const current = Astro.url.pathname.split("/").filter(Boolean).pop();
-const remaining = projects.filter(project => project.slug !== current);
+const remaining = relatedProjects.filter(project => project.slug !== current);
 ---
 <section class="next-work" aria-labelledby="next-work-heading">
   <div class="next-work__top">
@@ -17,7 +19,7 @@ const remaining = projects.filter(project => project.slug !== current);
   <div class="next-work__track" tabindex="0" role="region" aria-label="More case studies, horizontally scrollable">
     {remaining.map(project => (
       <article class="next-work__card">
-        <p class="next-work__meta">{project.organisation} <span aria-hidden="true">·</span> {project.time}</p>
+        <p class="next-work__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p>
         <h3><a href={`/case-studies/${project.slug}`}>{project.title}</a></h3>
         <p>{project.summary}</p>
       </article>
