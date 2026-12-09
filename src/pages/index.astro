@@ -1,5 +1,4 @@
 ---
-import Feedback from "../components/Feedback.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActionLink from "../components/ActionLink.astro";
 ---
@@ -30,7 +29,7 @@ import ActionLink from "../components/ActionLink.astro";
 <p>Outside work, I volunteer with the design community, mentor people in their careers, run and spend time with my dog, Pacman.</p>
 <p><a href="/about">A bit more about me</a></p>
 </section>
-<Feedback />
+<section class="home-feedback" aria-labelledby="home-feedback-title"><h2 id="home-feedback-title">Help me improve this portfolio</h2><p>Had a look around? I’d value your feedback on what’s clear and what’s missing.</p><a class="primary" href="/feedback">Give feedback</a></section>
 </BaseLayout>
 <style>
 .home-work{max-width:none}
@@ -41,7 +40,7 @@ import ActionLink from "../components/ActionLink.astro";
 .project-card h3{font-size:clamp(1.3rem,2.2vw,1.6rem);margin:0 0 .75rem}
 .project-card h3 a{color:var(--link)}
 .project-card>p:last-child{margin-bottom:0}
-.home-about{max-width:720px}
+.home-about{max-width:720px}\n.home-feedback{max-width:720px}\n.home-feedback p{margin-bottom:1.25rem}
 @media(max-width:700px){.case-study-grid{grid-template-columns:1fr}.project-card{padding:1.25rem}}
 </style>
 <!-- Deployment retry after Vercel build-rate cooldown -->
