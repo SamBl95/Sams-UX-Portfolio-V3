@@ -176,3 +176,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Simplified case study endings across all six pages: removed position counter and bulky previous/next cards in favour of compact accessible text links, removed extra navigation/recommendation spacing, moved More case studies above the contact/feedback prompt. Circular swipe behavior retained. Updated regression assertions and design rules. Development only; rendered verification pending.
 
 - Removed visible previous/next links and their layout space entirely. Retained circular swipe navigation with non-rendered destination data and prefixed preview path handling. More case studies followed by contact/feedback remains the only visible ending navigation. Updated tests and design rules. Development only; browser verification pending.
+
+- Shortened the shared recommendations link to “View all”, retaining descriptive accessible name and existing destination. Development only.
