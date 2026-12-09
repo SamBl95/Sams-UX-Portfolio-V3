@@ -1,13 +1,17 @@
 <section aria-labelledby="feedback-title" id="feedback">
 <h1 id="feedback-title">Help me improve this portfolio</h1>
-<p>I'd like to understand what people take away from my work and what could be clearer. There are three short questions, and you can skip any you don't have an answer for.</p>
+<p>Two quick questions about how well this portfolio communicates my work. The second is optional.</p>
 <form id="portfolio-feedback">
-<label for="feedback-purpose" class="question">1. What were you looking for when you visited this portfolio?</label>
-<textarea id="feedback-purpose" name="purpose" rows="3" maxlength="1000"></textarea>
-<label for="feedback-clarity" class="question">2. What, if anything, was difficult to find or understand?</label>
-<textarea id="feedback-clarity" name="clarity" rows="3" maxlength="1000"></textarea>
-<label for="feedback-missing" class="question">3. What else would you need to know to understand my work or experience?</label>
-<textarea id="feedback-missing" name="missing" rows="3" maxlength="1000"></textarea>
+<fieldset>
+<legend>How clearly does this portfolio communicate my skills and experience?</legend>
+<label><input type="radio" name="clarityRating" value="1" required /> 1 — Not at all clearly</label>
+<label><input type="radio" name="clarityRating" value="2" /> 2 — Slightly clearly</label>
+<label><input type="radio" name="clarityRating" value="3" /> 3 — Moderately clearly</label>
+<label><input type="radio" name="clarityRating" value="4" /> 4 — Very clearly</label>
+<label><input type="radio" name="clarityRating" value="5" /> 5 — Extremely clearly</label>
+</fieldset>
+<label for="feedback-text" class="question">What, if anything, would you change about this portfolio? (optional)</label>
+<textarea id="feedback-text" name="feedback" rows="4" maxlength="1000"></textarea>
 <div hidden aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"/></label></div>
 <p class="hint">Please don't include personal or confidential information. Your answers, approximate screen-size category, page and submission time are stored privately for portfolio research. No name or email is requested.</p>
 <button type="submit" class="primary">Send feedback</button>
@@ -24,11 +28,9 @@ if(!form||!status)return;
 const button=form.querySelector<HTMLButtonElement>('button');
 if(!button||button.disabled)return;
 const data=new FormData(form);
-const purpose=String(data.get('purpose')||'').trim(),clarity=String(data.get('clarity')||'').trim(),missing=String(data.get('missing')||'').trim();
-if(!purpose&&!clarity&&!missing){status.textContent='Please answer at least one question before submitting.';return;}
 button.disabled=true;status.textContent='Sending feedback…';
 try{
-const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({purpose,clarity,missing,website:data.get('website'),device:innerWidth<768?'mobile':innerWidth<1024?'tablet':'desktop'})});
+const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({clarityRating:data.get('clarityRating'),feedback:data.get('feedback'),website:data.get('website'),device:innerWidth<768?'mobile':innerWidth<1024?'tablet':'desktop'})});
 if(!response.ok)throw new Error('Submission failed');
 form.reset();status.textContent='Thank you. Your feedback has been saved.';
 }catch{status.textContent='Your feedback could not be saved. Please try again later.';}
@@ -37,10 +39,14 @@ finally{button.disabled=false;}
 </script>
 <style>
 #feedback{max-width:720px}
-.question{display:block;font-weight:700;margin:1.5rem 0 .5rem}
+fieldset{border:0;padding:0;margin:1.5rem 0}
+legend,.question{font-weight:700;margin-bottom:.75rem}
+fieldset label{display:flex;align-items:center;gap:.75rem;min-height:44px;cursor:pointer}
+input[type=radio]{width:24px;height:24px;accent-color:var(--accent);flex-shrink:0}
+.question{display:block}
 textarea{display:block;width:100%;box-sizing:border-box;border:2px solid var(--ink);padding:var(--spacing-12);font:inherit;resize:vertical}
 .hint{font-size:var(--type-16);color:var(--muted);margin-top:1.5rem}
 button{cursor:pointer}button:disabled{opacity:.65;cursor:wait}
-textarea:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--focus)}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--focus)}
 #feedback-status{margin-top:var(--spacing-16)}
 </style>
