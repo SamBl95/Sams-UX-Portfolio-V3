@@ -149,3 +149,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 
 ## 9 December 2026 — Capita case study evidence
 - Expanded the case study with owner-confirmed evidence of triangulation, handling uncertainty, multidisciplinary validation, reusable Smaply blueprinting standards, supplier feedback and independently delivered live-service improvements included in assessment evidence. Distinguished expert review from direct user research; no assessment result claimed. Retained anonymisation and omitted reasons for access restrictions and sensitive project specifics. Development only; CI and owner confidentiality review pending.
+
+- Capita layout follow-up: moved confidentiality note below the summary, matching fraud reporting; replaced legacy improvement cards with a compact semantic list using existing spacing scale; removed redundant opening subsection heading. Preserved substantive content and shared chapter layout. Development only; browser verification pending.
