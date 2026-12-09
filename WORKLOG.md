@@ -73,3 +73,8 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Removed the redundant seven-question expandable Project summary from `src/pages/case-studies/i-exchange.astro`. Its background, research, problem statement, implementation and outcomes are already covered in the narrative sections.
 - Removed summary-only CSS and adjusted section parity selectors to preserve the alternating background treatment after removing a section. No changes to the case-study hero, supporting evidence, outcome details or other case studies.
 - Commit: `e9a1359`. Not manually deployed. Build and browser checks outstanding.
+
+## 9 December 2026 — i-Exchange approved opening copy
+- Updated the i-Exchange hero to foreground Sam's first-hand experience as a fraud colleague, his pitch to the Product Owner and the 12-month redesign; changed the displayed role to UX Designer / Business Analyst, matching the documented role in the case study.
+- Kept the two existing outcome statements (35% search accuracy, 200+ colleague hours monthly), and removed the now-repeated 'How did I get involved?' paragraph from the first section while retaining its context images and explanation of the knowledge base.
+- Commit: `80e78a7`. Not manually deployed; build and browser checks remain outstanding.
