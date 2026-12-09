@@ -115,8 +115,8 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .fraud-case .story-section{max-width:none;margin:0;padding:clamp(2rem,5vw,3.5rem) 0;border:0;position:relative}
 .fraud-case .story-section:nth-of-type(even){background:var(--surface)}
 .fraud-case .story-section:nth-of-type(odd){background:var(--canvas)}
-.fraud-case .story-section::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:inherit;z-index:-1;pointer-events:none}
-.fraud-case .story-inner{max-width:760px;margin-inline:auto}
+.fraud-case .story-section::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:inherit;z-index:0;pointer-events:none}
+.fraud-case .story-inner{max-width:760px;margin-inline:auto;position:relative;z-index:1}
 .fraud-case .story-inner>p,.fraud-case .story-inner>h2,.fraud-case .story-inner>h3{max-width:68ch}
 .fraud-case .eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
 .fraud-case h2{font-size:clamp(1.75rem,3.5vw,2.25rem);margin-bottom:1.4rem}
