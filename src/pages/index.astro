@@ -17,29 +17,29 @@ import ActionLink from "../components/ActionLink.astro";
 <p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
 <div class="featured-projects">
 <article class="featured-project">
-<p class="project-meta">Santander UK <span aria-hidden="true">·</span> Service design <span aria-hidden="true">·</span> 6 min read</p>
+<p class="project-meta">Santander UK <span aria-hidden="true">·</span> 6 min read</p>
 <h3><a href="/case-studies/fraud-reporting">Simplifying fraud and scam reporting</a></h3>
 <p>What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.</p>
-<a class="project-link" href="/case-studies/fraud-reporting" aria-label="Read the fraud and scam reporting case study">Read the story <span aria-hidden="true">→</span></a>
+
 </article>
 <article class="featured-project">
-<p class="project-meta">Capita <span aria-hidden="true">·</span> Government services <span aria-hidden="true">·</span> 3 min read</p>
+<p class="project-meta">Capita <span aria-hidden="true">·</span> 3 min read</p>
 <h3><a href="/case-studies/capita">Supporting GDS assessment and improving a government service</a></h3>
 <p>Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.</p>
-<a class="project-link" href="/case-studies/capita" aria-label="Read the government service case study">Read the story <span aria-hidden="true">→</span></a>
+
 </article>
 <article class="featured-project">
-<p class="project-meta">Santander UK <span aria-hidden="true">·</span> UX and research <span aria-hidden="true">·</span> 19 min read</p>
+<p class="project-meta">Santander UK <span aria-hidden="true">·</span> 19 min read</p>
 <h3><a href="/case-studies/i-exchange">i-Exchange knowledge base overhaul</a></h3>
 <p>Improving search accuracy by 35% across a knowledge base handling around 5 million searches each year.</p>
-<a class="project-link" href="/case-studies/i-exchange" aria-label="Read the i-Exchange case study">Read the story <span aria-hidden="true">→</span></a>
+
 </article>
 </div>
 <h3 class="more-work-heading">More of my work</h3>
 <div class="more-projects">
-<article><p class="project-meta">Matalan <span aria-hidden="true">·</span> Retail <span aria-hidden="true">·</span> 7 min read</p><h4><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h4><p>Introducing research, shared design tools and clearer ways of working.</p></article>
-<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> AI assistant <span aria-hidden="true">·</span> 10 min read</p><h4><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h4><p>Increasing feedback submissions by 30% in three weeks, without additional development cost.</p></article>
-<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> Colleague support <span aria-hidden="true">·</span> 14 min read</p><h4><a href="/case-studies/community">Community support forum redesign</a></h4><p>Halving homepage load times and saving colleagues 97 hours a month.</p></article>
+<article><p class="project-meta">Matalan <span aria-hidden="true">·</span> 7 min read</p><h4><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h4><p>Introducing research, shared design tools and clearer ways of working.</p></article>
+<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 10 min read</p><h4><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h4><p>Increasing feedback submissions by 30% in three weeks, without additional development cost.</p></article>
+<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 14 min read</p><h4><a href="/case-studies/community">Community support forum redesign</a></h4><p>Halving homepage load times and saving colleagues 97 hours a month.</p></article>
 </div>
 </section>
 <section id="about" aria-labelledby="about-title" class="home-about">
@@ -60,7 +60,7 @@ import ActionLink from "../components/ActionLink.astro";
 .featured-project h3{font-size:clamp(23px,3vw,30px);margin:0 0 12px}
 .featured-project h3 a,.more-projects h4 a{color:var(--link)}
 .featured-project>p:not(.project-meta){margin:0 0 18px}
-.project-link{font-weight:700;margin-top:auto}
+
 .more-work-heading{font-size:clamp(24px,3vw,29px);margin:0 0 16px}
 .more-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .more-projects article{border-top:3px solid var(--line);padding-top:15px}
@@ -69,6 +69,3 @@ import ActionLink from "../components/ActionLink.astro";
 .home-about{max-width:720px}
 @media(max-width:700px){.featured-projects,.more-projects{grid-template-columns:1fr}.featured-project:first-child{grid-column:auto}.featured-project{padding:20px}.more-projects{gap:20px}}
 </style>
-<!-- Retry V3 feedback deployment -->
-
-<!-- Trigger production deployment sync -->
