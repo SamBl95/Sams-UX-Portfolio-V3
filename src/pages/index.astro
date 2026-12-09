@@ -2,7 +2,6 @@
 import Feedback from "../components/Feedback.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActionLink from "../components/ActionLink.astro";
-import ProjectSummary from "../components/ProjectSummary.astro";
 ---
 <BaseLayout title="Samuel Blake | Service designer" home={true}>
 <section class="intro" aria-labelledby="intro-title">
@@ -13,28 +12,61 @@ import ProjectSummary from "../components/ProjectSummary.astro";
 
 <div class="actions"><ActionLink href="#work" arrow={true}>Explore my work</ActionLink><a href="/cv">View my CV</a></div>
 </section>
-<section id="work" aria-labelledby="work-title">
+<section id="work" aria-labelledby="work-title" class="home-work">
 <h2 id="work-title">Things I've helped change</h2>
-<p class="section-intro">Examples of my work across service design, research and digital transformation.</p>
-<div class="projects">
-<article><h3><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h3><p class="project-reading-time" aria-label="Estimated reading time">7 min read</p><p>Building UX strategy, research capability and shared design infrastructure within a major UK retailer.</p></article>
-<article><h3><a href="/case-studies/capita">Supporting GDS assessment and improving a government service</a></h3><p class="project-reading-time" aria-label="Estimated reading time">3 min read</p><p>Supporting GDS assessment preparation and delivering improvements to a live government service without additional development resource.</p></article>
-<article><h3><a href="/case-studies/i-exchange">i-Exchange knowledge base overhaul</a></h3><p class="project-reading-time" aria-label="Estimated reading time">19 min read</p><p>Improving search accuracy by 35% across 5 million annual searches.</p></article>
-<article><h3><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h3><p class="project-reading-time" aria-label="Estimated reading time">10 min read</p><p>Improving feedback submissions by 30% in three weeks at no additional development cost.</p></article>
-<article><h3><a href="/case-studies/community">Community support forum redesign</a></h3><p class="project-reading-time" aria-label="Estimated reading time">14 min read</p><p>Reducing homepage load times by 50% and saving colleagues 97 hours each month.</p></article>
-<article><h3><a href="/case-studies/fraud-reporting">Simplifying fraud and scam reporting</a></h3><p class="project-reading-time" aria-label="Estimated reading time">6 min read</p><p>Turning a small content update into a colleague-led redesign of a complex reporting service.</p></article>
-
-
+<p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
+<div class="featured-projects">
+<article class="featured-project">
+<p class="project-meta">Santander UK <span aria-hidden="true">·</span> Service design <span aria-hidden="true">·</span> 6 min read</p>
+<h3><a href="/case-studies/fraud-reporting">Simplifying fraud and scam reporting</a></h3>
+<p>What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.</p>
+<a class="project-link" href="/case-studies/fraud-reporting" aria-label="Read the fraud and scam reporting case study">Read the story <span aria-hidden="true">→</span></a>
+</article>
+<article class="featured-project">
+<p class="project-meta">Capita <span aria-hidden="true">·</span> Government services <span aria-hidden="true">·</span> 3 min read</p>
+<h3><a href="/case-studies/capita">Supporting GDS assessment and improving a government service</a></h3>
+<p>Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.</p>
+<a class="project-link" href="/case-studies/capita" aria-label="Read the government service case study">Read the story <span aria-hidden="true">→</span></a>
+</article>
+<article class="featured-project">
+<p class="project-meta">Santander UK <span aria-hidden="true">·</span> UX and research <span aria-hidden="true">·</span> 19 min read</p>
+<h3><a href="/case-studies/i-exchange">i-Exchange knowledge base overhaul</a></h3>
+<p>Improving search accuracy by 35% across a knowledge base handling around 5 million searches each year.</p>
+<a class="project-link" href="/case-studies/i-exchange" aria-label="Read the i-Exchange case study">Read the story <span aria-hidden="true">→</span></a>
+</article>
 </div>
-
+<h3 class="more-work-heading">More of my work</h3>
+<div class="more-projects">
+<article><p class="project-meta">Matalan <span aria-hidden="true">·</span> Retail <span aria-hidden="true">·</span> 7 min read</p><h4><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h4><p>Introducing research, shared design tools and clearer ways of working.</p></article>
+<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> AI assistant <span aria-hidden="true">·</span> 10 min read</p><h4><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h4><p>Increasing feedback submissions by 30% in three weeks, without additional development cost.</p></article>
+<article><p class="project-meta">Santander UK <span aria-hidden="true">·</span> Colleague support <span aria-hidden="true">·</span> 14 min read</p><h4><a href="/case-studies/community">Community support forum redesign</a></h4><p>Halving homepage load times and saving colleagues 97 hours a month.</p></article>
+</div>
 </section>
-<section id="about" aria-labelledby="about-title">
+<section id="about" aria-labelledby="about-title" class="home-about">
 <h2 id="about-title">How I work</h2>
-<p>I ask awkward questions, challenge assumptions and bring the right people together. I believe good design starts with understanding the problem, not deciding what to build.</p>
-<p>Outside work, I volunteer with the design community, mentor people in their careers, run and spend time with my dog, Pax.</p>
-<p><a href="/about">More about me</a></p>
+<p>I'm happiest when there's a problem worth untangling and good people to work through it with. I like getting close to the people using a service, asking questions and testing whether we're solving the right thing before jumping to a solution.</p>
+<p>Outside work, I volunteer with the design community, mentor people in their careers, run and spend time with my dog, Pacman.</p>
+<p><a href="/about">A bit more about me</a></p>
 </section>
 <Feedback />
 </BaseLayout>
-<style>.project-reading-time{font-size:.875rem;color:var(--muted);font-weight:600;margin:.4rem 0 .65rem;letter-spacing:.01em}</style>
+<style>
+.home-work{max-width:none}
+.home-work>.section-intro{max-width:65ch}
+.featured-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0 36px}
+.featured-project{background:#f0f5fa;border:1px solid #d5e0eb;border-top:5px solid #245d91;padding:24px;display:flex;flex-direction:column;align-items:flex-start}
+.featured-project:first-child{grid-column:1/-1;background:#e7f0f8}
+.project-meta{font-size:.875rem;font-weight:650;color:#44576b;line-height:1.5;margin:0 0 10px}
+.featured-project h3{font-size:clamp(23px,3vw,30px);margin:0 0 12px}
+.featured-project h3 a,.more-projects h4 a{color:var(--link)}
+.featured-project>p:not(.project-meta){margin:0 0 18px}
+.project-link{font-weight:700;margin-top:auto}
+.more-work-heading{font-size:clamp(24px,3vw,29px);margin:0 0 16px}
+.more-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.more-projects article{border-top:3px solid var(--line);padding-top:15px}
+.more-projects h4{font-size:1.16rem;line-height:1.3;margin:0 0 10px}
+.more-projects article>p:last-child{font-size:.95rem;margin-bottom:0}
+.home-about{max-width:720px}
+@media(max-width:700px){.featured-projects,.more-projects{grid-template-columns:1fr}.featured-project:first-child{grid-column:auto}.featured-project{padding:20px}.more-projects{gap:20px}}
+</style>
 <!-- Retry V3 feedback deployment -->
