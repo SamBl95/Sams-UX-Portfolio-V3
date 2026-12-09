@@ -105,3 +105,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 ## 9 December 2026 — homepage organisation logo strip
 - Scoped monochrome navy treatment to homepage organisation logos, retaining the original source assets and alt text. Added flexible centered logo slots and mark-specific optical sizing for stacked and symbol-heavy logos, with balanced wrapping on smaller screens and spacing tokens.
 - Development only; visual verification outstanding. Previous release `8f11aff` confirmed READY on servicesbysam.com. Dependency upgrade and regression-suite transfer remain outstanding.
+
+- Follow-up: mobile logos now stack in one centered column through 700px; above that breakpoint five equal grid columns keep all marks on one line, with optical sizing and original proportions retained. Development only; visual verification pending.
