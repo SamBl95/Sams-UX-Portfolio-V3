@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const projects = [
+  {org:"Santander UK",sector:"Financial services",title:"Simplifying fraud and scam reporting",href:"/case-studies/fraud-reporting",summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",detail:"Service mapping · Colleague research · Process redesign",theme:"fraud",mark:"18 → 2",caption:"Reporting journeys"},
+  {org:"Capita",sector:"Government services",title:"Supporting GDS assessment and improving a government service",href:"/case-studies/capita",summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",detail:"Service design · GDS assessment · Continuous improvement",theme:"capita",mark:"GDS",caption:"Service improvement"},
+  {org:"Santander UK",sector:"Financial services",title:"i-Exchange knowledge base overhaul",href:"/case-studies/i-exchange",summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",detail:"User research · Information architecture · Search",image:"/assets/images/i-exchange/i-exchange-def-before-exact-match-search.jpg",alt:"Screenshot showing the previous exact-match search experience in i-Exchange"},
+  {org:"Matalan",sector:"Retail",title:"Establishing a user-centred design culture",href:"/case-studies/matalan",summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",detail:"UX strategy · Research operations · Collaboration",theme:"matalan",mark:"UX",caption:"Making research part of the work"},
+  {org:"Santander UK",sector:"Financial services",title:"Cassi: AI chatbot feedback redesign",href:"/case-studies/cassi",summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",detail:"Interaction design · Experimentation · Feedback",image:"/assets/images/cassi/cassi-prototype-des-new-introduction.jpg",alt:"Cassi chatbot interface design exploration"},
+  {org:"Santander UK",sector:"Financial services",title:"Community support forum redesign",href:"/case-studies/community",summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",detail:"Service improvement · Usability · Performance",image:"/assets/images/community/community-def-before-home-design.jpg",alt:"Previous community support forum homepage"}
+];
+---
+<BaseLayout title="My work | Samuel Blake" description="Explore Sam Blake's service design and UX case studies across government, financial services and retail.">
+<section aria-labelledby="work-heading" class="work-intro">
+  <h1 id="work-heading">My work</h1>
+  <p class="lead">Problems I've helped untangle, people I've worked with and changes we've made along the way.</p>
+  <p>These projects span government services, financial services and retail. Each case study explains the challenge, my contribution and what happened next.</p>
+</section>
+<section aria-label="Case studies" class="work-list">
+  {projects.map((project) => (
+    <article class="work-card">
+      <a class="work-card__image-link" href={project.href} aria-label={`Read ${project.title}`}>
+        {project.image ? <img src={project.image} alt={project.alt} loading="lazy" width="640" height="400" /> :
+          <div class={`work-card__art work-card__art--${project.theme}`} aria-hidden="true"><span>{project.mark}</span><small>{project.caption}</small></div>}
+      </a>
+      <div class="work-card__content">
+        <p class="work-card__meta">{project.org} <span aria-hidden="true">·</span> {project.sector}</p>
+        <h2><a href={project.href}>{project.title}</a></h2>
+        <p>{project.summary}</p>
+        <p class="work-card__skills">{project.detail}</p>
+        <a class="work-card__cta" href={project.href} aria-label={`Read case study: ${project.title}`}>Read case study <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  ))}
+</section>
+</BaseLayout>
+<style>
+.work-intro{max-width:760px}.work-list{display:flex;flex-direction:column;gap:2rem;margin:2rem 0 3rem}
+.work-card{display:grid;grid-template-columns:minmax(230px,38%) minmax(0,1fr);border:1px solid #d5e0eb;background:#fff;overflow:hidden}
+.work-card__image-link{display:block;min-height:240px;background:#e7eef4}
+.work-card__image-link img{display:block;width:100%;height:100%;min-height:240px;object-fit:cover}
+.work-card__content{padding:1.6rem 1.75rem}.work-card__meta{font-size:.875rem;font-weight:700;color:#44576b;margin:0 0 .6rem}
+.work-card h2{font-size:clamp(1.35rem,2.5vw,1.85rem);line-height:1.25;margin:0 0 .8rem}.work-card h2 a{color:var(--link)}
+.work-card__content>p:not(.work-card__meta){margin:.75rem 0;line-height:1.55}
+.work-card__skills{font-size:.9rem;color:#44576b}.work-card__cta{display:inline-block;font-weight:700;margin-top:.65rem}
+.work-card__art{height:100%;min-height:240px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.5rem;padding:2rem;box-sizing:border-box;color:white;position:relative;overflow:hidden}
+.work-card__art::before{content:"";position:absolute;top:-4rem;right:-5rem;width:18rem;height:18rem;border:2rem solid #ffffff25;border-radius:50%}
+.work-card__art span{font-size:clamp(3rem,6vw,5rem);font-weight:800;letter-spacing:-.06em;line-height:1;position:relative}.work-card__art small{font-size:1rem;font-weight:600;position:relative}
+.work-card__art--fraud{background:#193b58}.work-card__art--capita{background:#315d73}.work-card__art--matalan{background:#b8232f}
+.work-card__image-link:focus-visible,.work-card a:focus-visible{outline:3px solid #ffdd00;outline-offset:3px}
+@media(max-width:700px){.work-card{grid-template-columns:1fr}.work-card__image-link,.work-card__image-link img,.work-card__art{min-height:190px;max-height:230px}.work-card__content{padding:1.25rem}}
+</style>
