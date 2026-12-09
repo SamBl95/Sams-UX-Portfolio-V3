@@ -1,0 +1,46 @@
+# WORKLOG.md — Services by Sam
+
+Project continuity and decisions log. Reconstructed from the portfolio project conversations and verified GitHub work, 9 December 2026. This is a **new reconstruction**, not a recovered verbatim copy of an earlier handover.
+
+## Project
+- Site: https://servicesbysam.com
+- GitHub: `SamBl95/Sams-UX-Portfolio-V3` (`main`)
+- Vercel: project `samsuxv3`, team `sam-blake-s-projects`
+- Stack: Astro, GitHub, Vercel
+- Previous site source: `SamBl95/Sams-UX-Portfolio` (V2, Vite)
+- Old domains `samsux.co.uk` and `www.samsux.co.uk` configured to redirect to the new domain.
+
+## What we agreed
+1. A GDS-inspired, accessible, content-first site with Sam's authentic, collaborative tone.
+2. Case studies should read as credible stories, not formulaic design-thinking exercises or metric-heavy dashboards.
+3. Outcomes should be evidenced and contextual; metadata should aid scanning without creating excessive scroll.
+4. Work index cards should be text-led rather than use inconsistent thumbnails.
+5. The footer should match the header's dark background, use chevrons for accordion disclosure, and list Case studies first.
+6. Recover the original organisation logos and genuine testimonials, including circular headshots with names and organisation/role next to them.
+7. Preserve old portfolio links for historical reference.
+
+## Work completed in GitHub
+- Rebrand to **Services by Sam**, including header/site metadata, page links, and sitemap/domain updates.
+- Six case studies: fraud reporting, Capita government service, i-Exchange, Matalan, Cassi, Community.
+- Dark footer styling: commit `b52601e`.
+- Removed inconsistent work-index thumbnails: commit `5dd7531`.
+- Swapped footer accordion order: commit `c902867`.
+- Migrated four SVG logos, three original headshots, and three original attributed quotes to homepage: commit `07d4681`.
+- The logo strip currently appears after the introduction; testimonials appear after How I work.
+- Original testimonial authors: Ellis Chaddock (Santander), Stephen Fell (Matalan), Alan Chadwick (Matalan).
+
+## Deployment caveat
+On 9 December 2026, Vercel reported a 402 daily deployment limit for manual deployments. At an earlier check, the last verified READY production deployment was `b52601e`, which did **not** yet contain the work-thumbnail removal, footer reorder or testimonial/logo migration. Deployment status must be checked afresh before telling Sam these are live.
+
+## Next checks / possible improvements
+- [ ] Verify latest production deployment SHA and check whether the new sections are visible.
+- [ ] Review migrated logos for sizing/contrast and headshots for cropping on mobile.
+- [ ] Review testimonial cards for rhythm, accessibility and natural spacing.
+- [ ] Check homepage length and duplication with the My work page.
+- [ ] Consider showing only three featured case studies on the homepage; **not yet approved**.
+- [ ] Consider moving portfolio feedback out of the final homepage CTA and adding a clearer contact CTA; **not yet approved**.
+- [ ] Review case study intros and outcome formatting for consistency without adding unnecessary metadata.
+- [ ] Update this log after subsequent site changes.
+
+## Editing protocol
+Check live repository files before editing. Record meaningful decisions, commits and unresolved issues here. Distinguish `committed` from `deployed`. Never claim a feature is live until verified. Do not invent missing historical details.
