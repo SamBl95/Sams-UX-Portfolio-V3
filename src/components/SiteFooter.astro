@@ -1,4 +1,4 @@
-<footer>
+<footer class="site-footer">
   <nav class="shell footer-inner footer-nav" aria-label="Footer navigation">
     <details class="footer-nav__group">
       <summary>About this portfolio</summary>
@@ -23,13 +23,19 @@
   </nav>
 </footer>
 <style>
+.site-footer{background:var(--ink);color:#fff;border-top:5px solid var(--accent);padding-block:clamp(32px,5vw,52px)}
+.site-footer .footer-inner{color:#fff}
+.site-footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.site-footer a:hover{text-decoration-thickness:3px}
+.site-footer a:focus-visible,.site-footer summary:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+
 .footer-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 3rem;align-items:start}
-.footer-nav__group{min-width:0;border-bottom:1px solid var(--border,#c8c8c8)}
-.footer-nav__group summary{cursor:pointer;font-size:1rem;font-weight:700;color:var(--ink);padding:.85rem 1.8rem .85rem 0;position:relative;list-style:none}
+.footer-nav__group{min-width:0;border-bottom:1px solid rgba(255,255,255,.3)}
+.footer-nav__group summary{cursor:pointer;font-size:1rem;font-weight:700;color:#fff;padding:1rem 2rem 1rem 0;position:relative;list-style:none}
 .footer-nav__group summary::-webkit-details-marker{display:none}
-.footer-nav__group summary::after{content:"+";position:absolute;right:.25rem;top:.75rem;font-size:1.3rem;font-weight:400}
-.footer-nav__group[open] summary::after{content:"−"}
-.footer-nav__group summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.footer-nav__group summary::after{content:"";position:absolute;right:.45rem;top:1.35rem;width:.65rem;height:.65rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .18s ease}
+.footer-nav__group[open] summary::after{transform:rotate(225deg);top:1.65rem}
+.footer-nav__group summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .footer-nav__links{display:flex;flex-direction:column;align-items:flex-start;gap:.65rem;padding:.3rem 0 1.2rem}
 .footer-nav__links a{font-size:.95rem;line-height:1.45}
 @media(max-width:640px){.footer-nav{grid-template-columns:1fr;gap:.25rem}}
