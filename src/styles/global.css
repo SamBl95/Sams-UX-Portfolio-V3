@@ -33,6 +33,7 @@
 /* Large desktop: wider canvas and evidence, without excessively long text lines. */
 @media (min-width: 1500px) {
   .shell { width: min(1160px, calc(100% - 128px)); }
+  .case-study { max-width: none; }
   .case-study > .cs-phase > .container,
   .case-study > .cs-retro > .container {
     max-width: 1080px;
