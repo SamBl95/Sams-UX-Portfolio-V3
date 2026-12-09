@@ -83,3 +83,7 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Replaced the horizontal scroll-snap carousel in `src/components/MoreCaseStudies.astro` with a responsive grid (three columns wide, two at intermediate widths, one on mobile).
 - Show three suggestions rather than all five remaining projects; prioritise the same sector using existing shared project metadata, preserving original project order for ties. Retained existing card copy and the shared card styling. Updated the 'See all six case studies' link to the dedicated `/work` index.
 - Commit: `cf439ab`. Not manually deployed; build, browser and keyboard checks outstanding. Relatedness by sector is a simple heuristic and can be editorially curated later.
+
+## 9 December 2026 — related case studies stacked vertically
+- In response to feedback that the horizontal three-column layout felt cheap, switched `src/components/MoreCaseStudies.astro` to a single-column stack at every viewport width, using the existing shared `case-card` styles and keeping the three related recommendations and work-index link.
+- Commit: `13519cc`. Not manually deployed; build and visual verification outstanding.
