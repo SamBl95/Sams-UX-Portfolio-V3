@@ -1,28 +1,39 @@
 <footer>
   <nav class="shell footer-inner footer-nav" aria-label="Footer navigation">
-    <div class="footer-nav__group">
-      <h2>Pages</h2>
-      <a href="/">Home</a>
-      <a href="/about">About me</a>
-      <a href="/cv">CV</a>\n      <a href="/feedback">Portfolio feedback</a>
-      <a href="/how-this-was-built">How this portfolio was built</a>
-      <a href="https://samsux.webflow.io/" target="_blank" rel="noopener noreferrer">Previous portfolio <span aria-label="(opens in a new tab)">↗</span></a>
-    </div>
-    <div class="footer-nav__group">
-      <h2>Case studies</h2>
-      <a href="/case-studies/fraud-reporting">Fraud and scam reporting</a>
-      <a href="/case-studies/capita">Government service improvement</a>
-      <a href="/case-studies/i-exchange">i-Exchange knowledge base</a>
-      <a href="/case-studies/matalan">Building a UX culture at Matalan</a>
-      <a href="/case-studies/cassi">Cassi chatbot feedback</a>
-      <a href="/case-studies/community">Community support forum</a>
-    </div>
+    <details class="footer-nav__group">
+      <summary>Pages</summary>
+      <div class="footer-nav__links">
+        <a href="/">Home</a>
+        <a href="/about">About me</a>
+        <a href="/cv">CV</a>
+        <a href="/feedback">Portfolio feedback</a>
+        <a href="/how-this-was-built">How this portfolio was built</a>
+        <a href="https://samsux.webflow.io/" target="_blank" rel="noopener noreferrer">Original portfolio (V1) <span aria-label="opens in a new tab">↗</span></a>
+        <a href="https://sams-ux-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">Previous portfolio (V2) <span aria-label="opens in a new tab">↗</span></a>
+      </div>
+    </details>
+    <details class="footer-nav__group">
+      <summary>Case studies</summary>
+      <div class="footer-nav__links">
+        <a href="/case-studies/fraud-reporting">Fraud and scam reporting</a>
+        <a href="/case-studies/capita">Government service improvement</a>
+        <a href="/case-studies/i-exchange">i-Exchange knowledge base</a>
+        <a href="/case-studies/matalan">Building a UX culture at Matalan</a>
+        <a href="/case-studies/cassi">Cassi chatbot feedback</a>
+        <a href="/case-studies/community">Community support forum</a>
+      </div>
+    </details>
   </nav>
 </footer>
 <style>
-.footer-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem;align-items:start}
-.footer-nav__group{display:flex;flex-direction:column;align-items:flex-start;gap:.65rem}
-.footer-nav__group h2{font-size:1rem;font-weight:700;color:var(--ink);margin:0 0 .3rem}
-.footer-nav__group a{font-size:.95rem;line-height:1.45}
-@media(max-width:640px){.footer-nav{grid-template-columns:1fr;gap:2rem}}
+.footer-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 3rem;align-items:start}
+.footer-nav__group{min-width:0;border-bottom:1px solid var(--border,#c8c8c8)}
+.footer-nav__group summary{cursor:pointer;font-size:1rem;font-weight:700;color:var(--ink);padding:.85rem 1.8rem .85rem 0;position:relative;list-style:none}
+.footer-nav__group summary::-webkit-details-marker{display:none}
+.footer-nav__group summary::after{content:"+";position:absolute;right:.25rem;top:.75rem;font-size:1.3rem;font-weight:400}
+.footer-nav__group[open] summary::after{content:"−"}
+.footer-nav__group summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.footer-nav__links{display:flex;flex-direction:column;align-items:flex-start;gap:.65rem;padding:.3rem 0 1.2rem}
+.footer-nav__links a{font-size:.95rem;line-height:1.45}
+@media(max-width:640px){.footer-nav{grid-template-columns:1fr;gap:.25rem}}
 </style>
