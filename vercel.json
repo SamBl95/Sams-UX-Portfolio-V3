@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.samsux.co.uk"
+        }
+      ],
+      "destination": "https://servicesbysam.com/:path*",
+      "permanent": true
+    }
+  ]
+}
