@@ -1,0 +1,70 @@
+---
+import "../styles/global.css";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import MoreCaseStudies from "../components/MoreCaseStudies.astro";
+interface Props {title:string; description?:string; home?:boolean; cv?:boolean; about?:boolean; work?:boolean}
+const {title,description:pageDescription,home=false,cv=false,about=false,work=false}=Astro.props;
+const description = pageDescription ?? "I'm Sam, a service designer working across government, financial services and retail. I love working with great people to solve complex problems.";
+const canonical = new URL(Astro.url.pathname, "https://servicesbysam.com").toString();
+const isCaseStudy = Astro.url.pathname.startsWith("/case-studies/");
+---
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="uL1EE_2wwyK_-Vgcl7HfRgj-AlyjJD_jVVHVl1AzF94"/><meta name="description" content={description}/><link rel="canonical" href={canonical}/><meta property="og:type" content="website"/><meta property="og:site_name" content="Services by Sam"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:image" content="https://servicesbysam.com/og-image.png"/><meta property="og:image:alt" content="Sam Blake, service designer. Working with great people to solve complex problems."/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content="https://servicesbysam.com/og-image.png"/><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3"/><title>{title}</title><script defer src="/_vercel/insights/script.js"></script></head><body><a class="skip" href="#main">Skip to main content</a><SiteHeader home={home} cv={cv} about={about} work={work}/><main id="main" class="shell"><slot />{isCaseStudy && <MoreCaseStudies />}</main><SiteFooter />
+<dialog id="case-image-dialog" class="case-image-dialog" aria-label="Enlarged case study image">
+  <div class="case-image-dialog__content">
+    <button type="button" class="case-image-dialog__close" aria-label="Close enlarged image">Close ✕</button>
+    <img class="case-image-dialog__image" alt="" />
+    <p class="case-image-dialog__caption"></p>
+  </div>
+</dialog>
+<script is:inline>
+  (() => {
+    const dialog = document.getElementById('case-image-dialog');
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+    const largeImage = dialog.querySelector('.case-image-dialog__image');
+    const caption = dialog.querySelector('.case-image-dialog__caption');
+    const close = dialog.querySelector('.case-image-dialog__close');
+    let previousFocus = null;
+    document.querySelectorAll('.case-study figure img').forEach((img) => {
+      if (img.closest('a, button') || img.classList.contains('case-image-dialog__image')) return;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'case-image-zoom';
+      button.setAttribute('aria-label', 'Enlarge image: ' + (img.alt || 'case study evidence'));
+      button.title = 'Click to enlarge image';
+      img.parentNode.insertBefore(button, img);
+      button.appendChild(img);
+      button.addEventListener('click', () => {
+        previousFocus = button;
+        largeImage.src = img.currentSrc || img.src;
+        largeImage.alt = img.alt || 'Enlarged case study image';
+        const text = img.closest('figure')?.querySelector('figcaption')?.textContent?.trim() || img.alt || '';
+        caption.textContent = text;
+        caption.hidden = !text;
+        dialog.showModal();
+        close.focus();
+      });
+    });
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => {
+      largeImage.removeAttribute('src');
+      if (previousFocus?.isConnected) previousFocus.focus();
+    });
+  })();
+</script>
+<style>
+.case-image-zoom{display:block;width:100%;padding:0;margin:0;border:0;background:transparent;text-align:inherit;cursor:zoom-in;position:relative}
+.case-image-zoom img{display:block;max-width:100%;height:auto}
+.case-image-zoom::after{content:"⤢ Enlarge image";position:absolute;right:.5rem;bottom:.5rem;padding:.35rem .6rem;background:#172b40;color:white;font:600 13px/1.3 system-ui,sans-serif;border-radius:3px;pointer-events:none}
+.case-image-zoom:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.case-image-dialog{position:fixed;inset:0;margin:auto;border:0;padding:0;width:min(96vw,1500px);max-width:96vw;max-height:96dvh;background:#fff;color:#172b40;box-shadow:0 20px 70px #0008}
+.case-image-dialog::backdrop{background:rgba(10,20,30,.85)}
+.case-image-dialog__content{padding:1rem;display:flex;flex-direction:column;gap:.75rem;align-items:center;justify-content:center;min-height:min(80dvh,800px)}
+.case-image-dialog__close{align-self:flex-end;position:sticky;top:0;z-index:1;background:#172b40;color:#fff;border:2px solid #172b40;padding:.6rem 1rem;font:700 16px system-ui,sans-serif;cursor:pointer;min-height:44px}
+.case-image-dialog__close:focus-visible{outline:3px solid #245d91;outline-offset:3px}
+.case-image-dialog__image{display:block;width:auto;max-width:100%;height:auto;max-height:calc(96dvh - 125px);object-fit:contain}
+.case-image-dialog__caption{margin:0;max-width:75ch;font-size:.9rem;line-height:1.45}
+@media(max-width:600px){.case-image-dialog__content{padding:.5rem}.case-image-dialog__image{max-height:calc(96dvh - 110px)}}
+</style>
+</body></html>

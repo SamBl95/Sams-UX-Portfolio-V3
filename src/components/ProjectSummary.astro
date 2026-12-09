@@ -1,0 +1,5 @@
+---
+interface Props {organisation:string; title:string}
+const {organisation,title}=Astro.props;
+---
+<article><p class="organisation">{organisation}</p><h3>{title}</h3><p><slot /></p></article>

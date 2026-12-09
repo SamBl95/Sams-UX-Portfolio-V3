@@ -1,0 +1,5 @@
+---
+const {home=false,cv=false,about=false,work=false}=Astro.props;
+---
+<header><div class="shell masthead"><a class="brand" href="/">Services by Sam<span>.</span></a><span class="profession">Sam Blake · Service designer</span></div></header>
+<div class="nav-wrap"><nav class="shell" aria-label="Main navigation"><a href="/" aria-current={home ? "page" : undefined}>Home</a><a href="/work" aria-current={work ? "page" : undefined}>My work</a><a href="/about" aria-current={about ? "page" : undefined}>About me</a><a href="/cv" aria-current={cv ? "page" : undefined}>CV</a></nav></div>
