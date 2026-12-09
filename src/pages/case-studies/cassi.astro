@@ -90,18 +90,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </div>
 
             <h3>Heuristic analysis</h3>
-            <figure class="cs-annotated-image">
-              <div class="cs-annotated-image__frame">
-                <img class="cs-annotated-image__img" src="/assets/images/cassi/cassi-heuristics-before-chat-window.png" alt="Original Cassi chat window before redesign showing unclear audience selection and quiet feedback icons" loading="lazy" />
-
-                <div class="annotation"><strong>No guidance</strong><p>It wasn't clear that users should select an audience or how important it was to give feedback.</p></div>
-
-                <div class="annotation"><strong>Simple errors</strong><p>The audience selection was out of place, the feedback icons were wedged between responses, and don't get me started on colour contrast.</p></div>
-
-                <div class="annotation"><strong>Unclear feedback journey</strong><p>Users weren't clicking the icons. The start of the feedback journey wasn't clear enough.</p></div>
-              </div>
-              <figcaption class="cs-annotated-image__caption">The placement of the audience and feedback controls made them easy to miss. Both needed clearer guidance.</figcaption>
-            </figure>
+            
           </div>
           </div>
         </section>
@@ -126,20 +115,14 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               <figcaption class="image-block__caption">The feedback prompt at actual size, easy to miss between responses, especially mid-customer-call.</figcaption>
             </figure>
 
-            <figure class="image-block image-block--default">
-              <img src="/assets/images/cassi/cassi-define-before-feedback-options.jpg" alt="Original Cassi feedback options with vague choices" width="870" height="434" loading="lazy" />
-              <figcaption class="image-block__caption">The original feedback options, three choices that were too broad to capture what users actually thought.</figcaption>
-            </figure>
+            
 
             <p>Additionally, the thumbs up and down were not clearly signalled, so people were likely missing the start of the feedback journey.</p>
 
             <h3>The audience problem</h3>
             <p>Users were not selecting their audience regularly enough. This caused responses to be guard railed for being wrong when really they were just shown to the wrong audience. The layout of the tool did not make sense, there were no prompts to choose an audience and no guidance for new users.</p>
 
-            <figure class="image-block image-block--decorative">
-              <img src="/assets/images/cassi/cassi-define-ev-audience-selection-problem.jpg" alt="Original Cassi audience selection positioned away from the query input" width="711" height="96" loading="lazy" />
-              <figcaption class="image-block__caption">The audience filter was positioned away from the query box.</figcaption>
-            </figure>
+            
 
             <p>There needed to be a clearer journey and guidance for users to select their audience. Audience selection needed to become second nature, as all queries should be filtered by audience.</p>
 
@@ -187,10 +170,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <div class="cs-phase__body">
             <h3>A clearer starting point for feedback</h3>
             <p>Adjustments to the thumbs up and down UI made the feedback journey stand out more.</p>
-            <figure class="image-block image-block--default">
-              <img src="/assets/images/cassi/cassi-prototype-des-feedback-options.jpg" alt="New Cassi feedback options and route to Community forum" width="976" height="167" loading="lazy" />
-              <figcaption class="image-block__caption">A clearer feedback entry point routed richer comments into the dedicated Community forum.</figcaption>
-            </figure>
+            
 
             <h3>A new tooltip</h3>
             <p>By providing key information in a tooltip, colleagues always had what they needed to use Colleague Assist effectively.</p>
@@ -208,10 +188,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             <h3>A new home for audience filters</h3>
             <p>Putting the audience selection directly above the query box made it more obvious that the user should select their audience before entering a query.</p>
-            <figure class="image-block image-block--default">
-              <img src="/assets/images/cassi/cassi-prototype-des-new-audience-home.jpg" alt="Cassi audience filter moved directly above the query box" width="1000" height="192" loading="lazy" />
-              <figcaption class="image-block__caption">Directly above the query box, where users were already focused.</figcaption>
-            </figure>
+            
 
             <p>Just in case, I provided a fallback prompt if users entered a query without selecting an audience.</p>
             <figure class="image-block image-block--default">
@@ -283,7 +260,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           
           <h2 id="phase-solution" class="cs-phase__heading">Cassi takes shape</h2>
 
-          <div class="cs-phase__body">
+          <div class="comparison-intro"><h3>Compare the original and redesigned experience</h3><p>Open each comparison to see the issue and the change together. Prototype screens are labelled as such, rather than presented as confirmed final screens.</p></div><div class="comparison-gallery" aria-label="Cassi before and after comparisons"><details class="comparison-panel" open><summary><span>Feedback options</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img src="/assets/images/cassi/cassi-define-before-feedback-options.jpg" alt="Original Cassi feedback options with vague choices" width="870" height="434" loading="lazy" /><figcaption>The three original options were too broad to capture useful feedback.</figcaption></figure><figure><span class="comparison-label">Proposed change</span><img src="/assets/images/cassi/cassi-prototype-des-feedback-options.jpg" alt="New Cassi feedback options and route to Community forum" width="976" height="167" loading="lazy" /><figcaption>The revised entry point directed colleagues towards richer feedback through Community.</figcaption></figure></div></details><details class="comparison-panel" ><summary><span>Audience selection</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img src="/assets/images/cassi/cassi-define-ev-audience-selection-problem.jpg" alt="Original Cassi audience selection positioned away from the query input" width="711" height="96" loading="lazy" /><figcaption>Audience selection sat away from the question input, making it easy to overlook.</figcaption></figure><figure><span class="comparison-label">Proposed change</span><img src="/assets/images/cassi/cassi-prototype-des-new-audience-home.jpg" alt="Cassi audience filter moved directly above the query box" width="1000" height="192" loading="lazy" /><figcaption>The selector moved beside the task, directly above the query field.</figcaption></figure></div></details><details class="comparison-panel" ><summary><span>Conversation experience</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img class="comparison-image" src="/assets/images/cassi/cassi-heuristics-before-chat-window.png" alt="Original Cassi chat window before redesign showing unclear audience selection and quiet feedback icons" loading="lazy" /><figcaption>The original chat experience gave little guidance and feedback controls were easy to miss.</figcaption></figure><figure><span class="comparison-label">After</span><img src="/assets/images/cassi/cassi-final-after-conversation-screen.jpg" alt="Cassi final design second screen" width="980" height="781" loading="lazy" /><figcaption>The updated conversation experience after the redesign.</figcaption></figure></div></details></div><div class="cs-phase__body">
             <figure class="cs-annotated-image">
               <div class="cs-annotated-image__frame">
                 <img class="cs-annotated-image__img" src="/assets/images/cassi/cassi-final-after-home-screen.jpg" alt="Cassi final design first screen" loading="lazy" />
@@ -299,10 +276,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               <figcaption class="cs-annotated-image__caption">Final design, first screen.</figcaption>
             </figure>
 
-            <figure class="image-block image-block--default image-block--default-full">
-              <img src="/assets/images/cassi/cassi-final-after-conversation-screen.jpg" alt="Cassi final design second screen" width="980" height="781" loading="lazy" />
-              <figcaption class="image-block__caption">Final design, second screen.</figcaption>
-            </figure>
+            
           </div>
           </div>
         </section>
@@ -378,4 +352,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cs-phase,.case-study .cs-retro{max-width:none;margin-top:0;padding:48px 0;border-top:1px solid var(--line)}.case-study .cs-phase:nth-of-type(even),.case-study .cs-retro{background:var(--surface);box-shadow:0 0 0 100vmax var(--surface);clip-path:inset(0 -100vmax)}.case-study .cs-phase>.container,.case-study .cs-retro>.container{max-width:760px;margin:0}.case-study .cs-phase h2,.case-study .cs-retro h2{margin-bottom:28px}.case-study .cs-phase h3{margin-top:32px}.case-study .contents{margin-bottom:48px}.case-study .cs-retro+ p{margin-top:32px}@media(max-width:640px){.case-study .cs-phase,.case-study .cs-retro{padding-block:32px}.case-study .cs-phase h2,.case-study .cs-retro h2{margin-bottom:24px}}
 .case-study .cs-summary__list{margin:16px 0 0}.case-study .cs-summary__item{margin:0;border-bottom:1px solid var(--line)}.case-study .cs-summary__item:first-child{border-top:1px solid var(--line)}.case-study .cs-summary__item summary{cursor:pointer;color:var(--link);font-weight:700;padding:16px 32px 16px 0;position:relative;list-style:none}.case-study .cs-summary__item summary::-webkit-details-marker{display:none}.case-study .cs-summary__item summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px}.case-study .cs-summary__item[open] summary::after{content:"−"}.case-study .cs-summary__item summary:focus-visible{outline:3px solid var(--ink);background:var(--focus);color:var(--ink)}.case-study .cs-summary__answer{padding:0 0 16px;margin:0}.case-study .cs-summary{margin-bottom:48px}.case-study .cs-hero__meta-item{padding:8px 0}
 .case-study .cs-outcomes{list-style:disc;padding-left:24px;margin:16px 0 24px;max-width:66ch}.case-study .cs-outcomes li{padding-left:4px;margin-bottom:12px}
+.comparison-intro{margin:2rem 0 1rem}.comparison-gallery{display:grid;gap:1rem;margin:1.5rem 0 2rem}.comparison-panel{border:2px solid var(--line);background:var(--canvas)}.comparison-panel>summary,.prototype-gallery>summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;font-size:1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}.comparison-panel>summary:hover,.prototype-gallery>summary:hover{background:var(--surface)}.comparison-panel>summary:focus-visible,.prototype-gallery>summary:focus-visible,.comparison-notes>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.comparison-panel[open]>summary{background:var(--surface);border-bottom:1px solid var(--line)}.comparison-summary-hint{font-size:.85rem;font-weight:400}.comparison-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding:1.25rem}.comparison-pair figure{margin:0;min-width:0}.comparison-label{display:block;font-weight:700;padding:.5rem .75rem;background:var(--surface);margin-bottom:.5rem}.comparison-pair img{width:100%;height:auto;display:block;border:1px solid var(--line)}.comparison-pair figcaption{padding:.5rem 0}.comparison-notes{margin:0 1.25rem 1.25rem;border-top:1px solid var(--line)}.comparison-notes>summary{cursor:pointer;padding:1rem 0;font-weight:700}.comparison-note-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.comparison-note-columns li{margin:.65rem 0}.prototype-gallery{border:1px solid var(--line);margin:1rem 0}.prototype-gallery>.cs-before-after{padding:1rem}.prototype-gallery>summary{font-size:1rem}@media(max-width:700px){.comparison-pair,.comparison-note-columns{grid-template-columns:1fr}.comparison-summary-hint{font-size:.75rem}.comparison-pair{padding:.75rem}.comparison-notes{margin:0 .75rem .75rem}}
+
 </style>
