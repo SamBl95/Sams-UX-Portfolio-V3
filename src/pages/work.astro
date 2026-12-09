@@ -2,12 +2,12 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { projects as caseStudies } from "../data/projects.js";
 const descriptions = {
-  "fraud-reporting": {summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",detail:"Service mapping · Colleague research · Process redesign"},
-  "capita": {summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",detail:"Service design · GDS assessment · Continuous improvement"},
-  "i-exchange": {summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",detail:"User research · Information architecture · Search"},
-  "matalan": {summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",detail:"UX strategy · Research operations · Collaboration"},
-  "cassi": {summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",detail:"Interaction design · Experimentation · Feedback"},
-  "community": {summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",detail:"Service improvement · Usability · Performance"}
+  "fraud-reporting": {summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",skills:["Service design","User research","Journey mapping","Stakeholder management","Usability testing"]},
+  "capita": {summary:"Supporting assessment preparation with service blueprints, journey maps and decision flows, while finding improvements that could be delivered to a live service without additional development resource.",skills:["Service blueprinting","Journey mapping","Expert review","SEO","Stakeholder collaboration"]},
+  "i-exchange": {summary:"Redesigning how colleagues find information in a knowledge base handling around five million searches each year, improving search accuracy by 35%.",skills:["User research","Information architecture","Service design","Stakeholder management","Interaction design"]},
+  "matalan": {summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",skills:["UX strategy","Research operations","Stakeholder management","Design systems","Accessibility"]},
+  "cassi": {summary:"Finding a more effective way to invite feedback on an AI customer-service tool, increasing submissions by 30% in three weeks without additional development cost.",skills:["User research","Interaction design","Service design","Prototyping","Usability testing"]},
+  "community": {summary:"Improving a community support experience for customers and colleagues, halving homepage load times and saving colleagues 97 hours each month.",skills:["User research","Service design","Facilitation","Stakeholder management","Content governance"]}
 };
 const projects = caseStudies.map(project => ({...project,...descriptions[project.slug]}));
 ---
@@ -22,9 +22,9 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
     <article class="work-card case-card">
       <div class="work-card__content">
         <p class="work-card__meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.sector} <span aria-hidden="true">·</span> {project.readTime}</p>
-        <h2><a class="case-card__title-link" href={project.href}>{project.title} <span class="work-card__arrow" aria-hidden="true">→</span></a></h2>
+        <h2><a class="case-card__title-link" href={project.href}>{project.title}</a></h2>
         <p>{project.summary}</p>
-        <p class="work-card__skills">{project.detail}</p>
+        <div class="work-card__skills"><p class="work-card__skills-label">Key skills</p><ul aria-label="Key skills used" role="list">{project.skills.map(skill => <li>{skill}</li>)}</ul></div>
       </div>
     </article>
   ))}
@@ -64,25 +64,25 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
 }
 
 .work-card__skills {
-  font-size: .9rem;
-  color: #44576b;
+  margin-top: var(--spacing-20);
+  color: var(--color-text-muted);
+  font-size: var(--type-16);
 }
-
-.work-card__arrow {
-  display: inline-block;
-  white-space: nowrap;
-  margin-left: .15em;
-  transition: transform .15s ease;
+.work-card__skills-label {
+  margin: 0 0 var(--spacing-8);
+  font-weight: 700;
 }
-
-.work-card h2 a:hover .work-card__arrow {
-  transform: translateX(3px);
+.work-card__skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-8) var(--spacing-16);
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .work-card__arrow {
-    transition: none;
-  }
+.work-card__skills li {
+  margin: 0;
+  padding: 0;
 }
 
 @media (max-width: 700px) {

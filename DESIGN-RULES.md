@@ -30,3 +30,5 @@ Compare all six case studies on mobile and desktop for backgrounds, heading size
 - Case studies provide direct navigation through the More case studies list and all-work link, without separate previous/next indicators. Horizontal touch swipes are an optional enhancement: ignore vertical/short gestures, screen edges, zoom, multi-touch, interactive evidence and text selection; wrap from the last study to the first and vice versa, without preventing browser scrolling.
 
 - Display the discreet 12px muted “Swipe for next” hint at the top right of the hero, alongside the back link, on touch-capable mobile widths below 768px only. Keep it non-interactive and avoid repeating it in the footer.
+
+- On the My work index, case study titles use plain descriptive links without decorative arrows. Cards end with a labelled, wrapping list of evidence-supported key skills (five per project); no proficiency ratings or arbitrary skill indicators.

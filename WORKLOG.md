@@ -182,3 +182,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Moved the shared More case studies “View all” link into its heading row, right-aligned to the content edge. Development only; visual verification pending.
 
 - Corrected Capita attribution following owner clarification: Sam independently identified issues and shared recommendations with the lead designer, who handled prioritisation and implementation. Removed claims of personal implementation; retained team assessment evidence and blueprinting contributions. Development only; rendered verification pending.
+
+- Removed decorative arrows from My work card titles. Replaced old three-part descriptors with five evidence-supported key skills per project, presented as a labelled plain wrapping list using shared type and colour tokens. Capita does not claim direct user research or implementation. Development only; rendered verification pending.
