@@ -41,15 +41,6 @@
 .case-study.case-study .story-inner > h3 {
   max-width: none;
 }
-.case-study > section + section { margin-top: 0; }
-.case-study > .cs-phase,
-.case-study > .cs-retro { margin-top: 0; }
-.case-study > section:not(.cs-hero):not(.cs-phase):not(.cs-retro):not(.story-section) {
-  margin-block: 0;
-  padding-block: clamp(2rem, 4vw, 3rem);
-}
-.case-study .cs-phase__body > p + p,
-.case-study .story-inner > p + p { margin-top: .75rem; }
 .case-study img { max-width: 100%; height: auto; }
 .case-study figure { max-width: 100%; }
 
@@ -146,108 +137,46 @@
   .case-study.case-study img { max-width: 100%; }
 }
 
-/* Editorial rhythm: sections are distinguished by headings and spacing, not
-   a rule and a shaded panel at every transition. */
-.case-study.case-study > .cs-phase,
-.case-study.case-study > .cs-retro,
-.case-study.case-study > .story-section,
-.case-study.case-study > section:not(.cs-hero) {
-  border-top: 0;
-  box-shadow: none;
-  background: transparent;
-  clip-path: none;
+/* Shared case-study formatting — see DESIGN-RULES.md. */
+.case-study {
+  font-size: var(--type-16);
+  line-height: 1.55;
+  --chapter-padding: clamp(var(--spacing-32), 5vw, var(--spacing-64));
+  --subheading-space: clamp(var(--spacing-24), 4vw, var(--spacing-32));
 }
-.case-study.case-study > .cs-phase:nth-of-type(even),
-.case-study.case-study > .cs-phase:nth-of-type(odd),
-.case-study.case-study > .story-section:nth-of-type(even),
-.case-study.case-study > .story-section:nth-of-type(odd) {
-  background: transparent;
-  box-shadow: none;
-}
-.case-study.case-study > .cs-phase + .cs-phase,
-.case-study.case-study > .story-section + .story-section {
-  margin-top: clamp(1rem, 2vw, 2rem);
-}
-.case-study.case-study blockquote,
-.case-study.case-study .cs-emphasis,
-.case-study.case-study .cs-emphasis--evidence,
-.case-study.case-study .annotation,
-.case-study.case-study .aside {
-  border-left: 0;
-  padding-left: 0;
-}
-
-/* Shared expandable project summary, matching the original Community pattern. */
-.case-study.case-study > .cs-summary {
-  width: 100%;
-  max-width: 100%;
-  margin: 2rem 0 2.5rem;
-  padding: 0;
+.case-study > section {
+  margin: 0;
+  padding-block: var(--chapter-padding);
   border: 0;
-  background: transparent;
+  background: var(--color-background);
+  box-shadow: 0 0 0 100vmax var(--color-background);
+  clip-path: inset(0 -100vmax);
 }
-.case-study.case-study > .cs-summary > .cs-summary__inner {
-  width: 100%;
-  max-width: 100%;
-  padding: 0;
-  margin: 0;
+.case-study > section:nth-of-type(even) {
+  background: var(--color-surface);
+  box-shadow: 0 0 0 100vmax var(--color-surface);
 }
-.case-study.case-study .cs-summary__list { margin: 1rem 0 0; }
-.case-study.case-study .cs-summary__item {
-  margin: 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 0;
+.case-study > section > :is(.container,.story-inner) { margin: 0; padding: 0; }
+.case-study > section > :last-child,
+.case-study > section > :is(.container,.story-inner) > :last-child,
+.case-study :is(.cs-phase__body,.cs-retro__body) > :last-child { margin-bottom: 0; }
+.case-study .cs-hero__title { font-size: var(--type-40); margin: 0 0 var(--spacing-8); }
+.case-study .cs-hero__lede { font-size: var(--type-20); line-height: 1.4; margin: 0 0 var(--spacing-24); }
+.case-study :is(.cs-phase,.cs-retro,.story-section,.cs-summary) h2 { font-size: var(--type-32); margin: 0 0 var(--spacing-24); }
+.case-study :is(.cs-phase__body,.cs-retro__body,.story-inner,.cs-phase > .container,.cs-retro > .container) > h3 {
+  font-size: var(--type-24); margin: var(--subheading-space) 0 var(--spacing-12);
 }
-.case-study.case-study .cs-summary__item:last-child { border-bottom: 1px solid var(--line); }
-.case-study.case-study .cs-summary__item > summary {
-  display: block;
-  position: relative;
-  cursor: pointer;
-  list-style: none;
-  padding: 1rem 2.5rem 1rem 0;
-  color: var(--link);
-  font-weight: 700;
+.case-study :is(.cs-phase__body,.cs-retro__body,.story-inner,.cs-phase > .container) > h4 {
+  font-size: var(--type-20); margin: var(--spacing-16) 0 var(--spacing-8); font-weight: 700;
 }
-.case-study.case-study .cs-summary__item > summary::-webkit-details-marker { display: none; }
-.case-study.case-study .cs-summary__item > summary::after {
-  content: "+";
-  position: absolute;
-  right: .25rem;
-  top: .7rem;
-  font-size: 1.5rem;
-  font-weight: 400;
+.case-study :is(.cs-phase__body,.cs-retro__body,.story-inner,.cs-summary__inner,.cs-phase > .container) > p { margin: 0 0 var(--spacing-16); }
+.case-study figcaption { font-size: var(--type-16); color: var(--color-text-muted); margin-top: var(--spacing-12); }
+.case-study :is(blockquote,.cs-emphasis,.cs-emphasis--evidence,.annotation,.aside) { border-left: 0; padding-left: 0; }
+.case-study > .confidentiality-note { margin-block: var(--spacing-24); }
+@media(min-width: 900px) {
+  .case-study .cs-hero__title { font-size: var(--type-48); }
+  .case-study .cs-hero__lede { font-size: var(--type-24); }
 }
-.case-study.case-study .cs-summary__item[open] > summary::after { content: "−"; }
-.case-study.case-study .cs-summary__item > summary:focus-visible {
-  outline: 3px solid var(--ink);
-  outline-offset: 2px;
-}
-.case-study.case-study .cs-summary__answer { margin: 0; padding: 0 0 1rem; max-width: none; }
-
-/* Case-study opening: one continuous editorial block, without decorative rules
-   or the oversized gap previously caused by stacked section padding. */
-.case-study.case-study > .cs-hero {
-  margin: 0;
-  padding: 0 0 clamp(1.5rem, 3vw, 2.25rem);
-}
-.case-study.case-study > .cs-summary {
-  margin: 0;
-  padding: 0 0 clamp(1.5rem, 3vw, 2.25rem);
-}
-.case-study.case-study > .cs-summary > .cs-summary__inner {
-  margin: 0;
-  padding: 0;
-}
-.case-study.case-study > .cs-summary h2 {
-  margin: 0 0 .75rem;
-}
-.case-study.case-study > .cs-summary p:last-child {
-  margin-bottom: 0;
-}
-.case-study.case-study > .cs-summary + .confidentiality-note {
-  margin-top: 0;
-}
-
 /* Border audit: avoid doubling section colour changes with decorative rules.
    Keep borders on interactive controls, data tables and actual diagrams. */
 .case-study.case-study .cs-phase,

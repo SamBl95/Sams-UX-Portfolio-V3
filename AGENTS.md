@@ -13,6 +13,9 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 - Avoid decorative graphics, arbitrary metrics, carousels or excessive scrolling when they do not help a visitor understand the work.
 - Don't place old screenshots or abstract illustrations on work cards merely to fill space. Contextual images belong inside the case studies.
 
+## Shared visual implementation
+- Follow [DESIGN-RULES.md](DESIGN-RULES.md) for the shared visual contract. Use tokens and common case-study styles rather than local overrides.
+
 ## Case study editorial conventions
 - Tell a truthful story: problem/context → evidence and constraints → decisions and collaboration → exploration/validation → implementation → outcomes → reflection, adapting the structure to the project rather than forcing every case study into the same template.
 - Distinguish what Sam personally did from what the wider team delivered. Be precise about his role and seniority.

@@ -113,3 +113,8 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Further logo sizing iteration: measured visible dark artwork in the supplied 688px-wide mobile screenshot (Capita 240×80, Santander 278×48, Matalan 266×34, Rentokil 161×68, NUX 133×68 image pixels). Increased logo bounds with larger allowances for padded Rentokil and NUX; kept centered mobile stack and single desktop row. Screenshot depicts the earlier 19:17 layout, so new rendering remains to be checked. Development only.
 
 - Mobile spacing iteration from 19:23 screenshot: replaced uniform row gap with mark-specific slot heights and spacing adjustments to reduce excessive gaps between wordmarks and open the tight gap between Rentokil and NUX. Desktop unchanged; visual verification pending.
+
+## 9 December 2026 — shared case study formatting
+- Audited six case studies and documented shared visual rules in DESIGN-RULES.md, linked from AGENTS.md and DECISIONS.md; updated the visual reference.
+- Centralised section backgrounds, heading scale and editorial spacing using existing tokens. Removed conflicting page-level chapter rules while retaining specialist evidence styling. Alternating white/mist bands follow the hero and summary; confidentiality notes remain distinct.
+- Development only. Browser regression and visual review outstanding.

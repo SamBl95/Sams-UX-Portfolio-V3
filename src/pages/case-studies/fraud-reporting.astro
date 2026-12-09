@@ -97,18 +97,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 </BaseLayout>
 <style>
 .fraud-case{width:100%;max-width:none}
-.fraud-case .story-section{max-width:none;margin:0;padding:clamp(2rem,5vw,3.5rem) 0;border:0;position:relative}
-.fraud-case .story-section:nth-of-type(even){background:var(--canvas)}
-.fraud-case .story-section:nth-of-type(odd){background:var(--surface)}
-.fraud-case .story-section::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:inherit;z-index:0;pointer-events:none}
-.fraud-case .cs-hero{padding-bottom:1.5rem}
 .fraud-case .cs-hero .outcomes{margin-bottom:0}
 .fraud-case .cs-hero .outcomes li:last-child{margin-bottom:0}
 .fraud-case .story-inner{max-width:760px;margin-inline:0;position:relative;z-index:1}
 .fraud-case .story-inner>p,.fraud-case .story-inner>h2,.fraud-case .story-inner>h3{max-width:68ch}
-
-.fraud-case h2{font-size:clamp(1.75rem,3.5vw,2.25rem);margin-bottom:1.4rem}
-.fraud-case h3{font-size:1.3rem;margin:1.75rem 0 .7rem}
 .fraud-case .story-figure{margin:2rem 0 0;padding:clamp(1rem,3vw,1.5rem);background:#fff;border:1px solid var(--line);max-width:100%}
 .fraud-case figcaption{font-size:.85rem;line-height:1.5;color:var(--muted);margin-top:1rem;max-width:70ch}
 .fraud-case .opportunity-flow{display:grid;justify-items:center;gap:.3rem}
@@ -146,7 +138,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 @media(max-width:600px){.fraud-case .visual-comparison{grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);gap:.5rem}.fraud-case .process-cluster{gap:4px}.fraud-case .process-cluster span{border-width:1px}.fraud-case .unified-processes span{height:52px;border-width:2px}}
 .fraud-case .confidentiality-note{max-width:760px;margin:1.5rem 0 0;padding:1.25rem 1.5rem;border:0;background:#f3f7fa}
 .fraud-case .confidentiality-note p{margin:0;line-height:1.55}
-.fraud-case .confidentiality-note + .story-section{padding-top:1.5rem}
 /* Large screens: all top-level case-study elements use the same 1080px column.
    Do not retain nested character-based or component width caps. */
 @media (min-width: 1500px) {

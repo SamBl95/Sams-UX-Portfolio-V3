@@ -12,6 +12,9 @@ const {title,organisation,role,sector,intro,outcomes,details=[]}=Astro.props;
 
 </div></section>
 <style>
- .cs-hero{width:100%;max-width:none;padding-bottom:clamp(2rem,4vw,3rem)}.cs-hero__title{margin-bottom:.6rem}.organisation{font-size:1rem;font-weight:400;color:var(--muted);margin:0 0 1.5rem}.cs-hero__lede{margin-bottom:1.25rem}.overview{display:flex;flex-wrap:wrap;gap:.65rem 2rem;padding:0;border:0;margin:0}.overview dt{font-size:.875rem;opacity:.85}.overview dd{margin:.2rem 0 0;font-weight:600}
 .cs-hero__inner{width:100%;max-width:none}
+.organisation{font-size:var(--type-16);font-weight:400;color:var(--color-text-muted);margin:0 0 var(--spacing-24)}
+.overview{display:flex;flex-wrap:wrap;gap:var(--spacing-12) var(--spacing-32);padding:0;border:0;margin:0}
+.overview dt{font-size:var(--type-16);color:var(--color-text-muted);font-weight:400}
+.overview dd{margin:var(--spacing-4) 0 0;font-weight:600}
 </style>

@@ -1,0 +1,20 @@
+# Services by Sam — design rules
+
+Read alongside AGENTS.md, DECISIONS.md and /design-system/. The source of colour, type and spacing primitives is src/styles/tokens.css.
+
+## Foundations
+- GDS-inspired, not a GOV.UK clone. Arial, clear hierarchy, accessible focus, content first.
+- Existing semantic palette: white #FFFFFF, mist #EAF0F5, midnight #172B40, blue #245D91, secondary #465666, focus #FFDD75.
+- Approved rem type scale: 12, 16, 20, 24, 32, 40, 48px equivalents. Case study H1 40px mobile / 48px desktop; H2 32px; H3 24px; H4 20px; body 16px; lead 20px mobile / 24px desktop; metadata 16px. Respect user text scaling.
+- Use the 4px spacing grid and existing spacing tokens. Shared shell is the horizontal width authority; evidence keeps its own appropriate sizing.
+
+## Case study formatting
+- Shared hero: back link, H1, organisation, lead, role/sector and relevant metadata. Keep the summary concise; no redundant outcome badges or decorative rules.
+- Alternate full-bleed white and mist chapter backgrounds, starting with white hero, mist project summary, white first story chapter. Reflection follows the same rhythm. Confidentiality notes are supporting content, not a chapter.
+- Section padding 32px mobile, 64px desktop, fluid between; no additional section margins. H2 bottom 24px; editorial H3 top 24px mobile / 32px desktop and bottom 12px; paragraph bottom 16px; captions 12px from evidence. Avoid stacking margins. Remove trailing margin in each chapter.
+- Maintain semantic H1–H4 order. Component-specific labels, cards, comparison panels and metrics may have their own internal hierarchy and spacing.
+- No decorative single-edge borders or redundant dividers. Preserve purposeful controls, focus, tables, diagrams and evidence.
+- Shared stylesheet owns editorial formatting; page-level CSS only for specialist evidence layouts. Do not introduce another type scale or separate chapter background rules. Preserve approved copy, metrics, research and artefacts.
+
+## Verification
+Compare all six case studies on mobile and desktop for backgrounds, heading sizes, spacing, alignment, overflow, image proportions and keyboard access. Record exceptions and testing limits in WORKLOG.md. Update the design-system reference when rules change. Development first; release only after approval.
