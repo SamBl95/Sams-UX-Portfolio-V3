@@ -166,3 +166,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Added shared sequential case study navigation and optional deliberate horizontal touch swipes, using the existing project order without wraparound. Preserved related recommendations, normal links and native gesture defaults; added synthetic touch and navigation regression test. Development only; CI and real-device gesture verification pending.
 
 - Updated sequential case study navigation to loop in both directions, including previous/next links; updated regression test for both boundary swipes and design rules. Existing gesture safeguards retained. Development only; CI and real-device verification pending.
+
+- Moved swipe instruction into the shared case study hero above the title, visible only on touch-capable viewports below 768px. Removed the duplicate footer hint and added mobile/desktop visibility regression coverage. Development only; browser verification pending.

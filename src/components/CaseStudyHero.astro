@@ -4,6 +4,7 @@ const {title,organisation,role,intro,details=[]}=Astro.props;
 ---
 <section class="cs-hero" aria-labelledby="cs-title"><div class="cs-hero__inner container">
 <p><a href="/#work">Back to my work</a></p>
+<p class="cs-swipe-hint"><span aria-hidden="true">↔</span> Swipe left or right to explore case studies</p>
 <h1 id="cs-title" class="cs-hero__title">{title}</h1>
 <p class="cs-hero__lede">{intro}</p>
 <dl class="overview"><div><dt>Organisation</dt><dd>{organisation}</dd></div><div><dt>My role</dt><dd>{role}</dd></div>{details.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
@@ -15,4 +16,7 @@ const {title,organisation,role,intro,details=[]}=Astro.props;
 .overview{display:flex;flex-wrap:wrap;gap:var(--spacing-12) var(--spacing-32);padding:0;border:0;margin:0}
 .overview dt{font-size:var(--type-16);color:var(--color-text-muted);font-weight:400}
 .overview dd{margin:var(--spacing-4) 0 0;font-weight:600}
+.cs-swipe-hint{display:none;color:var(--color-text-muted);font-size:var(--type-16);margin:0 0 var(--spacing-16)}
+.cs-swipe-hint span{margin-right:var(--spacing-4)}
+@media(max-width:767px) and (any-pointer:coarse){.cs-swipe-hint{display:block}}
 </style>

@@ -58,3 +58,10 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  await swipe(-140,10);await expect(page).toHaveURL(/fraud-reporting/);
  await context.close();
 });
+
+test('swipe hint appears at top on mobile touch only',async({browser,page})=>{
+ await page.goto('/case-studies/capita/');
+ await expect(page.locator('.cs-hero .cs-swipe-hint')).toBeHidden();
+ const context=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
+ try {const mobile=await context.newPage();await mobile.goto('/case-studies/capita/');await expect(mobile.locator('.cs-hero .cs-swipe-hint')).toBeVisible();} finally {await context.close();}
+});

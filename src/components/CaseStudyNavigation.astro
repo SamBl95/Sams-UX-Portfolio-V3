@@ -11,7 +11,6 @@ const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects
     {previous && <a rel="prev" href={previous.href}><span>← Previous case study</span><strong>{previous.title}</strong></a>}
     {next && <a rel="next" href={next.href}><span>Next case study →</span><strong>{next.title}</strong></a>}
   </div>
-  <p class="case-pagination__hint">You can also swipe left or right to move between case studies.</p>
 </nav>}
 <script is:inline>
 (() => {
@@ -61,7 +60,5 @@ const next = index >= 0 && projects.length > 1 ? projects[(index + 1) % projects
 .case-pagination__links a{display:flex;flex-direction:column;gap:var(--spacing-4);padding:var(--spacing-12);background:var(--color-surface);border:0;min-height:44px;text-decoration:underline;overflow-wrap:anywhere}
 .case-pagination__links a[rel="next"]{grid-column:2}
 .case-pagination__links a:focus-visible{background:var(--focus);color:var(--ink)}
-.case-pagination__hint{display:none;color:var(--color-text-muted);margin:var(--spacing-12) 0 0}
-@media(any-pointer:coarse){.case-pagination__hint{display:block}}
 @media(max-width:480px){.case-pagination__links{grid-template-columns:1fr}.case-pagination__links a[rel="next"]{grid-column:1}}
 </style>
