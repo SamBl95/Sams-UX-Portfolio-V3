@@ -1,6 +1,15 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActionLink from "../components/ActionLink.astro";
+import { projects } from "../data/projects.js";
+const homeSummaries = [
+  "What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.",
+  "Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.",
+  "Santander's internal knowledge base had thousands of articles, but colleagues were struggling to find what they needed. We tackled the search problems and improved accuracy by 35%.",
+  "Joining a team where user-centred design was still finding its feet, and helping make research and design a more regular part of how decisions were made.",
+  "Increasing feedback submissions by 30% in three weeks, without additional development cost.",
+  "Halving homepage load times and saving colleagues 97 hours a month."
+];
 ---
 <BaseLayout title="Services by Sam | Sam Blake, service designer" home={true}>
 <section class="intro" aria-labelledby="intro-title">
@@ -24,12 +33,9 @@ import ActionLink from "../components/ActionLink.astro";
 <h2 id="work-title">Things I've helped change</h2>
 <p class="section-intro">A few examples of how I've approached problems across government, financial services and retail.</p>
 <div class="case-study-grid">
-<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 6 min read</p><h3><a href="/case-studies/fraud-reporting">Simplifying fraud and scam reporting</a></h3><p>What started as a small content change became an opportunity to rethink how colleagues report fraud and scams, turning 18 processes into two clearer journeys.</p></article>
-<article class="project-card"><p class="project-meta">Capita <span aria-hidden="true">·</span> 3 min read</p><h3><a href="/case-studies/capita">Supporting GDS assessment and improving a government service</a></h3><p>Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.</p></article>
-<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 19 min read</p><h3><a href="/case-studies/i-exchange">i-Exchange knowledge base overhaul</a></h3><p>Santander's internal knowledge base had thousands of articles, but colleagues were struggling to find what they needed. We tackled the search problems and improved accuracy by 35%.</p></article>
-<article class="project-card"><p class="project-meta">Matalan <span aria-hidden="true">·</span> 7 min read</p><h3><a href="/case-studies/matalan">Establishing a user-centred design culture</a></h3><p>Joining a team where user-centred design was still finding its feet, and helping make research and design a more regular part of how decisions were made.</p></article>
-<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 10 min read</p><h3><a href="/case-studies/cassi">Cassi: AI chatbot feedback redesign</a></h3><p>Increasing feedback submissions by 30% in three weeks, without additional development cost.</p></article>
-<article class="project-card"><p class="project-meta">Santander UK <span aria-hidden="true">·</span> 14 min read</p><h3><a href="/case-studies/community">Community support forum redesign</a></h3><p>Halving homepage load times and saving colleagues 97 hours a month.</p></article>
+{projects.map((project, index) => (
+<article class="project-card"><p class="project-meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a href={project.href}>{project.title}</a></h3><p>{homeSummaries[index]}</p></article>
+))}
 </div>
 </section>
 <section id="about" aria-labelledby="about-title" class="home-about">
