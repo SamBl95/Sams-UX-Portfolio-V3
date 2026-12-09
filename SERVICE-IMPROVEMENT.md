@@ -18,3 +18,9 @@ Purpose: help recruitment audiences assess Sam's suitability, find relevant evid
 ## Assurance
 - Dependency updates, reproducible lockfile, automated regression suite, accessibility review, confidentiality review, feedback retention/privacy notice, real storage verification and lightweight uptime/incident process.
 - Keep public evidence accurate and distinguish proposed, implemented and verified work.
+
+## Progress — 9 December 2026
+- GitHub Pages build for ed0a75c completed successfully. Browser and live storage verification still pending.
+- Added factual privacy information and links; retention period, lawful basis review and deletion procedure still require owner decisions. Not a legal compliance claim.
+- Added lightweight research guide; no participants recruited or results claimed.
+- Analytics dashboard must be checked by owner: available connector does not expose analytics enablement or counts.

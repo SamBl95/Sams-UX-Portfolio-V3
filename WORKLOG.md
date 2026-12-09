@@ -134,3 +134,6 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Added dedicated /contact route, navigation and contextual links, using existing LinkedIn URL. No email published without confirmation. Retained homepage feedback as a secondary link and footer/case-study access.
 - Added self-reported respondent role to the existing questionnaire and API validation/storage; legacy submissions without role are accepted as not-provided. No extra free-text role field. Existing records unchanged.
 - Added candid evidence and gaps against all 14 Service Standard points to How this portfolio was built, updated SERVICE-STANDARD.md and created SERVICE-IMPROVEMENT.md. Analytics script present but enabled status and data not verified by connector; no tracking expansion or NPS question yet. Development only; build, browser and production storage verification pending.
+
+## 9 December 2026 — assurance and research preparation
+- Confirmed successful development preview build at ed0a75c. Added privacy information linked from feedback and footer, and a lightweight research guide. No new tracking, retention promise or fabricated research. Analytics dashboard verification remains owner action. Development only.
