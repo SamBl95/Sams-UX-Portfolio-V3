@@ -29,43 +29,30 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
         <section class="cs-phase" aria-labelledby="phase-background">
           <div class="container">
-          <h2 id="phase-background" class="cs-phase__heading">Background: A growing platform that needed attention</h2>
+          <h2 id="phase-background" class="cs-phase__heading">A growing platform that needed attention</h2>
 
           <div class="cs-phase__body">
 
-            <p>
-              Community is Santander's internal equivalent of Reddit or Quora, a place where colleagues can post edge-case questions and tap into the collective knowledge of
-              the organisation. It lives within the i-Exchange knowledge base and has become
-              a vital safety net: when the official process doesn't cover a situation,
-              Community often does.
-            </p>
-            <p>
-              What started as a pilot had grown rapidly to over 1,000 posts a month with more
-              business areas joining regularly. The Product Owner, Danielle, reached out after
-              seeing the i-Exchange work and asked if I could address two growing pains:
-              homepage load times that were getting worse as the platform scaled, and a feeling
-              that the platform wasn't doing enough to recognise its most active contributors.
-            </p>
+            <p>Community is Santander's internal support forum, similar to Reddit or Quora. It sits within i-Exchange and lets colleagues ask questions when official guidance doesn't cover a situation.</p>
+            <p>The pilot grew to over 1,000 posts a month, with more business areas joining. Danielle, the product owner, asked me to tackle increasingly slow homepage loads and improve recognition for active contributors.</p>
 
             <h3>Building a team</h3>
-            <p>
-              I was still managing i-Exchange deployments in parallel, so I made a deliberate choice: rather than take this project on alone, I'd use it as an opportunity to lead. I reached out to three Community moderators (Samantha, Lee and Bonny) and assigned each a research strand matched to their strengths.
-            </p>
+            <p>I was managing i-Exchange releases at the same time, so I involved three Community moderators, Samantha, Lee and Bonny. I assigned each a research activity suited to their strengths.</p>
             <div class="team-grid" role="list" aria-label="Community research team">
               <div class="cs-team-card" role="listitem">
                 <h4 class="cs-team-card__name">Samantha</h4>
                 <img class="cs-team-card__avatar" width="120" height="120" src="/assets/images/community/community-emp-ev-samantha.svg" alt="Samantha, community moderator who led user interviews" loading="lazy" />
-                <p class="cs-team-card__description">Samantha is really good with people. She wants to sit down and talk to understand problems. I knew she'd be amazing at user interviews.</p>
+                <p class="cs-team-card__description">Samantha is great at listening to people and understanding their problems. I asked her to lead interviews.</p>
               </div>
               <div class="cs-team-card" role="listitem">
                 <h4 class="cs-team-card__name">Lee</h4>
                 <img class="cs-team-card__avatar" width="120" height="120" src="/assets/images/community/community-emp-ev-lee.svg" alt="Lee, community moderator who led competitor analysis" loading="lazy" />
-                <p class="cs-team-card__description">Lee is really technical, he loves to analyse to understand things. We needed to do competitor analysis and Lee was perfect for this.</p>
+                <p class="cs-team-card__description">Lee enjoys technical analysis, so I asked him to compare other support forums.</p>
               </div>
               <div class="cs-team-card" role="listitem">
                 <h4 class="cs-team-card__name">Bonny</h4>
                 <img class="cs-team-card__avatar" width="120" height="120" src="/assets/images/community/community-emp-ev-bonny.svg" alt="Bonny, community moderator who led observational studies" loading="lazy" />
-                <p class="cs-team-card__description">Bonny is great at finding answers. Her understanding of face to face banking is second to none. She set up observations with branch staff.</p>
+                <p class="cs-team-card__description">Bonny's experience of face-to-face banking made her ideal for observing colleagues in branches.</p>
               </div>
             </div>
           </div>
@@ -80,16 +67,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-empathise" class="cs-phase__heading">Finding out what colleagues needed</h2>
 
           <div class="cs-phase__body">
-            <p>
-              Across surveys, interviews, observational studies, and competitor analysis,
-              the team produced a consistent picture of where Community was falling short.
-              We came back together to share findings and consolidate them into themes.
-            </p>
+            <p>Surveys, interviews, observations and competitor analysis helped us identify the same underlying problems.</p>
 
             <h3>Research findings</h3>
-            <p>
-              Once we had completed each research piece, we came back together and shared the key insights.
-            </p>
+            <p>We shared the findings and grouped them into themes.</p>
             <ul class="cs-editorial-list cs-editorial-list--card-grid" role="list" aria-label="Community research findings">
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">Surveys: Outdated content</h4>
@@ -97,7 +78,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               </li>
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">Competitor analysis: Missing questions</h4>
-                <p class="cs-editorial-list__body">Lee analysed support forums like Reddit and ServiceNow Community to benchmark our approach. The finding was striking: every competitor surfaced new and trending posts immediately on the homepage. Community did not show a single question on the homepage at all, directly contradicting Jakob's Law. Users arrive expecting familiar patterns and we were breaking them from the first screen.</p>
+                <p class="cs-editorial-list__body">Lee compared Community with forums such as Reddit and ServiceNow Community. Every competitor showed new and trending posts on the homepage, but Community showed none. This went against Jakob's Law: users expect familiar patterns from similar services.</p>
               </li>
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">User interviews: Missing recognition</h4>
@@ -119,11 +100,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
                 <div class="annotation"><strong>Missing menus</strong><p>Key menus like My network, My posts and Achievements were held on a separate page. Why weren't they shown on Community?</p></div>
 
-                <div class="annotation"><strong>Forums galore</strong><p>Each forum had a purpose, but we needed to find a better way to display them. A General category doesn't count as effective grouping.</p></div>
+                <div class="annotation"><strong>Forums galore</strong><p>The forums each served a purpose, but the 'General' category did not help users find the right one.</p></div>
 
                 <div class="annotation"><strong>Too much information</strong><p>The information on each forum, recent discussions and live leaderboards were causing excessive load times.</p></div>
 
-                <div class="annotation"><strong>Hidden leaderboard</strong><p>One of our biggest drivers for engagement was users collecting their points, why do we only give them a tiny portion of the home page.</p></div>
+                <div class="annotation"><strong>Hidden leaderboard</strong><p>Points were a major reason colleagues engaged with Community, yet recognition occupied very little homepage space.</p></div>
               </div>
               <figcaption class="cs-annotated-image__caption">Original homepage, four years of live data for 20 forums loaded on every visit, up to 10 seconds on a branch machine.</figcaption>
             </figure>
@@ -134,11 +115,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
                 <div class="annotation"><strong>Missing references</strong><p>Most Community posts relate to a process on i-Exchange, but the reference for the process was often missing.</p></div>
 
-                <div class="annotation"><strong>Ignored displays</strong><p>The Recently viewed articles on the right were supposed to prompt getting the i-Exchange reference, but these were often ignored.</p></div>
+                <div class="annotation"><strong>Ignored displays</strong><p>Recently viewed articles were intended to help users find an i-Exchange reference, but colleagues often ignored them.</p></div>
 
-                <div class="annotation"><strong>Excessive explanation</strong><p>The instructions were too long to read and the text was tiny. This copy needed to be simplified.</p></div>
+                <div class="annotation"><strong>Excessive explanation</strong><p>The instructions were too long and the text was small. Both needed improving.</p></div>
 
-                <div class="annotation"><strong>Poor signalling and discoverability</strong><p>Users are able to add attachments, but it's not well signalled. There are often complaints that they can't do this, but really they just can't find it.</p></div>
+                <div class="annotation"><strong>Poor signalling and discoverability</strong><p>Colleagues often reported that they couldn't attach files because the existing control was hard to find.</p></div>
               </div>
               <figcaption class="cs-annotated-image__caption">Original Ask a question form, useful controls were hidden inside a dense, poorly signalled posting flow.</figcaption>
             </figure>
@@ -155,9 +136,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <div class="cs-phase__body">
             <h3>The old post problem</h3>
-            <p>
-              When checking if the question has been answered before, how do they know that a four year old answer is still correct? Community has been active since 2021 with no content expiry in place. Posts were growing rapidly with no mechanism to retire outdated answers. We needed to strike a balance between keeping posts relevant and not taking away the huge amount of knowledge held in previous answers.
-            </p>
+            <p>Community had no content expiry since launching in 2021. Colleagues could not tell whether a four-year-old answer was still correct. We needed to keep answers relevant without losing valuable knowledge.</p>
           </div>
 
           <blockquote class="cs-emphasis cs-emphasis--evidence">
@@ -168,9 +147,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <div class="cs-phase__body">
             <h3>The loading problem</h3>
-            <p>
-              It was obvious why we had a loading problem. The homepage displayed the forum name, number of questions, number of comments and last activity for 20 forums. Loading 4 years worth of information is not necessary. When speaking to users they did not find the information useful, however the product owner and moderators were keen on keeping it. The trade-off needed to be made explicit.
-            </p>
+            <p>The homepage loaded four years of activity data across 20 forums, including question counts, comments and last activity. Users found little value in it, but the product owner and moderators wanted to keep it. We needed to agree the trade-off.</p>
           </div>
 
           <blockquote class="cs-emphasis cs-emphasis--evidence">
@@ -187,9 +164,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </figure>
 
             <h3>The recognition problem</h3>
-            <p>
-              Gamification was a big part of Community from launch, and it worked. Users loved competing for points and badges. But the colleagues putting in the most effort weren't seeing themselves reflected back. I had all the data I needed. The challenge was surfacing it without recreating the load time problem.
-            </p>
+            <p>Points and badges encouraged engagement, but active contributors felt invisible. I had the data; the challenge was to show it without slowing the homepage.</p>
           </div>
 
           <blockquote class="cs-emphasis cs-emphasis--evidence">
@@ -206,9 +181,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </figure>
 
             <h3>The missing menus problem</h3>
-            <p>
-              Community network, previous posts, profile, achievements and notifications were all held on myExchange, a separate section of the i-Exchange website. Two feedback forums existed, but the prompt told users to ask a question. This was the wrong framing for someone trying to report an issue or leave a suggestion. We needed to review the key journeys, organise content correctly and make sure our forms were clear.
-            </p>
+            <p>Community's network, previous posts, profile, achievements and notifications sat on a separate i-Exchange page called myExchange. Feedback forums also asked users to 'Ask a question', rather than report an issue or suggest an improvement. We needed to make navigation and forms clearer.</p>
           </div>
 
           <blockquote class="cs-emphasis cs-emphasis--evidence">
@@ -237,20 +210,20 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p>Automatic expiry was the best option, but we needed a contingency. We agreed a control for expired posts, allowing moderators to reactivate them if required.</p>
 
             <h3>Push back on expiring posts</h3>
-            <p>The post expiry request needed to go through a global ideation forum. Santander UK were the only group using Community, but we needed votes from the other countries. Why would they vote for something that doesn't benefit them?</p>
-            <p>We gave ourselves the best chance by building a strong business case to share with the UK Platform Lead, but we weren't optimistic. We got to work on a plan B, opting for a bulk update to expired posts each month. One way or another we were going to clean up Community!</p>
+            <p>Automatic expiry needed approval through a global forum. Santander UK was the only group using Community, so securing votes from other countries was unlikely.</p>
+            <p>We built a business case for the UK Platform Lead and prepared an alternative: a monthly bulk update to expire old posts.</p>
 
             <h3>The home page data had to go</h3>
-            <p>The table of data on the home page wasn't helping our frontline colleagues and it was the right call to remove it. The product owner and moderators weren't sure, but once I'd made the case for improving load times they agreed the trade-off was worth it.</p>
+            <p>The homepage data table wasn't helping frontline colleagues. Once I explained the trade-off in load times, the product owner and moderators agreed to remove it.</p>
 
             <h3>More data problems with the new leaderboards</h3>
-            <p>The same problem appeared when looking at leaderboard data. Looking up total points for every user on every page load would have recreated the exact problem we'd just solved. The compromise was an hourly refresh, removing the need to recalculate on every visit.</p>
+            <p>Calculating every user's points on every visit would have recreated the loading problem. We agreed to refresh the leaderboard hourly instead.</p>
 
             <h3>Moving menus</h3>
             <p>The existing tabs on myExchange were simply lifted onto Community home, redesigned and stripped back to the most useful options. Favourites stayed on myExchange, Events were removed, and iconography was added to make each option easier to distinguish at a glance.</p>
 
             <h3>Redesigned forms</h3>
-            <p>We ran a workshop to ideate solutions for the forms, prioritising ideas that required less developer effort given our limited resource. Clearer prompts, a visible attachments section and an i-Exchange article lookup made the journeys significantly easier to follow.</p>
+            <p>We prioritised form changes that required less developer effort. Clear prompts, a visible attachments section and an i-Exchange article lookup made the forms easier to follow.</p>
 
             <figure class="image-block image-block--decorative">
               <img width="1841" height="1031" src="/assets/images/community/community-def-dec-old-post-problem.svg" alt="Visualisation of the outdated post problem on Community, representing old posts from 2021 onwards that had never been removed and were polluting search results" loading="lazy" />
@@ -290,14 +263,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-prototype" class="cs-phase__heading">Putting the ideas into screens</h2>
 
           <div class="cs-phase__body">
-            <p>
-              With the forum data removed, there was plenty of real estate available on the home page. I thought it was odd that a forum didn't have any posts immediately available, so I created a new pinned posts section for moderators to promote certain posts.
-            </p>
+            <p>Removing the forum data freed space on the homepage. I added a pinned posts section so moderators could highlight important questions.</p>
 
             <h3>A leaderboard worth seeing</h3>
-            <p>
-              The new leaderboard section was eye catching and made our users feel like their efforts on Community were finally being recognised. Using data I already had available meant no additional development time.
-            </p>
+            <p>The expanded leaderboard gave contributors more recognition. Reusing existing data meant no additional development time.</p>
 
             <figure class="image-block image-block--default">
               <img width="2880" height="1008" src="/assets/images/community/community-final-after-leaderboards-design.jpg" alt="Community leaderboard prototype giving top contributors more prominent recognition" loading="lazy" />
@@ -310,9 +279,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </p>
 
             <h3>Simplified forms</h3>
-            <p>
-              By amending the copy and adding some visual indicators, we were able to signal the purpose of each forum. Feedback forums had a Give feedback prompt, while support forums were headed Ask a question. This was just one part of the form redesign. Scroll down to see the whole form UI!
-            </p>
+            <p>We made each forum's purpose clearer. Feedback forums said 'Give feedback' and support forums said 'Ask a question'.</p>
 
             <figure class="image-block image-block--default">
               <img width="2880" height="716" src="/assets/images/community/community-final-after-pinned-posts-example.jpg" alt="Community pinned posts prototype showing a moderator-promoted post" loading="lazy" />
@@ -333,19 +300,19 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <ul class="cs-editorial-list cs-editorial-list--grid" role="list" aria-label="Community validation findings">
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">Loading times</h4>
-                <p class="cs-editorial-list__body">By setting up a reduced version of the existing home page in the test environment, I was able to check how much load times improved when the forum data was removed. Across my team, load times now averaged 2-3 seconds. I knew from experience that test environment load times don't always reflect production, and this didn't factor in the new content I was adding to the home page. That said, it was a good indicator we were going in the right direction!</p>
+                <p class="cs-editorial-list__body">I tested a stripped-back homepage without the forum data. Load times averaged 2 to 3 seconds across my team. The test environment and unfinished homepage meant this wasn't a production measurement, but it showed the potential improvement.</p>
               </li>
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">Old posts impact</h4>
-                <p class="cs-editorial-list__body">I ran a test where I removed the majority of older posts and checked five common search queries. The results were far more relevant with all the old junk removed!</p>
+                <p class="cs-editorial-list__body">I removed most older posts in a test and checked five common search queries. The results were more relevant.</p>
               </li>
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">New forms</h4>
-                <p class="cs-editorial-list__body">A focus group reviewing the new forms found users were much happier with the layout. The ability to select an article reference was particularly welcomed. These were deliberate low-cost changes, so it was good to see them land well.</p>
+                <p class="cs-editorial-list__body">A focus group preferred the new form layout, particularly the article reference lookup. These were deliberately low-cost changes.</p>
               </li>
               <li class="cs-editorial-list__item">
                 <h4 class="cs-editorial-list__title">Recognition</h4>
-                <p class="cs-editorial-list__body">We spoke to some of our top contributors and a few users who had been active previously but dropped off. We wanted to know if the new leaderboard display would be enough to bring them back. Generally people were more inclined to compete, and the breakdown at forum level meant users could compete locally within their own teams. I hadn't appreciated how much people were bought into winning a leaderboard spot on Community!</p>
+                <p class="cs-editorial-list__body">We spoke to active and previously active contributors about the leaderboard. Most were more inclined to compete, particularly within their own teams. I hadn't realised how much a leaderboard place mattered to them.</p>
               </li>
             </ul>
           </div>
@@ -357,7 +324,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
         <section class="cs-phase" aria-labelledby="phase-solution">
           <div class="container">
-          <h2 id="phase-solution" class="cs-phase__heading">Final product: Community</h2>
+          <h2 id="phase-solution" class="cs-phase__heading">The final product</h2>
 
           <div class="cs-phase__body">
 
@@ -410,25 +377,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           
 
           <div class="cs-phase__body">
-            <p>
-              Removing the live forum data table cut homepage load times from up to 10 seconds
-              to around 3 seconds, a 50% reduction that translated directly to 97 hours saved
-              across the operation every month. The redesigned homepage and post form brought
-              Community visually in line with Santander's internal design system for the
-              first time.
-            </p>
-            <p>
-              The expanded leaderboard and medal system were well received by the community.
-              Colleagues who had previously been active but drifted re-engaged when they saw
-              their contributions being properly recognised. The per-forum competition mechanic (which emerged from testing rather than the original brief) became one of the most talked-about additions.
-            </p>
-            <p>
-              Post expiry via the global ideation forum didn't pass, as anticipated. The bulk
-              expiry workaround (run monthly by the moderation team) delivered a similar improvement to content relevance without requiring the global vote.
-            </p>
-            <p>
-              I moved on from Santander shortly after this project completed. The load time saving is the hardest figure I have and the one I am most confident in.
-            </p>
+            <p>Removing the live forum data reduced homepage load times by 50%. We estimated 97 hours saved each month by multiplying the average time saved per page load by monthly page loads. The redesigned homepage and post form also aligned Community with Santander's internal design system.</p>
+            <p>The expanded leaderboard and medals were well received. Previously active colleagues re-engaged, and the forum-level competition, which emerged during testing, became one of the most talked-about additions.</p>
+            <p>The global proposal for post expiry did not pass. The moderation team's monthly bulk expiry process improved content relevance without needing global approval.</p>
+            <p>I left Santander shortly after the project. The estimated time saving is the outcome I have the most confidence in.</p>
           </div>
           </div>
         </section>
@@ -444,24 +396,17 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">I don't need to do everything</h3>
-            <p class="cs-retro__item-body">
-              Delegating research to Samantha, Lee, and Bonny, each matched to a strand that suited their skills, produced better work than I'd have managed alone while juggling i-Exchange. It's something I want to get more deliberate about on future projects.
-            </p>
+            <p class="cs-retro__item-body">Matching research activities to Samantha, Lee and Bonny's strengths produced better work than I could have done alone while managing i-Exchange. I'll be more deliberate about delegation in future.</p>
           </li>
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Keep it simple</h3>
-            <p class="cs-retro__item-body">
-              The biggest wins on this project came from removing things, moving things, and
-              relabelling things. Nothing required building from scratch. I've previously defaulted to starting from scratch, but on this project working with what already existed was more effective and lower cost.
-            </p>
+            <p class="cs-retro__item-body">The biggest improvements came from removing, moving and relabelling existing elements. Reusing what we had was more effective and cost less than starting again.</p>
           </li>
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Pivoting when blocked</h3>
-            <p class="cs-retro__item-body">
-              The global vote on post expiry was always a long shot, and it didn't pass. Having plan B already prepared meant we didn't lose momentum. The bulk expiry workaround wasn't the elegant solution, but it delivered the same outcome for users.
-            </p>
+            <p class="cs-retro__item-body">The global vote was a long shot. Preparing an alternative meant we could still improve content relevance when the proposal failed.</p>
           </li>
 
         </ul>
@@ -471,7 +416,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
     
 
-    <section class="cs-phase" aria-label="Additional outcomes"><div class="container"><h2 class="cs-phase__heading">Project outcomes in detail</h2><div class="cs-phase__body"><ul class="cs-outcomes"><li><strong>97 hours saved each month</strong> by reducing colleague waiting time.</li><li><strong>50% reduction in homepage load times</strong> following removal of unnecessary live forum data.</li></ul><p><strong>Team:</strong> 3 community moderators</p><p><strong>Platform:</strong> ServiceNow</p></div></div></section></article></BaseLayout>
+    <section class="cs-phase" aria-label="Additional outcomes"><div class="container"><h2 class="cs-phase__heading">Project outcomes</h2><div class="cs-phase__body"><ul class="cs-outcomes"><li><strong>97 hours saved each month</strong> by reducing colleague waiting time.</li><li><strong>50% reduction in homepage load times</strong> following removal of unnecessary live forum data.</li></ul><p><strong>Team:</strong> 3 community moderators</p><p><strong>Platform:</strong> ServiceNow</p></div></div></section></article></BaseLayout>
 <style>
 .case-study{max-width:960px}.case-study section{max-width:760px}.case-study .cs-hero__metrics,.case-study .cs-retro__grid{list-style:none;padding:0;margin:24px 0}.cs-hero__metrics li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}.cs-hero__metric-value{font-size:24px;font-weight:700;min-width:96px}.cs-hero__meta,.cs-summary__list{margin:24px 0}.cs-hero__meta-item{display:grid;grid-template-columns:minmax(112px,1fr) 2fr;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.case-study dt{font-weight:700}.case-study dd{margin:0}.cs-summary__item{margin:0 0 24px}.cs-summary__item dt{margin-bottom:8px}.contents{margin:32px 0 48px;max-width:760px;border-left:4px solid var(--accent);padding-left:20px}.contents ul{list-style:disc;padding-left:24px;margin:0}.contents li{margin:8px 0}.case-study figure{margin:24px 0 32px}.case-study img{display:block;max-width:100%;height:auto}.case-study .cs-two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.case-study .cs-two-col figure{margin:0 0 24px}.annotation{border-left:4px solid var(--line);padding-left:16px;margin:16px 0}.annotation p{margin:4px 0 0}.case-study blockquote{border-left:4px solid var(--accent);padding:8px 0 8px 20px;margin:24px 0}.case-study blockquote p{margin:0;font-weight:700}.case-study section{scroll-margin-top:24px}.case-study .cs-retro__item{margin-bottom:24px}@media(max-width:640px){.case-study .cs-two-col{grid-template-columns:1fr;gap:0}.cs-hero__metric-value{min-width:80px;font-size:22px}}.case-study .cs-phase>.container,.case-study .cs-retro>.container{max-width:760px;margin:0}.case-study .contents{margin-bottom:48px}.case-study .cs-retro+ p{margin-top:32px}@media(max-width:640px){}
 .case-study .cs-summary__list{margin:16px 0 0}.case-study .cs-summary__item{margin:0;border-bottom:1px solid var(--line)}.case-study .cs-summary__item:first-child{border-top:1px solid var(--line)}.case-study .cs-summary__item summary{cursor:pointer;color:var(--link);font-weight:700;padding:16px 32px 16px 0;position:relative;list-style:none}.case-study .cs-summary__item summary::-webkit-details-marker{display:none}.case-study .cs-summary__item summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px}.case-study .cs-summary__item[open] summary::after{content:"−"}.case-study .cs-summary__item summary:focus-visible{outline:3px solid var(--ink);background:var(--focus);color:var(--ink)}.case-study .cs-summary__answer{padding:0 0 16px;margin:0}.case-study .cs-summary{margin-bottom:48px}.case-study .cs-hero__meta-item{padding:8px 0}
