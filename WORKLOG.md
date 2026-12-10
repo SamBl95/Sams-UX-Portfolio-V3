@@ -206,3 +206,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Fixed contact delivery architecture after live endpoint reproduced HTTP 503 and direct server-side Web3Forms request returned Cloudflare challenge. Provider documentation recommends browser-side submissions; server-side requires paid IP allowlisting. Restored documented public form access-key pattern from old portfolio, direct browser submit and botcheck, retained input on failure, updated mocked tests and removed unused API proxy. Actual inbox receipt still needs confirmation.
 
 - Restored prominent LinkedIn primary CTA above the contact form, as preferred by Sam. Kept working Web3Forms alternative and all form behaviour unchanged. Development only.
+
+- Removed informal opening line from contact page at Sam's request; retained LinkedIn CTA and contact form. Development only.
