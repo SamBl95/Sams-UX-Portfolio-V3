@@ -74,12 +74,12 @@ test('contact form handles success and failure without losing input',async({page
  await form.getByLabel('Your name').fill('Test visitor');
  await form.getByLabel('Your email address').fill('visitor@example.com');
  await form.getByLabel('Your message').fill('Test message');
- await page.route('**/api/contact',route=>route.fulfill({status:503,contentType:'application/json',body:'{"error":"Unavailable"}'}));
+ await page.route('https://api.web3forms.com/submit',route=>route.fulfill({status:503,contentType:'application/json',body:'{"error":"Unavailable"}'}));
  await form.getByRole('button',{name:'Send message'}).click();
  await expect(form.getByRole('status')).toContainText('could not be sent');
  await expect(form.getByLabel('Your message')).toHaveValue('Test message');
- await page.unroute('**/api/contact');
- await page.route('**/api/contact',route=>route.fulfill({status:201,contentType:'application/json',body:'{"ok":true}'}));
+ await page.unroute('https://api.web3forms.com/submit');
+ await page.route('https://api.web3forms.com/submit',route=>route.fulfill({status:201,contentType:'application/json',body:'{"success":true}'}));
  await form.getByRole('button',{name:'Send message'}).click();
  await expect(form.getByRole('status')).toContainText('has been sent');
  await expect(form.getByLabel('Your message')).toHaveValue('');
