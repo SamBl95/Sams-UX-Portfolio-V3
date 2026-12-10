@@ -12,15 +12,16 @@ export default async function handler(req,res) {
   if(website || typeof name!=='string' || !name.trim() || name.length>120 || /[\r\n]/.test(name)
     || typeof email!=='string' || email.length>254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
     || typeof message!=='string' || !message.trim() || message.length>3000) return res.status(400).json({error:'Check your message'});
-  const key=process.env.RESEND_API_KEY, from=process.env.CONTACT_FROM_EMAIL, to=process.env.CONTACT_TO_EMAIL;
-  if(!key || !from || !to) return res.status(503).json({error:'Contact service unavailable'});
+  const key=process.env.WEB3FORMS_ACCESS_KEY;
+  if(!key) return res.status(503).json({error:'Contact service unavailable'});
   try {
-    const response=await fetch('https://api.resend.com/emails',{
-      method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},
-      body:JSON.stringify({from,to:[to],reply_to:email.trim(),subject:'New Services by Sam contact message',text:'Name: '+name.trim()+'\nEmail: '+email.trim()+'\n\n'+message.trim()}),
+    const response=await fetch('https://api.web3forms.com/submit',{
+      method:'POST',headers:{Accept:'application/json','Content-Type':'application/json'},
+      body:JSON.stringify({access_key:key,name:name.trim(),email:email.trim(),message:message.trim(),subject:'New Services by Sam contact message',from_name:'Services by Sam'}),
       signal:AbortSignal.timeout(10000)
     });
-    if(!response.ok) return res.status(503).json({error:'Message could not be sent'});
+    const result=await response.json();
+    if(!response.ok || result.success!==true) return res.status(503).json({error:'Message could not be sent'});
     return res.status(201).json({ok:true});
   } catch { return res.status(503).json({error:'Message could not be sent'}); }
 }
