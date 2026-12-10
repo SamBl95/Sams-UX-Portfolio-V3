@@ -260,6 +260,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p>Users were far more keen on the toast. They made an excellent point that they would usually be speaking to a customer live, so overlay pop ups would really get in the way of providing good service.</p>
 
             <figure class="image-block image-block--default">
+              <h4 class="cs-two-col__heading">Feedback toast</h4>
               <img src="/assets/images/cassi/cassi-test-des-feedback-toast.jpg" alt="Cassi toast notification option for feedback confirmation" width="695" height="90" loading="lazy" />
               <figcaption class="image-block__caption">The toast was the preferred option when the user selected thumbs up or down.</figcaption>
             </figure>
@@ -385,4 +386,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cassi-heuristic-findings{list-style:none;padding:0;margin:var(--spacing-16) 0;display:grid;gap:var(--spacing-16)}
 .case-study .cassi-heuristic-findings li strong{display:block;margin-bottom:var(--spacing-8)}
 .case-study .cassi-heuristic-findings p{margin:0}
+.case-study .cs-phase__body figure > h4.cs-two-col__heading{font-size:var(--type-20);font-weight:700;line-height:1.3;margin:0 0 var(--spacing-12)}
+@media(max-width:640px){.case-study .cs-two-col--media-pair{gap:var(--spacing-24)}}
 </style>
