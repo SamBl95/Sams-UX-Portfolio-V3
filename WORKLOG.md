@@ -208,3 +208,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Restored prominent LinkedIn primary CTA above the contact form, as preferred by Sam. Kept working Web3Forms alternative and all form behaviour unchanged. Development only.
 
 - Removed informal opening line from contact page at Sam's request; retained LinkedIn CTA and contact form. Development only.
+
+- Corrected Cassi research-section hierarchy: removed orphaned Heuristic analysis heading (no accompanying content), gave town hall findings descriptive H4s with standard type/weight and spacing, and kept the root-cause heading and statement together within the same content wrapper. Development only; visual verification pending.

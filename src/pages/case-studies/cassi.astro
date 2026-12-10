@@ -82,24 +82,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             <div class="cs-finding-grid" role="list" aria-label="Town hall findings">
               <article class="cs-finding-grid__item" role="listitem">
-                <h4>Feedback</h4>
+                <h4>Feedback options</h4>
                 <p>There were only three feedback options, which didn't always describe the user's thoughts. These discrete options were potentially causing the high drop off rates.</p>
               </article>
 
               <article class="cs-finding-grid__item" role="listitem">
-                <h4>Understanding</h4>
+                <h4>Understanding the value of feedback</h4>
                 <p>Users were not aware of how their feedback informed improvements to the assistant. Once this was clear, they felt far more inclined to leave feedback.</p>
               </article>
 
               <article class="cs-finding-grid__item" role="listitem">
-                <h4>Audiences</h4>
+                <h4>Audience selection</h4>
                 <p>The audience selection menu was at the top of the screen, but the query was entered at the bottom. There were no prompts to select an audience, so users often forgot.</p>
               </article>
             </div>
 
-            <h3>Heuristic analysis</h3>
-            
-          </div>
+            </div>
           </div>
         </section>
 
@@ -134,12 +132,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             <p>Automatically applying the audience was not feasible because of data constraints. I needed to make selecting the relevant business area a natural part of asking a question, using the capabilities already available.</p>
 
-            <h3>The Root Cause: Understanding</h3>
-          </div>
-
+            <h3>The root cause: understanding</h3>
           <blockquote class="cs-emphasis cs-emphasis--statement cs-emphasis--cassi-problem" aria-label="Root cause">
             <p class="cs-emphasis__text">Users did not have a good mental model of Colleague Assist. They didn't understand the value in reviewing responses or realise that this could improve the model for their benefit. Address the knowledge gap and both problems become easier to solve.</p>
           </blockquote>
+          </div>
           </div>
         </section>
 
@@ -371,4 +368,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .comparison-intro{margin:2rem 0 1rem}.comparison-gallery{display:grid;gap:1rem;margin:1.5rem 0 2rem}.comparison-panel{border:2px solid var(--line);background:var(--canvas)}.comparison-panel>summary,.prototype-gallery>summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;font-size:1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}.comparison-panel>summary:hover,.prototype-gallery>summary:hover{background:var(--surface)}.comparison-panel>summary:focus-visible,.prototype-gallery>summary:focus-visible,.comparison-notes>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.comparison-panel[open]>summary{background:var(--surface);border-bottom:1px solid var(--line)}.comparison-summary-hint{font-size:.85rem;font-weight:400}.comparison-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding:1.25rem}.comparison-pair figure{margin:0;min-width:0}.comparison-label{display:block;font-weight:700;padding:.5rem .75rem;background:var(--surface);margin-bottom:.5rem}.comparison-pair img{width:100%;height:auto;display:block;border:1px solid var(--line)}.comparison-pair figcaption{padding:.5rem 0}.comparison-notes{margin:0 1.25rem 1.25rem;border-top:1px solid var(--line)}.comparison-notes>summary{cursor:pointer;padding:1rem 0;font-weight:700}.comparison-note-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.comparison-note-columns li{margin:.65rem 0}.prototype-gallery{border:1px solid var(--line);margin:1rem 0}.prototype-gallery>.cs-before-after{padding:1rem}.prototype-gallery>summary{font-size:1rem}@media(max-width:700px){.comparison-pair,.comparison-note-columns{grid-template-columns:1fr}.comparison-summary-hint{font-size:.75rem}.comparison-pair{padding:.75rem}.comparison-notes{margin:0 .75rem .75rem}}
 
 @media(min-width:1500px){.case-study{max-width:none}.case-study section{max-width:none}.case-study .cs-phase>.container,.case-study .cs-retro>.container{max-width:none}.case-study .contents{max-width:none}.case-study .cs-two-col--evidence-below .cs-two-col__content{max-width:860px}}
+.case-study .cs-finding-grid{display:grid;grid-template-columns:1fr;gap:var(--spacing-24);margin:var(--spacing-16) 0 0}
+.case-study .cs-finding-grid__item h4{font-size:var(--type-20);line-height:1.3;font-weight:700;margin:0 0 var(--spacing-8)}
+.case-study .cs-finding-grid__item p{margin:0}
 </style>
