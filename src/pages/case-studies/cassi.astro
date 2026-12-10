@@ -97,7 +97,18 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               </article>
             </div>
 
-            </div>
+                        <h3>Heuristic analysis</h3>
+            <figure class="image-block image-block--default">
+              <img src="/assets/images/cassi/cassi-heuristics-before-chat-window.png" alt="Original Cassi chat window before redesign showing unclear audience selection and quiet feedback icons" loading="lazy" />
+              <figcaption class="image-block__caption">The original chat window had audience and feedback controls, but their placement and guidance made the journey easy to miss.</figcaption>
+            </figure>
+            <h4>Issues identified in the original interface</h4>
+            <ul class="cassi-heuristic-findings" role="list">
+              <li><strong>No guidance</strong><p>It wasn't clear that users should select an audience or how important it was to give feedback.</p></li>
+              <li><strong>Simple errors</strong><p>The audience selection was out of place, the feedback icons were wedged between responses, and don't get me started on colour contrast.</p></li>
+              <li><strong>Unclear feedback journey</strong><p>The icons were there, but users weren't clicking them. The start of the feedback journey wasn't clear enough.</p></li>
+            </ul>
+</div>
           </div>
         </section>
 
@@ -371,4 +382,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cs-finding-grid{display:grid;grid-template-columns:1fr;gap:var(--spacing-24);margin:var(--spacing-16) 0 0}
 .case-study .cs-finding-grid__item h4{font-size:var(--type-20);line-height:1.3;font-weight:700;margin:0 0 var(--spacing-8)}
 .case-study .cs-finding-grid__item p{margin:0}
+.case-study .cassi-heuristic-findings{list-style:none;padding:0;margin:var(--spacing-16) 0;display:grid;gap:var(--spacing-16)}
+.case-study .cassi-heuristic-findings li strong{display:block;margin-bottom:var(--spacing-8)}
+.case-study .cassi-heuristic-findings p{margin:0}
 </style>

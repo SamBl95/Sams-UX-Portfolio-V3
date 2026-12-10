@@ -210,3 +210,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Removed informal opening line from contact page at Sam's request; retained LinkedIn CTA and contact form. Development only.
 
 - Corrected Cassi research-section hierarchy: removed orphaned Heuristic analysis heading (no accompanying content), gave town hall findings descriptive H4s with standard type/weight and spacing, and kept the root-cause heading and statement together within the same content wrapper. Development only; visual verification pending.
+
+- Recovered Cassi heuristic analysis from original portfolio source after Sam identified missing evidence: restored original chat-window image, caption and all three original annotations as accessible visible text beneath the figure, using established H3/H4 hierarchy. No recreated evidence or invented findings. Development only; visual verification pending.
