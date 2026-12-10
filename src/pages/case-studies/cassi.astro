@@ -36,7 +36,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <div class="cs-phase__body">
             <p>After delivering the main updates for i-Exchange, I was on the hunt for new problems to solve.</p>
-            <p>While conducting user research with a frontline colleague, I noticed they were using a tool called Colleague Assist. The project looked really interesting and I was looking for a new challenge, so I offered my help to improve it.</p>
+            <p>During frontline user research, I noticed a colleague using Colleague Assist. I offered to help improve it.</p>
 
             <h3>What's Colleague Assist?</h3>
             <p>Colleague Assist is an AI chatbot that provides Santander colleagues with guidance on how to serve customers. It's a bit like ChatGPT for banking. It uses i-Exchange, Santander's internal knowledge base, as its source of information to provide answers.</p>
@@ -46,15 +46,15 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </figure>
 
             <h3>Joining the team</h3>
-            <p>After speaking to the Product Owner I found out they were having trouble getting users to select their business area (audience) and only a fraction of responses were receiving feedback. They were happy for me to join the team. However there was a big problem.</p>
+            <p>The product owner told me that colleagues rarely selected their business area (audience) and only a fraction of answers received feedback. I joined the team to help.</p>
 
-            <p>The tool had grown from a technically driven proof of concept into a service used by frontline colleagues, without user research during its original development. There was a need to understand how people actually used it, and how their behaviour affected the teams maintaining it.</p>
-            <h3>There was no money left!</h3>
-            <p>The developers agreed that front end changes such as copy and styles would count as business as usual and not incur additional costs, but this limited my options for updating the tool. In addition, there was a long change freeze coming up in three weeks, so it was a race against time.</p>
+            <p>The tool had grown from a technical proof of concept into a frontline service without user research during its original development. I needed to understand how colleagues used it and how that affected the teams maintaining it.</p>
+            <h3>Working within the budget</h3>
+            <p>Developers agreed that front-end copy and styling changes would incur no additional cost. This limited my options, and a change freeze was only three weeks away.</p>
 
-            <h3>Do what you can</h3>
-            <p>Functional changes in the back end were out of the question. My knowledge of front end development helped me identify low cost changes I could make to the UI.</p>
-            <p>In a bid to drive engagement with colleagues, I announced a competition to design a new logo and posted a banner on i-Exchange to promote it.</p>
+            <h3>Finding low-cost improvements</h3>
+            <p>Back-end changes were out of scope. My front-end knowledge helped me identify low-cost interface improvements.</p>
+            <p>I launched a logo competition and promoted it through i-Exchange to involve colleagues.</p>
 
             <figure class="image-block image-block--decorative-wide">
               <img src="/assets/images/cassi/cassi-ideate-dec-competition-banner.jpg" alt="Internal competition banner for the Colleague Assist logo and naming competition" width="1068" height="254" loading="lazy" />
@@ -73,17 +73,17 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-empathise" class="cs-phase__heading">Finding out why colleagues weren't engaging</h2>
 
           <div class="cs-phase__body">
-            <p>There was no time to plan workshops or even build a proper research plan. There were plenty of colleagues using the platform who I could speak to.</p>
+            <p>With little time for formal research planning or workshops, I spoke directly to colleagues using the tool.</p>
 
             <h3>Town hall meeting</h3>
-            <p>I wanted to understand why users weren't giving feedback or selecting their audience. By putting a town hall meeting in place, I quickly understood user needs and learned more about their pain points.</p>
+            <p>I arranged a town hall to understand why colleagues weren't leaving feedback or selecting an audience.</p>
 
             <h3>What did the town hall reveal?</h3>
 
             <div class="cs-finding-grid" role="list" aria-label="Town hall findings">
               <article class="cs-finding-grid__item" role="listitem">
                 <h4>Feedback options</h4>
-                <p>There were only three feedback options, which didn't always describe the user's thoughts. These discrete options were potentially causing the high drop off rates.</p>
+                <p>The three feedback options didn't always reflect what users wanted to say, which may have contributed to drop-off.</p>
               </article>
 
               <article class="cs-finding-grid__item" role="listitem">
@@ -105,7 +105,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <h4>Issues identified in the original interface</h4>
             <ul class="cassi-heuristic-findings" role="list">
               <li><strong>No guidance</strong><p>It wasn't clear that users should select an audience or how important it was to give feedback.</p></li>
-              <li><strong>Simple errors</strong><p>The audience selection was out of place, the feedback icons were wedged between responses, and don't get me started on colour contrast.</p></li>
+              <li><strong>Simple errors</strong><p>The audience selector was poorly positioned, the feedback icons sat between answers and colour contrast needed improvement.</p></li>
               <li><strong>Unclear feedback journey</strong><p>The icons were there, but users weren't clicking them. The start of the feedback journey wasn't clear enough.</p></li>
             </ul>
 </div>
@@ -121,11 +121,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-define" class="cs-phase__heading">What was getting in the way</h2>
 
           <div class="cs-phase__body">
-            <p>The feedback journey only allowed discrete feedback with three vague options, causing users to drop off. The audience selection was poorly positioned and carried no explanation of why it mattered. Both problems stemmed from a lack of guidance and context within the tool. Users didn't know why feedback mattered, didn't understand what audience selection did, and had no reason to engage with either.</p>
+            <p>Both journeys lacked guidance. Three vague feedback options made it hard to explain concerns, while the audience selector was poorly positioned and gave no reason to use it.</p>
 
             <h3>The feedback problem</h3>
-            <p>Users wanted to leave feedback about why the chatbot was wrong. The three available options were too broad. This meant they didn't get to share their true thoughts and feelings, so they dropped off the journey.</p>
-            <p>A team of data analysts reviewed feedback, restricted responses where necessary and refined answers before releasing them again. Feedback was therefore an important part of maintaining the reliability of the service, not simply a measure of satisfaction. The existing journey offered little context for understanding why a response was unhelpful.</p>
+            <p>Users wanted to explain why an answer was wrong, but the three options were too broad. They abandoned the feedback journey.</p>
+            <p>Data analysts reviewed feedback, restricted responses when necessary and refined answers before releasing them again. Feedback helped maintain service reliability, but the existing journey gave analysts little context about unhelpful answers.</p>
 
             <figure class="image-block image-block--decorative">
               <img src="/assets/images/cassi/cassi-define-ev-feedback-prompt-problem.jpg" alt="Tiny original feedback prompt between Cassi responses" width="135" height="49" loading="lazy" />
@@ -134,14 +134,14 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
             
 
-            <p>Additionally, the thumbs up and down were not clearly signalled, so people were likely missing the start of the feedback journey.</p>
+            <p>The thumbs up and down controls were easy to miss.</p>
 
             <h3>The audience problem</h3>
-            <p>Users were not selecting their audience regularly enough. This caused responses to be guard railed for being wrong when really they were just shown to the wrong audience. The layout of the tool did not make sense, there were no prompts to choose an audience and no guidance for new users.</p>
+            <p>Without an audience selected, correct answers could be shown to the wrong colleagues and restricted as incorrect. The selector's position and lack of prompts made it easy to overlook.</p>
 
             
 
-            <p>Automatically applying the audience was not feasible because of data constraints. I needed to make selecting the relevant business area a natural part of asking a question, using the capabilities already available.</p>
+            <p>Data constraints prevented automatic audience selection. I needed to make choosing a business area part of asking a question.</p>
 
             <h3>The root cause: understanding</h3>
           <blockquote class="cs-emphasis cs-emphasis--statement cs-emphasis--cassi-problem" aria-label="Root cause">
@@ -160,20 +160,20 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-ideate" class="cs-phase__heading">Making the most of what we already had</h2>
 
           <div class="cs-phase__body">
-            <p>I was riding solo for this ideation phase. There were only three days before I needed to hand over designs to developers, so I had to move quickly and get mock ups ready super fast!</p>
+            <p>I had three days to prepare designs for developer handover, so I worked quickly on the concepts.</p>
 
             <h3>If only I had somewhere users could leave their feedback</h3>
-            <p>I had already built a relationship with the Community platform owner. I proposed using the existing platform to capture richer feedback for Cassi, but securing agreement still took some convincing. The proposal offered value to both services: Cassi would gain an established feedback channel, and Community would gain another useful way to support colleagues.</p>
-            <p>We agreed to create a dedicated forum with an approved owner from the Cassi development team. Community moderators would monitor and triage feedback to the appropriate team. This connected previously separate services and established ownership without requiring additional development expenditure.</p>
+            <p>I knew the Community platform owner and proposed using the existing forum for richer Cassi feedback. It took some convincing, but both services stood to benefit: Cassi would gain a feedback channel and Community another way to support colleagues.</p>
+            <p>We agreed a dedicated forum with an owner from the Cassi development team. Community moderators would triage feedback. This connected the services and established ownership without additional development cost.</p>
             <h3>Connecting the feedback and improvement journey</h3>
-            <p>Colleagues could rate a response using a simple thumbs up or down and follow the link to provide open-text feedback. Moderators could triage that feedback, with data analysts reviewing issues and refining responses, and knowledge managers receiving feedback about the underlying guidance where relevant. The change gave colleagues a way to explain their concerns while making better use of the teams and platforms already in place.</p>
+            <p>Colleagues could rate an answer with a thumbs up or down, then explain their feedback on Community. Moderators directed issues to data analysts or knowledge managers as appropriate. This gave colleagues a way to explain their concerns using existing teams and tools.</p>
 
             <h3>Plugging the knowledge gap</h3>
-            <p>I had noticed a complete lack of guidance on the tool. When colleagues were onboarded they were given training, but due to knowledge fade some might not recall the basics. Tooltips are commonly used to provide context where a user needs support, so I used one to keep things concise and provide key information.</p>
-            <p>When users first opened the tool there was a big empty space in the window. Could we use this to provide some initial guidance?</p>
+            <p>Colleagues received training at onboarding, but might forget the basics over time. I used a tooltip to provide short, accessible guidance when needed.</p>
+            <p>The empty opening screen also offered space for initial guidance.</p>
 
             <h3>What about the audience filters?</h3>
-            <p>The positioning of the menu did not clearly signal that an audience needed to be selected. The audience filter menu was positioned at the top of the screen, far away from where users entered their query. Would moving it closer be enough? The law of proximity would indicate yes, so I tried it out.</p>
+            <p>The audience selector sat far from the question box. I used the principle of proximity to move it closer to the task.</p>
           </div>
           </div>
         </section>
@@ -188,28 +188,28 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <div class="cs-phase__body">
             <h3>A clearer starting point for feedback</h3>
-            <p>I made the thumbs up and down controls more prominent, simplified the rating to positive or negative, and offered the option to give open-text feedback through Community. This supported both quantitative ratings and richer qualitative insight.</p>
+            <p>I made the rating controls more prominent, simplified ratings to positive or negative and linked to Community for detailed feedback.</p>
             
 
             <h3>A new tooltip</h3>
-            <p>By providing key information in a tooltip, colleagues always had what they needed to use Colleague Assist effectively.</p>
+            <p>The tooltip gave colleagues guidance when they needed it.</p>
             <figure class="image-block image-block--default">
               <img src="/assets/images/cassi/cassi-prototype-des-tooltip-guidance.jpg" alt="New Cassi tooltip entry point" width="733" height="55" loading="lazy" />
               <figcaption class="image-block__caption">The tooltip gave colleagues access to guidance when they needed it.</figcaption>
             </figure>
 
             <h3>A new introduction</h3>
-            <p>The empty space was now welcoming and provided quick guidance on best practice when opening the tool.</p>
+            <p>The opening screen gave colleagues a brief introduction to using the tool.</p>
             <figure class="image-block image-block--default">
               <img src="/assets/images/cassi/cassi-prototype-des-new-introduction.jpg" alt="New Cassi introduction screen explaining how to use the tool" width="980" height="529" loading="lazy" />
               <figcaption class="image-block__caption">The empty opening state became useful guidance for new users.</figcaption>
             </figure>
 
             <h3>A new home for audience filters</h3>
-            <p>Putting the audience selection directly above the query box made it more obvious that the user should select their audience before entering a query.</p>
+            <p>Moving the audience selector above the question box made it clearer that colleagues should select it before asking a question.</p>
             
 
-            <p>Just in case, I provided a fallback prompt if users entered a query without selecting an audience.</p>
+            <p>I added a fallback prompt for questions submitted without an audience.</p>
             <figure class="image-block image-block--default">
               <img src="/assets/images/cassi/cassi-prototype-des-fallback-prompt.jpg" alt="Fallback prompt if Cassi user does not select audience" width="946" height="76" loading="lazy" />
               <figcaption class="image-block__caption">A fallback prompt appeared if users entered a query without selecting an audience.</figcaption>
@@ -227,7 +227,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-test" class="cs-phase__heading">Testing the changes before handover</h2>
 
           <div class="cs-phase__body">
-            <p>I was on my final day before handover, so I quickly put in some group calls with users to check my design choices. Users thought it was a big upgrade and they really liked the new option for feedback.</p>
+            <p>On the final day before handover, I ran group calls to check the designs with users. They welcomed the changes, particularly the new feedback option.</p>
 
             <figure class="image-block image-block--default">
               <img src="/assets/images/cassi/cassi-test-des-tooltip-overlay.jpg" alt="Expanded Cassi tooltip guidance overlay" width="695" height="210" loading="lazy" />
@@ -235,7 +235,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </figure>
 
             <h3>Last minute changes</h3>
-            <p>Colleague Assist was always a web based tool, but I learned that many users were minimising their screen to take up a slim column on the right hand side. This meant they could use other windows while serving customers. The screen needed a smaller breakpoint. By reducing the size of the logo in the top bar and reducing spacing lower down, there was space to fit the chat window. I made sure larger screens were not impacted, but it went down to the wire.</p>
+            <p>Testing revealed that many colleagues used Colleague Assist in a narrow window while helping customers. I added a smaller responsive breakpoint, reducing logo size and spacing to fit the chat without affecting larger screens.</p>
 
             <figure class="image-block image-block--default">
               <img src="/assets/images/cassi/cassi-test-des-responsive-breakpoint.jpg" alt="Cassi narrow side panel breakpoint design" width="472" height="842" loading="lazy" />
@@ -257,7 +257,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               </figure>
             </div>
 
-            <p>Users were far more keen on the toast. They made an excellent point that they would usually be speaking to a customer live, so overlay pop ups would really get in the way of providing good service.</p>
+            <p>Colleagues preferred the toast. They explained that dismissing an overlay during a live customer conversation would interrupt their work.</p>
 
             <figure class="image-block image-block--default">
               <h4 class="cs-two-col__heading">Feedback toast</h4>
@@ -280,14 +280,14 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           
           <h2 id="phase-solution" class="cs-phase__heading">Cassi takes shape</h2>
 
-          <div class="comparison-intro"><h3>Compare the original and redesigned experience</h3><p>Open each comparison to see the issue and the change together. Prototype screens are labelled as such, rather than presented as confirmed final screens.</p></div><div class="comparison-gallery" aria-label="Cassi before and after comparisons"><details class="comparison-panel" open><summary><span>Feedback options</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img src="/assets/images/cassi/cassi-define-before-feedback-options.jpg" alt="Original Cassi feedback options with vague choices" width="870" height="434" loading="lazy" /><figcaption>The three original options were too broad to capture useful feedback.</figcaption></figure><figure><span class="comparison-label">Proposed change</span><img src="/assets/images/cassi/cassi-prototype-des-feedback-options.jpg" alt="New Cassi feedback options and route to Community forum" width="976" height="167" loading="lazy" /><figcaption>The revised entry point directed colleagues towards richer feedback through Community.</figcaption></figure></div></details><details class="comparison-panel" ><summary><span>Audience selection</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img src="/assets/images/cassi/cassi-define-ev-audience-selection-problem.jpg" alt="Original Cassi audience selection positioned away from the query input" width="711" height="96" loading="lazy" /><figcaption>Audience selection sat away from the question input, making it easy to overlook.</figcaption></figure><figure><span class="comparison-label">Proposed change</span><img src="/assets/images/cassi/cassi-prototype-des-new-audience-home.jpg" alt="Cassi audience filter moved directly above the query box" width="1000" height="192" loading="lazy" /><figcaption>The selector moved beside the task, directly above the query field.</figcaption></figure></div></details><details class="comparison-panel" ><summary><span>Conversation experience</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img class="comparison-image" src="/assets/images/cassi/cassi-heuristics-before-chat-window.png" alt="Original Cassi chat window before redesign showing unclear audience selection and quiet feedback icons" loading="lazy" /><figcaption>The original chat experience gave little guidance and feedback controls were easy to miss.</figcaption></figure><figure><span class="comparison-label">After</span><img src="/assets/images/cassi/cassi-final-after-conversation-screen.jpg" alt="Cassi final design second screen" width="980" height="781" loading="lazy" /><figcaption>The updated conversation experience after the redesign.</figcaption></figure></div></details></div><div class="cs-phase__body">
+          <div class="comparison-intro"><h3>Compare the original and redesigned experience</h3><p>Open a comparison to see the original design and the change. Prototype screens are labelled separately from final screens.</p></div><div class="comparison-gallery" aria-label="Cassi before and after comparisons"><details class="comparison-panel" open><summary><span>Feedback options</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img src="/assets/images/cassi/cassi-define-before-feedback-options.jpg" alt="Original Cassi feedback options with vague choices" width="870" height="434" loading="lazy" /><figcaption>The three original options were too broad to capture useful feedback.</figcaption></figure><figure><span class="comparison-label">Proposed change</span><img src="/assets/images/cassi/cassi-prototype-des-feedback-options.jpg" alt="New Cassi feedback options and route to Community forum" width="976" height="167" loading="lazy" /><figcaption>The revised entry point directed colleagues towards richer feedback through Community.</figcaption></figure></div></details><details class="comparison-panel" ><summary><span>Audience selection</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img src="/assets/images/cassi/cassi-define-ev-audience-selection-problem.jpg" alt="Original Cassi audience selection positioned away from the query input" width="711" height="96" loading="lazy" /><figcaption>Audience selection sat away from the question input, making it easy to overlook.</figcaption></figure><figure><span class="comparison-label">Proposed change</span><img src="/assets/images/cassi/cassi-prototype-des-new-audience-home.jpg" alt="Cassi audience filter moved directly above the query box" width="1000" height="192" loading="lazy" /><figcaption>The selector moved beside the task, directly above the query field.</figcaption></figure></div></details><details class="comparison-panel" ><summary><span>Conversation experience</span><span class="comparison-summary-hint">View before and after</span></summary><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img class="comparison-image" src="/assets/images/cassi/cassi-heuristics-before-chat-window.png" alt="Original Cassi chat window before redesign showing unclear audience selection and quiet feedback icons" loading="lazy" /><figcaption>The original chat experience gave little guidance and feedback controls were easy to miss.</figcaption></figure><figure><span class="comparison-label">After</span><img src="/assets/images/cassi/cassi-final-after-conversation-screen.jpg" alt="Cassi final design second screen" width="980" height="781" loading="lazy" /><figcaption>The updated conversation experience after the redesign.</figcaption></figure></div></details></div><div class="cs-phase__body">
             <figure class="cs-annotated-image">
               <div class="cs-annotated-image__frame">
                 <img class="cs-annotated-image__img" src="/assets/images/cassi/cassi-final-after-home-screen.jpg" alt="Cassi final design first screen" loading="lazy" />
 
-                <div class="annotation"><strong>Feedback</strong><p>Users had a clearer path to mark responses and share their thoughts. The new toast went down a treat!</p></div>
+                <div class="annotation"><strong>Feedback</strong><p>The revised controls gave colleagues a clearer way to rate answers and share feedback.</p></div>
 
-                <div class="annotation"><strong>Rebrand</strong><p>By engaging with our community, we had a new logo, new name and better brand for Cassi.</p></div>
+                <div class="annotation"><strong>Rebrand</strong><p>The logo competition produced a new name and visual identity for Cassi.</p></div>
 
                 <div class="annotation"><strong>Tooltip</strong><p>A simple tooltip held guidance for new users.</p></div>
 
@@ -313,18 +313,18 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p>The changes were delivered just before the change freeze, with no additional development cost. In the first month following release, audience selection was close to 100% and approximately 80% of recorded ratings were positive. There was no measured pre-release baseline for positive ratings, so I cannot establish how much satisfaction changed.</p>
 
             <h3>Community support</h3>
-            <p>By providing a dedicated forum for colleagues, they started sharing their thoughts and we were able to increase feedback engagement. Experienced colleagues were helping new starters and we gained more context for bad responses. Often the feedback was about a process on i-Exchange, so i-Exchange managers had the information they needed to improve processes.</p>
+            <p>The dedicated forum gave colleagues space to share feedback, and experienced colleagues helped new starters. Knowledge managers could also act on feedback about i-Exchange guidance.</p>
 
             <h3>The message was clear</h3>
-            <p>The new thumbs up and down UI clearly signalled the start of the feedback journey. The tooltip and toast provided colleagues with the guidance they needed. We also linked up with training teams to communicate this further. Combined with the new forum, these changes meant that feedback rates increased by 30%.</p>
+            <p>Prominent rating controls, guidance and the new forum helped increase feedback submissions by 30%. We worked with training teams to communicate the changes.</p>
 
             <h3>Adherence improved</h3>
-            <p>Prior to the update, one in three restricted responses did not have an audience selected. In the first month following deployment, 30 responses were restricted and all had an audience selected. No restricted responses were identified as correct answers that had been restricted because of missing audience context. This removed an identified source of unnecessary restrictions during that period, allowing the team to focus on genuine response issues. It does not mean every answer was accurate.</p>
+            <p>Before release, one in three restricted responses had no audience selected. In the first month after release, all 30 restricted responses had an audience selected. We identified no correct answers unnecessarily restricted because of missing audience context in that period. This does not mean every answer was accurate.</p>
             <h3>Keeping the feedback service going</h3>
-            <p>The Cassi team continued using the forum and monitoring feedback after the changes were delivered. My contract ended and I left Santander, but the feedback arrangements had an agreed owner and did not depend on me to continue operating.</p>
+            <p>The Cassi team continued using the forum and monitoring feedback after I left Santander. The agreed ownership meant it didn't depend on me.</p>
 
-            <h3>And the winner is...</h3>
-            <p>The competition to design a new logo went down a hit. We received dozens of submissions and even a new name suggestion! The designs were shown to a panel of judges. Aishat Arowosegbe won the competition by designing the Cassi logo.</p>
+            <h3>The winning logo</h3>
+            <p>The logo competition received dozens of entries and a new name suggestion. A panel selected Aishat Arowosegbe's winning Cassi logo.</p>
 
             <figure class="image-block image-block--decorative">
               <img src="/assets/images/cassi/cassi-results-dec-rebrand-logo.svg" alt="Winning Cassi logo and visual identity designed by Aishat Arowosegbe" width="100" height="146" loading="lazy" />
@@ -346,21 +346,21 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Being adaptable</h3>
-            <p class="cs-retro__item-body">This project really highlighted that you can still create great products without going by the book. Of course if I had time to carry out comprehensive research and better testing then I would have preferred to, but constraints often prevent this. Having the adaptability to go off track to deliver value sooner is sometimes the right choice, and in this instance it paid off.</p>
+            <p class="cs-retro__item-body">I'd have preferred more research and testing, but the deadline and budget limited what was possible. This project taught me to adapt my approach to deliver useful changes within those constraints.</p>
           </li>
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Make everything responsive</h3>
-            <p class="cs-retro__item-body">I made the assumption that I was building for a web screen. This was a bad assumption! Finding out about the minimised view so close to handover was almost a big problem. This taught me to set up designs to be responsive for web, tablet, mobile and narrow working views.</p>
+            <p class="cs-retro__item-body">I initially designed for a full browser window. Finding out about narrow working views just before handover taught me to design for different window sizes from the start.</p>
           </li>
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Establishing a baseline</h3>
-            <p class="cs-retro__item-body">The original interface already captured ratings, but positive feedback had not been measured before the redesign. Today I would agree the baseline and measures of success with the team at the outset, covering response ratings, audience selection, feedback quality and unnecessary response restrictions. That would help distinguish changes in user behaviour from changes in service reliability.</p>
+            <p class="cs-retro__item-body">The original interface captured ratings, but we had no baseline for positive feedback. Today I'd agree measures of ratings, audience selection, feedback quality and unnecessary restrictions before release. This would help distinguish user behaviour from service reliability.</p>
           </li>
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Putting my bias aside</h3>
-            <p class="cs-retro__item-body">I had my own thoughts about the overlay vs toast decision. I would have much preferred the overlay, but when colleagues made it clear that it could hamper their ability to serve a customer, it was an easy choice.</p>
+            <p class="cs-retro__item-body">I preferred the overlay, but colleagues made it clear it would interrupt customer conversations. Their feedback made the toast the right choice.</p>
           </li>
 
         </ul>
