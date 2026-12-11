@@ -221,3 +221,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 
 ## 11 December 2026 — CV attachment replacement
 - Owner uploaded the revised Service Designer CV. Updated both CV page download links and displayed file size (0decadc), then removed the superseded PDF (9b32a92). Development only. PDF content, other potential references, browser download and CI verification remain outstanding; CV page narrative update remains outstanding.
+
+- Aligned CV page summary, core skills and three principal roles with the complete revised two-page library CV (57852b6). Retained existing styling, badge and remaining sections. No clearance references in reviewed CV text or edited page. Uploaded GitHub PDF not independently text-extracted or byte-matched; browser and CI checks outstanding. Development only.
