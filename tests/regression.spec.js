@@ -85,7 +85,7 @@ test('contact form handles success and failure without losing input',async({page
  await expect(form.getByLabel('Your message')).toHaveValue('');
 });
 
- test('debt advice challenge is clearly labelled and linked',async({page})=>{await page.goto('/');await expect(page.locator('.case-card').filter({hasText:'Designing a more supportive entry journey into debt advice'})).toContainText('Independent design challenge');await page.goto('/case-studies/debt-advice/');await expect(page.locator('.cs-summary')).toContainText('independent design challenge as part of a recruitment process');await expect(page.locator('.cs-summary')).toContainText('I recommended a more continuous service');await expect(page.locator('.case-study')).toContainText('responsibility passed from marketing to the advice team');await expect(page.locator('.confidentiality-note')).toHaveCount(1);await expect(page.locator('footer a[href="/case-studies/debt-advice"]')).toHaveCount(1);});
+ test('debt advice challenge is clearly labelled and linked',async({page})=>{await page.goto('/');await expect(page.locator('.case-card').filter({hasText:'Designing a more supportive entry journey into debt advice'})).toContainText('Independent design challenge');await page.goto('/case-studies/debt-advice/');await expect(page.locator('.cs-summary')).toContainText('independent design challenge as part of a recruitment process');await expect(page.locator('.cs-summary')).toContainText('I recommended a more continuous service');await expect(page.locator('.case-study')).toContainText('responsibility passed from marketing to the advice team');await expect(page.locator('.confidentiality-note')).toHaveCount(0);await expect(page.locator('footer a[href="/case-studies/debt-advice"]')).toHaveCount(1);});
 
 
 
