@@ -218,3 +218,6 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Plain English copy review across all seven case studies and recruitment pages. Shortened verbose paragraphs, simplified selected headings, retained original quotations and image references, clarified contribution and measurement limitations, and updated selected stale build-page claims. Community retains 50% load-time figure and explains estimated 97 hours as average time saved per page load multiplied by monthly page loads (owner-confirmed method; raw inputs not available). No contact integration, layout or PDF CV changes. Development only; further factual and user review outstanding.
 
 - Re-estimated all seven reading times after plain English review (approximate source prose word counts / 225 wpm, plus 10 seconds per image, rounded up; includes optional evidence). Shared project data updated for home, work and related links.
+
+## 11 December 2026 — CV attachment replacement
+- Owner uploaded the revised Service Designer CV. Updated both CV page download links and displayed file size (0decadc), then removed the superseded PDF (9b32a92). Development only. PDF content, other potential references, browser download and CI verification remain outstanding; CV page narrative update remains outstanding.
