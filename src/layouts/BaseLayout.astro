@@ -27,6 +27,7 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
   const stage=dialog.querySelector('.case-image-dialog__stage');
   const image=dialog.querySelector('.case-image-dialog__image');
   const close=dialog.querySelector('.case-image-dialog__close');
+  const mobileViewer=matchMedia('(max-width: 767px), (hover: none) and (pointer: coarse)');
   let trigger=null,fitWidth=0,scale=1,pinch=null,drag=null,wasDragged=false;
   function zoom(value,x=.5,y=.5){
     if(!fitWidth)return;
@@ -37,7 +38,6 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
     image.style.width=fitWidth*scale+'px';
     stage.style.width=Math.max(viewport.clientWidth,fitWidth*scale)+'px';
     stage.style.minHeight=Math.max(viewport.clientHeight,fitWidth*scale*image.naturalHeight/image.naturalWidth)+'px';
-    const updated=image.getBoundingClientRect();
     const w=viewport.clientWidth,h=viewport.clientHeight;
     // Preserve the inspection point relative to the scrollable stage.
     viewport.scrollLeft=ix*stage.offsetWidth-w*x;
@@ -47,7 +47,8 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
   }
   function fit(){
     if(!dialog.open||!image.naturalWidth)return;
-    fitWidth=Math.min(image.naturalWidth,Math.max(1,viewport.clientWidth-24),Math.max(1,viewport.clientHeight-24)*image.naturalWidth/image.naturalHeight);
+    const padding=mobileViewer.matches?0:24;
+    fitWidth=Math.min(image.naturalWidth,Math.max(1,viewport.clientWidth-padding),Math.max(1,viewport.clientHeight-padding)*image.naturalWidth/image.naturalHeight);
     zoom(1);
   }
   image.addEventListener('load',fit);
@@ -60,14 +61,14 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
     button.addEventListener('click',()=>{
       trigger=button;fitWidth=0;scale=1;image.style.width='';stage.style.width='';stage.style.minHeight='';
       image.alt=img.alt||'Case study evidence';
-      dialog.showModal();image.src=img.dataset.fullSrc||img.currentSrc||img.src;
+      dialog.showModal();document.documentElement.classList.add('case-image-open');image.src=img.dataset.fullSrc||img.currentSrc||img.src;
       if(image.complete)fit();close.focus();
     });
   });
   close.addEventListener('click',()=>dialog.close());
   viewport.addEventListener('click',event=>{
     if(wasDragged){wasDragged=false;return;}
-    if(event.target!==image){dialog.close();return;}
+    if(event.target!==image){if(!mobileViewer.matches)dialog.close();return;}
     if(event.detail===0||matchMedia('(pointer: fine)').matches){
       const rect=viewport.getBoundingClientRect();
       zoom(scale>1?1:2,(event.clientX-rect.left)/rect.width,(event.clientY-rect.top)/rect.height);
@@ -103,7 +104,7 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
     }
   });
   window.addEventListener('resize',()=>{if(dialog.open)fit()});
-  dialog.addEventListener('close',()=>{image.removeAttribute('src');pinch=null;drag=null;wasDragged=false;if(trigger?.isConnected)trigger.focus()});
+  dialog.addEventListener('close',()=>{document.documentElement.classList.remove('case-image-open');image.removeAttribute('src');pinch=null;drag=null;wasDragged=false;if(trigger?.isConnected)trigger.focus()});
 })();
 </script>
 <style>
@@ -123,6 +124,15 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
 .case-image-dialog__hint-touch{display:none}
 @media(pointer:coarse){.case-image-dialog__hint-touch{display:inline}.case-image-dialog__hint-mouse{display:none}}
 .case-image-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:600px){.case-image-dialog__viewport{inset:60px 4px 8px}.case-image-dialog__image{box-shadow:none}}
+html.case-image-open{overflow:hidden}
+@media(max-width:767px),(hover:none) and (pointer:coarse){
+  .case-image-dialog{background:#101820;width:100%;height:100dvh;max-width:none;max-height:none}
+  .case-image-dialog::backdrop{background:#101820}
+  .case-image-dialog__viewport{inset:calc(64px + env(safe-area-inset-top,0px)) 0 env(safe-area-inset-bottom,0px);scrollbar-width:none}
+  .case-image-dialog__image{box-shadow:none}
+  .case-image-dialog__hint{top:calc(12px + env(safe-area-inset-top,0px));left:16px;min-height:48px}
+  .case-image-dialog__close{top:calc(12px + env(safe-area-inset-top,0px));right:12px;border:0;background:transparent}
+  .case-image-dialog__close:hover{background:#ffffff14}
+}
 </style>
 </body></html>
