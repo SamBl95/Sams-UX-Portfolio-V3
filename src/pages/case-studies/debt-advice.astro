@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CaseStudyHero from "../../components/CaseStudyHero.astro";
 import DebtAdviceEvidence from "../../components/DebtAdviceEvidence.astro";
+import DebtServiceBlueprint from "../../components/DebtServiceBlueprint.astro";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/images/debt-advice/tone-cliff.png"));
@@ -14,18 +15,24 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <p>I completed this independent design challenge as part of a recruitment process. I reviewed a UK debt advice provider's public entry journey, from social media to account creation, and explored how it could better support people experiencing financial difficulty. I identified a change in tone as customers entered the eligibility journey. I later learned that this coincided with the handover from marketing to the advice team. I recommended a more continuous service that adapts to people's circumstances, gives them control over how they seek support and offers useful next steps even when they do not qualify for the provider's services.</p>
 </div></section>
 <aside class="confidentiality-note" aria-label="Confidentiality note"><p>The organisation's name and logo have been obscured.</p></aside>
-<section class="cs-phase" aria-labelledby="scope"><div class="container"><h2 id="scope">Why the entry journey?</h2><div class="cs-phase__body">
+<section class="cs-phase" aria-labelledby="scope"><div class="container"><h2 id="scope">Before: the existing service</h2><div class="cs-phase__body">
 <p>Asking for debt advice can be an emotionally difficult step. A person might have spent months avoiding the problem before deciding to seek help. The first few minutes of a service are an opportunity to build trust and make that step easier.</p>
 <p>I focused on the journey from a social media advert to the point at which a customer could sign up for debt advice. I wanted to understand whether the experience supported the provider's aim of reducing the emotional and financial burden of debt. The advice itself and ongoing debt management were outside the scope.</p>
 <h3>Mapping the existing journey</h3>
-<p>I mapped the existing screens and annotated the journey in FigJam, including the route for people who did not qualify. I then mapped two other providers' journeys in the same way to compare approaches to gathering information, explaining next steps and presenting support options. The comparison gave me a reference point for questioning the existing journey rather than treating its structure as fixed.</p>
+<p>I mapped and annotated the existing journey in FigJam, from the initial marketing touchpoint to sign-up or alternative support.</p>
 <figure class="debt-evidence"><ol class="debt-sequence" role="list"><li><strong>Social media and landing page</strong><p>Reassuring messaging encourages people to seek advice.</p></li><li><strong>Choose how to get advice</strong><p>Online and telephone options are introduced, but the telephone route appears further down the page.</p></li><li><strong>Debt amount and creditor count</strong><p>Fixed ranges and contact permissions are presented before sign-up.</p></li><li><strong>Eligibility decision</strong><p>People either reach account creation or an alternative route if they do not qualify.</p></li></ol><figcaption>Current entry journey.</figcaption></figure>
+<DebtAdviceEvidence group="before" />
+<DebtServiceBlueprint state="before" />
+</div></div></section>
+<section class="cs-phase" aria-labelledby="research"><div class="container"><h2 id="research">Understanding the service and its customers</h2><div class="cs-phase__body">
+<h3>Competitor research</h3>
+<p>I mapped two other providers’ journeys to compare approaches to gathering information, explaining next steps and presenting support options. This gave me a reference point for questioning the existing journey rather than treating its structure as fixed.</p>
 <h3>Understanding the constraints</h3>
 <p>My research drew on competitor journeys, published customer stories and FCA guidance on vulnerability. I used FigJam to organise the material and AI assistance to help source and summarise information.</p>
 <p>I considered how the recommendations could fit within a digital transformation programme, taking account of technical constraints, design capacity, brand and compliance requirements.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="people"><div class="container"><h2 id="people">Designing for different starting points</h2><div class="cs-phase__body">
-<p>I created three provisional personas from secondary research and publicly available customer stories. They helped me explore different attitudes to debt, uncertainty and seeking advice. I used the personas to explore how the service could respond to different customer needs.</p>
+<p>I created three provisional personas from secondary research and publicly available customer stories. They helped me explore different attitudes to debt, uncertainty and seeking advice.</p>
 <div class="debt-personas">
 <section aria-labelledby="persona-private"><h3 id="persona-private">Ready to act, but alone</h3><p>Someone managing debt privately after a relationship ended. They may be ready to seek help but worried about being judged or having to disclose their situation.</p><p><strong>Design consideration:</strong> reassurance, privacy and control over contact.</p></section>
 <section aria-labelledby="persona-practical"><h3 id="persona-practical">Looking for clarity before committing</h3><p>Someone who has been managing repayments methodically but is struggling to make progress. They want to understand their options before signing up.</p><p><strong>Design consideration:</strong> clear explanations and useful information before commitment.</p></section>
@@ -52,7 +59,6 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <p>I later learned that the point I had identified as the tone cliff was where responsibility passed from marketing to the advice team.</p>
 <p>This gave the problem a different dimension. Marketing was helping people feel comfortable enough to seek advice, while the next stage was gathering information to establish eligibility. To a customer, these are not separate services. They are part of the same decision to ask for help.</p>
 <p>My recommendation was to carry the supportive approach across that boundary, rather than simply redesign the form. The two teams would need to agree what customers should experience, what information the service needs and when it is appropriate to ask for it.</p>
-<DebtAdviceEvidence group="handover" />
 <h3>Where the journey could be improved</h3>
 <ul class="debt-list" role="list">
 <li><strong>First contact:</strong> the reassuring marketing tone was not carried consistently into the form. The telephone option was further down the page and could be missed.</li>
@@ -75,33 +81,27 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <p>In FigJam, I brought the problem statement, how-might-we questions, design opportunities, assumptions and constraints together. I identified four areas to validate: compliance requirements, contact centre insight, analytics and user testing.</p>
 <p>I assumed that many customers arrived on mobile from paid social media, that the tone shift and early account creation could contribute to abandonment, and that online and telephone journeys could be better connected. I prioritised these questions for further discovery, including the reasons for collecting identity at that stage.</p>
 </div></div></section>
-<section class="cs-phase" aria-labelledby="concept"><div class="container"><h2 id="concept">Designing continuity across the service</h2><div class="cs-phase__body">
+<section class="cs-phase" aria-labelledby="concept"><div class="container"><h2 id="concept">After: the recommended service</h2><div class="cs-phase__body">
 <p>I explored four changes to the way the service could work: understand people before qualifying them, let them decide when to commit, offer useful next steps even when they do not qualify, and make the choice of support channel clearer. The interface concepts illustrate these recommendations.</p>
+<figure class="debt-evidence"><ol class="debt-sequence debt-proposed" role="list"><li><strong>Reassuring first contact</strong><p>Explain the journey and what to expect.</p></li><li><strong>Understand circumstances</strong><p>Ask what the customer knows and adapt the questions.</p></li><li><strong>Offer useful next steps</strong><p>Explain available routes without implying an offer.</p></li><li><strong>Choose appropriate support</strong><p>Continue online, speak to an adviser or access free alternatives.</p></li></ol><figcaption>Proposed entry journey with an optional save point.</figcaption></figure>
+<DebtAdviceEvidence group="after" />
+<h3>Why I recommended these changes</h3>
 <h3>The kind qualifier</h3>
 <p>I recommended starting with people's circumstances and then asking how well they understood their financial situation. If they were unsure, I would explore skipping questions about creditor count and total debt, rather than force them to guess. They might be the people most in need of a conversation with an adviser.</p>
 <p>For those who could provide more information, I explored questions about the types of debt they held, followed by creditor count and total debt. I retained creditor bands as a possibility, but wanted to validate the ranges. I proposed an open amount field with a skip option and reassuring copy instead of a mandatory debt band.</p>
-<figure class="debt-evidence"><div class="debt-logic">
-<h4>Before: a fixed qualification sequence</h4>
-<ol class="debt-sequence" role="list"><li><strong>How much debt do you have?</strong><p>Choose a debt band.</p></li><li><strong>How many debts do you have?</strong><p>Choose a creditor count and agree to contact.</p></li><li><strong>Sign up or leave the journey</strong><p>Proceed to account creation or an alternative route.</p></li></ol>
-<h4>Proposed: adapt to what someone knows</h4>
-<ol class="debt-sequence" role="list"><li><strong>Understand their circumstances</strong><p>Ask how well they understand their financial situation.</p><ul class="debt-branches" role="list"><li><strong>They understand their debts:</strong> explore debt types, creditor count and an optional estimated total.</li><li><strong>They are unsure:</strong> explore skipping detailed questions and offering adviser support.</li></ul></li><li><strong>Explain the next steps</strong><p>Offer appropriate routes to support before asking for commitment.</p></li></ol>
-</div><figcaption>Original and proposed question sequences.</figcaption></figure>
-<DebtAdviceEvidence group="qualification" />
 <h3>Delivering value before commitment</h3>
 <p>I considered capturing email early, later, or only after the customer had received something useful. The concept included an optional save point when someone tried to leave, with a debt factsheet they could take away. Customers who wanted to continue could then enter the existing sign-up journey.</p>
 <p>The aim was to give customers control over when they commit. I'd work with compliance to agree how the optional save point handles consent, contact details and the factsheet.</p>
-<DebtAdviceEvidence group="commitment" />
 <h3>Helping people who don't qualify</h3>
 <p>I explored a different outcome for people who could not access the provider's debt solutions. Rather than end the journey with rejection, the concept acknowledged their situation and signposted free alternatives. Nobody should leave feeling that there is no help available.</p>
 <p>Any indication of potential solutions would require compliance review and could not be presented as an offer or personalised recommendation before appropriate assessment.</p>
-<DebtAdviceEvidence group="nextSteps" />
 <h3>Connecting online and telephone support</h3>
 <p>For customers who could continue, I recommended presenting the telephone and digital options together, so neither route appeared to be an afterthought. The choice would need to reflect the customer's preferences and what the advice team could support. I would explore how information already provided could follow the customer into either channel.</p>
-<DebtAdviceEvidence group="channels" />
-<figure class="debt-evidence"><ol class="debt-sequence debt-proposed" role="list"><li><strong>Reassuring first contact</strong><p>Explain the journey and what to expect.</p></li><li><strong>Understand circumstances</strong><p>Ask what the customer knows and adapt the questions.</p></li><li><strong>Offer useful next steps</strong><p>Explain available routes without implying an offer.</p></li><li><strong>Choose appropriate support</strong><p>Continue online, speak to an adviser or access free alternatives.</p></li></ol><figcaption>Proposed entry journey with an optional save point.</figcaption></figure>
+
 </div></div></section>
-<section class="cs-phase" aria-labelledby="collaboration"><div class="container"><h2 id="collaboration">What would need to happen behind the scenes?</h2><div class="cs-phase__body">
+<section class="cs-phase" aria-labelledby="collaboration"><div class="container"><h2 id="collaboration">Connecting the service behind the scenes</h2><div class="cs-phase__body">
 <p>The handover from marketing to the advice team made it clear why this needed a service-level approach. The recommendations would change when information was gathered, how customers reached an adviser and how the teams shared responsibility for the entry journey. I set out how I would work with the teams involved if the challenge progressed into discovery.</p>
+<DebtServiceBlueprint state="after" />
 <ul class="debt-list" role="list">
 <li><strong>Advisers:</strong> understand what customers find difficult and what information is useful at the beginning of a call.</li>
 <li><strong>Product:</strong> agree the business objectives, prioritise improvements by impact and effort, and plan phased delivery.</li>
@@ -140,7 +140,7 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 .debt-personas h3{margin-top:0}
 .debt-personas p:last-child,.debt-blueprint p:last-child{margin-bottom:0}
 .debt-evidence{margin:var(--spacing-24) 0}
-.debt-evidence svg,.debt-evidence img{display:block;width:100%;height:auto}
+.debt-evidence svg,.debt-evidence img{display:block;width:100%;height:auto;max-width:720px}
 .debt-sequence{list-style:none;counter-reset:debt-step;margin:var(--spacing-16) 0 var(--spacing-24);padding:0}
 .debt-sequence>li{position:relative;counter-increment:debt-step;padding:0 0 var(--spacing-24) var(--spacing-48)}
 .debt-sequence>li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--color-accent,#245d91)}

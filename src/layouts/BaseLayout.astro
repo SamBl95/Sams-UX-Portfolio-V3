@@ -13,59 +13,122 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
 <!doctype html><html lang="en-GB"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="uL1EE_2wwyK_-Vgcl7HfRgj-AlyjJD_jVVHVl1AzF94"/><meta name="description" content={description}/><link rel="canonical" href={canonical}/><meta property="og:type" content="website"/><meta property="og:site_name" content="Services by Sam"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:image" content="https://servicesbysam.com/og-image.png"/><meta property="og:image:alt" content="Sam Blake, service designer. Working with great people to solve complex problems."/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content="https://servicesbysam.com/og-image.png"/><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3"/><title>{title}</title><script defer src="/_vercel/insights/script.js"></script></head><body><a class="skip" href="#main">Skip to main content</a><SiteHeader home={home} cv={cv} about={about} work={work} contact={contact}/><main id="main" class={home ? "home-main" : (cv || about || contact) ? "editorial-main" : "shell"}><slot />{isCaseStudy && <><CaseStudyNavigation /><MoreCaseStudies /><section class="case-next-action" aria-labelledby="case-next-action-title"><h2 id="case-next-action-title">Want to talk about my work?</h2><p><a href="/contact">Get in touch</a> or <a href="/feedback">give feedback on this portfolio</a>.</p></section></>}</main><SiteFooter />
 <dialog id="case-image-dialog" class="case-image-dialog" aria-label="Enlarged case study image">
   <div class="case-image-dialog__content">
-    <button type="button" class="case-image-dialog__close" aria-label="Close enlarged image">Close ✕</button>
-    <img class="case-image-dialog__image" alt="" />
-    <p class="case-image-dialog__caption"></p>
+    <div class="case-image-dialog__toolbar">
+      <span class="case-image-dialog__count" aria-live="polite"></span>
+      <button type="button" class="case-image-dialog__close" aria-label="Close enlarged image">Close ✕</button>
+    </div>
+    <div class="case-image-dialog__viewport" tabindex="0" role="region" aria-label="Image inspection area. Scroll to pan when enlarged.">
+      <img class="case-image-dialog__image" alt="" />
+    </div>
+    <div class="case-image-dialog__controls" aria-label="Image controls">
+      <button type="button" data-image-prev aria-label="Previous image">‹ Previous</button>
+      <button type="button" data-image-minus aria-label="Zoom out">−</button>
+      <button type="button" data-image-reset aria-label="Fit image">Fit</button>
+      <button type="button" data-image-plus aria-label="Zoom in">+</button>
+      <button type="button" data-image-next aria-label="Next image">Next ›</button>
+      <span class="case-image-dialog__zoom" aria-live="polite">100%</span>
+    </div>
+    <p class="case-image-dialog__caption" aria-live="polite"></p>
   </div>
 </dialog>
 <script is:inline>
-  (() => {
-    const dialog = document.getElementById('case-image-dialog');
-    if (!dialog || typeof dialog.showModal !== 'function') return;
-    const largeImage = dialog.querySelector('.case-image-dialog__image');
-    const caption = dialog.querySelector('.case-image-dialog__caption');
-    const close = dialog.querySelector('.case-image-dialog__close');
-    let previousFocus = null;
-    document.querySelectorAll('.case-study figure img').forEach((img) => {
-      if (img.closest('a, button') || img.classList.contains('case-image-dialog__image')) return;
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'case-image-zoom';
-      button.setAttribute('aria-label', 'Enlarge image: ' + (img.alt || 'case study evidence'));
-      button.title = 'Click to enlarge image';
-      img.parentNode.insertBefore(button, img);
-      button.appendChild(img);
-      button.addEventListener('click', () => {
-        previousFocus = button;
-        largeImage.src = img.currentSrc || img.src;
-        largeImage.alt = img.alt || 'Enlarged case study image';
-        const text = img.closest('figure')?.querySelector('figcaption')?.textContent?.trim() || img.alt || '';
-        caption.textContent = text;
-        caption.hidden = !text;
-        dialog.showModal();
-        close.focus();
-      });
+(() => {
+  const dialog = document.getElementById('case-image-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  const largeImage = dialog.querySelector('.case-image-dialog__image');
+  const viewport = dialog.querySelector('.case-image-dialog__viewport');
+  const caption = dialog.querySelector('.case-image-dialog__caption');
+  const close = dialog.querySelector('.case-image-dialog__close');
+  const count = dialog.querySelector('.case-image-dialog__count');
+  const zoomLabel = dialog.querySelector('.case-image-dialog__zoom');
+  const prev = dialog.querySelector('[data-image-prev]');
+  const next = dialog.querySelector('[data-image-next]');
+  const minus = dialog.querySelector('[data-image-minus]');
+  const plus = dialog.querySelector('[data-image-plus]');
+  const reset = dialog.querySelector('[data-image-reset]');
+  let previousFocus = null, gallery = [], index = 0, zoom = 1, fitWidth = 0, pinch = null;
+  const eligible = img => !img.closest('a, button') && !img.classList.contains('case-image-dialog__image');
+  const images = Array.from(document.querySelectorAll('.case-study figure img')).filter(eligible);
+  function updateZoom(value, x = .5, y = .5) {
+    zoom = Math.min(4, Math.max(1, value));
+    const oldW = viewport.scrollWidth, oldH = viewport.scrollHeight;
+    const targetX = (viewport.scrollLeft + viewport.clientWidth*x)/Math.max(1,oldW);
+    const targetY = (viewport.scrollTop + viewport.clientHeight*y)/Math.max(1,oldH);
+    largeImage.style.width = Math.max(1,fitWidth*zoom)+'px';
+    largeImage.style.maxWidth = 'none';
+    zoomLabel.textContent = Math.round(zoom*100)+'%';
+    minus.disabled = zoom<=1; plus.disabled = zoom>=4;
+    viewport.scrollLeft = targetX*viewport.scrollWidth-viewport.clientWidth*x;
+    viewport.scrollTop = targetY*viewport.scrollHeight-viewport.clientHeight*y;
+  }
+  function fit() {
+    if (!largeImage.naturalWidth || !dialog.open) return;
+    fitWidth = Math.min(largeImage.naturalWidth,Math.max(1,viewport.clientWidth-16),Math.max(1,viewport.clientHeight-16)*largeImage.naturalWidth/largeImage.naturalHeight);
+    updateZoom(1); viewport.scrollTo(0,0);
+  }
+  function show(i) {
+    if (i<0 || i>=gallery.length) return;
+    index=i;
+    const img=gallery[index];
+    largeImage.style.removeProperty('width'); largeImage.style.removeProperty('max-width');
+    largeImage.alt=img.alt||'Case study evidence';
+    caption.textContent=img.closest('figure')?.querySelector('figcaption')?.textContent?.trim()||img.alt||'';
+    caption.hidden=!caption.textContent;
+    count.textContent=(index+1)+' of '+gallery.length;
+    prev.disabled=index===0; next.disabled=index===gallery.length-1;
+    zoom=1; fitWidth=0; zoomLabel.textContent='100%';
+    largeImage.src=img.dataset.fullSrc||img.currentSrc||img.src;
+    if(largeImage.complete) fit();
+  }
+  largeImage.addEventListener('load',fit);
+  images.forEach(img=>{
+    const button=document.createElement('button');
+    button.type='button'; button.className='case-image-zoom';
+    button.setAttribute('aria-label','Enlarge image: '+(img.alt||'case study evidence'));
+    img.parentNode.insertBefore(button,img); button.appendChild(img);
+    const label=document.createElement('span');
+    label.className='case-image-zoom__label'; label.textContent='⤢ Enlarge image'; label.setAttribute('aria-hidden','true'); button.appendChild(label);
+    button.addEventListener('click',()=>{
+      previousFocus=button;
+      const group=img.closest('[data-image-gallery]')||img.closest('.comparison-pair,.cs-two-col')||img.closest('figure');
+      gallery=images.filter(item=>group?.contains(item)); if(!gallery.length)gallery=[img];
+      dialog.showModal();show(gallery.indexOf(img));close.focus();
     });
-    close.addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => {
-      largeImage.removeAttribute('src');
-      if (previousFocus?.isConnected) previousFocus.focus();
-    });
-  })();
+  });
+  prev.addEventListener('click',()=>show(index-1)); next.addEventListener('click',()=>show(index+1));
+  plus.addEventListener('click',()=>updateZoom(zoom+.5));minus.addEventListener('click',()=>updateZoom(zoom-.5));reset.addEventListener('click',fit);
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+  dialog.addEventListener('keydown',event=>{
+    if(event.target===viewport && zoom>1)return;
+    if(event.key==='ArrowLeft' || event.key==='ArrowRight'){event.preventDefault();show(index+(event.key==='ArrowLeft'?-1:1))}
+  });
+  const distance=touches=>Math.hypot(touches[0].clientX-touches[1].clientX,touches[0].clientY-touches[1].clientY);
+  viewport.addEventListener('touchstart',event=>{if(event.touches.length===2){pinch={distance:distance(event.touches),zoom};event.preventDefault()}},{passive:false});
+  viewport.addEventListener('touchmove',event=>{if(pinch&&event.touches.length===2){event.preventDefault();updateZoom(pinch.zoom*distance(event.touches)/Math.max(1,pinch.distance))}},{passive:false});
+  viewport.addEventListener('touchend',()=>{pinch=null});viewport.addEventListener('touchcancel',()=>{pinch=null});
+  window.addEventListener('resize',()=>{if(dialog.open)fit()});
+  dialog.addEventListener('close',()=>{largeImage.removeAttribute('src');pinch=null;if(previousFocus?.isConnected)previousFocus.focus()});
+})();
 </script>
 <style>
-.case-image-zoom{display:block;width:100%;padding:0;margin:0;border:0;background:transparent;text-align:inherit;cursor:zoom-in;position:relative}
+.case-image-zoom{display:block;width:100%;padding:0;margin:0;border:0;background:transparent;text-align:inherit;cursor:zoom-in;color:var(--link);font:inherit}
 .case-image-zoom img{display:block;max-width:100%;height:auto}
-.case-image-zoom::after{content:"⤢ Enlarge image";position:absolute;right:.5rem;bottom:.5rem;padding:.35rem .6rem;background:#172b40;color:white;font:600 13px/1.3 system-ui,sans-serif;border-radius:3px;pointer-events:none}
+.case-image-zoom__label{display:flex;align-items:center;justify-content:center;min-height:44px;font-weight:700;font-size:var(--type-16);text-decoration:underline;text-underline-offset:3px;padding:var(--spacing-4)}
+.case-image-zoom:hover .case-image-zoom__label{color:var(--hover);text-decoration-thickness:2px}
 .case-image-zoom:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.case-image-dialog{position:fixed;inset:0;margin:auto;border:0;padding:0;width:min(96vw,1500px);max-width:96vw;max-height:96dvh;background:#fff;color:#172b40;box-shadow:0 20px 70px #0008}
+.case-image-dialog{position:fixed;inset:0;margin:auto;border:0;padding:0;width:min(96vw,1300px);max-width:96vw;max-height:96dvh;background:var(--ink);color:white;box-shadow:0 20px 70px #0008}
 .case-image-dialog::backdrop{background:rgba(10,20,30,.85)}
-.case-image-dialog__content{padding:1rem;display:flex;flex-direction:column;gap:.75rem;align-items:center;justify-content:center;min-height:min(80dvh,800px)}
-.case-image-dialog__close{align-self:flex-end;position:sticky;top:0;z-index:1;background:#172b40;color:#fff;border:2px solid #172b40;padding:.6rem 1rem;font:700 16px system-ui,sans-serif;cursor:pointer;min-height:44px}
-.case-image-dialog__close:focus-visible{outline:3px solid #245d91;outline-offset:3px}
-.case-image-dialog__image{display:block;width:auto;max-width:100%;height:auto;max-height:calc(96dvh - 125px);object-fit:contain}
-.case-image-dialog__caption{margin:0;max-width:75ch;font-size:.9rem;line-height:1.45}
-@media(max-width:600px){.case-image-dialog__content{padding:.5rem}.case-image-dialog__image{max-height:calc(96dvh - 110px)}}
+.case-image-dialog__content{padding:var(--spacing-12);display:flex;flex-direction:column;gap:var(--spacing-8);height:min(90dvh,900px);min-height:0;overflow:auto}
+.case-image-dialog__toolbar,.case-image-dialog__controls{display:flex;align-items:center;justify-content:center;gap:var(--spacing-8);flex-wrap:wrap}
+.case-image-dialog__toolbar{justify-content:space-between}
+.case-image-dialog button{background:transparent;color:white;border:1px solid #a9d0f4;padding:var(--spacing-8) var(--spacing-12);font:700 1rem Arial,sans-serif;cursor:pointer;min-height:44px;min-width:44px}
+.case-image-dialog button:disabled{opacity:.5;cursor:default}
+.case-image-dialog button:focus-visible,.case-image-dialog__viewport:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.case-image-dialog__viewport{flex:1;min-height:120px;overflow:auto;overscroll-behavior:contain;display:block;background:#0e1d2c;padding:8px;touch-action:pan-x pan-y;scrollbar-color:#a9d0f4 #0e1d2c}
+.case-image-dialog__image{display:block;width:auto;max-width:100%;height:auto;margin:auto;background:white}
+.case-image-dialog__caption{margin:0;text-align:center;font-size:var(--type-16);line-height:1.4}
+.case-image-dialog__count,.case-image-dialog__zoom{font-size:var(--type-16);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.case-image-dialog{width:100vw;max-width:100vw;max-height:100dvh}.case-image-dialog__content{height:96dvh;padding:var(--spacing-8)}.case-image-dialog button{padding:var(--spacing-8)}}
 </style>
 </body></html>
