@@ -245,3 +245,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Removed both retrospective service blueprint illustrations from debt advice at owner's request; retained original journey evidence, analysis, recommendations and organisational responsibilities. No other visual or narrative changes. Development only.
 
 - Removed the debt advice anonymisation callout at owner's request; existing redacted assets and organisation label unchanged. Development only.
+
+- Simplified debt advice context to independent design challenge across case study, metadata and work listing; aligned regression assertion. Development only.
