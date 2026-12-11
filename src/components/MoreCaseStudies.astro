@@ -7,7 +7,8 @@ const relatedSummaries = {
   "matalan": "Helping customer research become part of everyday decisions.",
   "cassi": "Increasing feedback submissions by 30% in three weeks.",
   "community": "Reducing load times and saving an estimated 97 hours a month.",
-  "digital-adoption": "Connecting human and digital service channels across more than 40 banking processes."
+  "digital-adoption": "Connecting human and digital service channels across more than 40 banking processes.",
+  "debt-advice": "An independent design challenge exploring a more supportive route into debt advice."
 };
 const relatedProjects = projects.map(project => ({...project,summary:relatedSummaries[project.slug]}));
 const current = Astro.url.pathname.split("/").filter(Boolean).pop();

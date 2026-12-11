@@ -8,14 +8,15 @@ const descriptions = {
   "matalan": {summary:"Introducing research, shared design tools and clearer ways of working so customer needs could inform decisions across the digital team.",skills:["UX strategy","Research operations","Stakeholder management","Design systems","Accessibility"]},
   "cassi": {summary:"Improving feedback for an AI colleague assistant, increasing submissions by 30% in three weeks without additional development cost.",skills:["User research","Interaction design","Service design","Prototyping","Usability testing"]},
   "community": {summary:"Improving an internal support forum, halving homepage load times and saving an estimated 97 hours a month.",skills:["User research","Service design","Facilitation","Stakeholder management","Content governance"]},
-  "digital-adoption": {summary:"Researching barriers to digital adoption and equipping frontline colleagues to support digital self-service across more than 40 banking processes without removing customer choice.",skills:["Service design","User research","Channel shift","Inclusive design","Stakeholder management"]}
+  "digital-adoption": {summary:"Researching barriers to digital adoption and equipping frontline colleagues to support digital self-service across more than 40 banking processes without removing customer choice.",skills:["Service design","User research","Channel shift","Inclusive design","Stakeholder management"]},
+  "debt-advice": {summary:"An independent interview design challenge exploring a more supportive debt advice entry journey, from first contact to sign-up. Concepts are untested.",skills:["Service design","Inclusive design","Desk research","Journey mapping","Interaction design"]}
 };
 const projects = caseStudies.map(project => ({...project,...descriptions[project.slug]}));
 ---
 <BaseLayout title="My work | Services by Sam" description="Explore Sam Blake's service design and UX case studies across government, financial services and retail." work={true}>
 <section aria-labelledby="work-heading" class="work-intro">
   <h1 id="work-heading">My work</h1>
-  <p class="lead">Problems I've helped untangle, people I've worked with and changes we've made along the way.</p>
+  <p class="lead">Problems I've helped untangle, people I've worked with and design challenges I've explored.</p>
   <p>These projects span government services, financial services and retail. Each case study explains the challenge, my contribution and what happened next.</p>
 </section>
 <section aria-label="Case studies" class="work-list">

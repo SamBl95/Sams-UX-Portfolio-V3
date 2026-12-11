@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-const routes=['/','/work/','/about/','/cv/','/contact/','/feedback/','/privacy/','/how-this-was-built/','/design-system/',...['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption'].map(x=>'/case-studies/'+x+'/')];
+const routes=['/','/work/','/about/','/cv/','/contact/','/feedback/','/privacy/','/how-this-was-built/','/design-system/',...['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption','debt-advice'].map(x=>'/case-studies/'+x+'/')];
 for(const route of routes){
  for(const width of [375,768,1440,1600])test(route+' layout '+width,async({page})=>{
   await page.setViewportSize({width,height:900});const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -24,7 +24,7 @@ test('feedback submits role and handles success and failure (mocked API)',async(
 });
 test('case evidence keyboard dialog',async({page})=>{await page.goto('/case-studies/i-exchange/');const button=page.getByRole('button',{name:/Enlarge image/}).first();await button.focus();await page.keyboard.press('Enter');await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).not.toBeVisible();await expect(button).toBeFocused();});
 
-for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption']) test(slug+' related case studies footer',async({page})=>{
+for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption','debt-advice']) test(slug+' related case studies footer',async({page})=>{
  await page.goto('/case-studies/'+slug+'/');
  const related=page.getByRole('region',{name:'More case studies'});
  await expect(related).toBeVisible();
@@ -54,8 +54,8 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  await swipe(150,0,10); await expect(page).toHaveURL(/capita/);
  await swipe(-140,10); await expect(page).toHaveURL(/i-exchange/);
  await swipe(140,10); await expect(page).toHaveURL(/capita/);
- await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/digital-adoption');
- await swipe(140,10);await expect(page).toHaveURL(/digital-adoption/);
+ await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/debt-advice');
+ await swipe(140,10);await expect(page).toHaveURL(/debt-advice/);
  await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-next','/case-studies/fraud-reporting');
  await swipe(-140,10);await expect(page).toHaveURL(/fraud-reporting/);
  await context.close();
@@ -84,3 +84,5 @@ test('contact form handles success and failure without losing input',async({page
  await expect(form.getByRole('status')).toContainText('has been sent');
  await expect(form.getByLabel('Your message')).toHaveValue('');
 });
+
+ test('debt advice challenge is clearly labelled and linked',async({page})=>{await page.goto('/');await expect(page.locator('.case-card').filter({hasText:'Designing a more supportive entry journey into debt advice'})).toContainText('Independent design challenge');await page.goto('/case-studies/debt-advice/');await expect(page.locator('.cs-summary')).toContainText('not commissioned client work');await expect(page.locator('.cs-summary')).toContainText('not implemented or tested');await expect(page.locator('footer a[href="/case-studies/debt-advice"]')).toHaveCount(1);});
