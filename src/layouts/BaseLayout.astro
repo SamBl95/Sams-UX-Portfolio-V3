@@ -14,7 +14,7 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
 <dialog id="case-image-dialog" class="case-image-dialog" aria-label="Enlarged case study image" aria-describedby="case-image-help">
   <button type="button" class="case-image-dialog__close" aria-label="Close enlarged image"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   <p class="case-image-dialog__hint" aria-hidden="true"><span class="case-image-dialog__hint-touch">Pinch to zoom</span><span class="case-image-dialog__hint-mouse">Click image to zoom</span></p>
-  <p id="case-image-help" class="case-image-sr-only">Pinch, click the image with a mouse, or use the plus and minus keys to zoom. Press zero to reset. Scroll or use arrow keys to pan. Press Escape to close.</p>
+  <p id="case-image-help" class="case-image-sr-only">Pinch, click the image with a mouse, or use the plus and minus keys to zoom. Control or Command with the mouse wheel also zooms. Press zero to reset. Scroll or use arrow keys to pan. Press Escape to close.</p>
   <div class="case-image-dialog__viewport" tabindex="0" role="region" aria-label="Image inspection area">
     <div class="case-image-dialog__stage"><img class="case-image-dialog__image" alt="" draggable="false" /></div>
   </div>
@@ -31,17 +31,17 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
   let trigger=null,fitWidth=0,scale=1,pinch=null,drag=null,wasDragged=false;
   function zoom(value,x=.5,y=.5){
     if(!fitWidth)return;
-    const rect=stage.getBoundingClientRect(),view=viewport.getBoundingClientRect();
+    const view=viewport.getBoundingClientRect(),before=image.getBoundingClientRect();
     const px=view.left+viewport.clientWidth*x,py=view.top+viewport.clientHeight*y;
-    const ix=(px-rect.left)/Math.max(1,rect.width),iy=(py-rect.top)/Math.max(1,rect.height);
+    const ix=Math.max(0,Math.min(1,(px-before.left)/Math.max(1,before.width)));
+    const iy=Math.max(0,Math.min(1,(py-before.top)/Math.max(1,before.height)));
     scale=Math.max(1,Math.min(4,value));
     image.style.width=fitWidth*scale+'px';
     stage.style.width=Math.max(viewport.clientWidth,fitWidth*scale)+'px';
     stage.style.minHeight=Math.max(viewport.clientHeight,fitWidth*scale*image.naturalHeight/image.naturalWidth)+'px';
-    const w=viewport.clientWidth,h=viewport.clientHeight;
-    // Preserve the inspection point relative to the scrollable stage.
-    viewport.scrollLeft=ix*stage.offsetWidth-w*x;
-    viewport.scrollTop=iy*stage.offsetHeight-h*y;
+    const after=image.getBoundingClientRect();
+    viewport.scrollLeft+=after.left+ix*after.width-px;
+    viewport.scrollTop+=after.top+iy*after.height-py;
     viewport.dataset.zoomed=String(scale>1);
     if(scale===1)viewport.scrollTo(0,0);
   }
@@ -53,7 +53,7 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
   }
   image.addEventListener('load',fit);
   document.querySelectorAll('.case-study figure img').forEach(img=>{
-    if(img.closest('a,button'))return;
+    if(img.closest('a,button,[data-no-enlarge],.image-block--decorative,.image-block--decorative-wide')||!img.alt.trim())return;
     const button=document.createElement('button');
     button.type='button';button.className='case-image-zoom';
     button.setAttribute('aria-label','Enlarge image: '+(img.alt||'case study evidence'));
@@ -75,7 +75,7 @@ const isCaseStudy = Astro.url.pathname.split("/").filter(Boolean).includes("case
     }
   });
   viewport.addEventListener('wheel',event=>{
-    if(event.ctrlKey||event.metaKey||scale===1){
+    if(event.ctrlKey||event.metaKey){
       event.preventDefault();
       const rect=viewport.getBoundingClientRect();
       zoom(scale*Math.exp(-event.deltaY*.003),(event.clientX-rect.left)/rect.width,(event.clientY-rect.top)/rect.height);
