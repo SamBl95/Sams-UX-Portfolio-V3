@@ -13,6 +13,9 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <section class="cs-phase" aria-labelledby="scope"><div class="container"><h2 id="scope">Why the entry journey?</h2><div class="cs-phase__body">
 <p>Asking for debt advice can be an emotionally difficult step. A person might have spent months avoiding the problem before deciding to seek help. The first few minutes of a service are an opportunity to build trust and make that step easier.</p>
 <p>I focused on the journey from a social media advert to the point at which a customer could sign up for debt advice. I wanted to understand whether the experience supported the provider's aim of reducing the emotional and financial burden of debt. The advice itself and ongoing debt management were outside the scope.</p>
+<h3>Mapping the existing journey</h3>
+<p>I mapped the existing screens and annotated the journey in FigJam, including the route for people who did not qualify. I then mapped two other providers' journeys in the same way to compare approaches to gathering information, explaining next steps and presenting support options. The comparison gave me a reference point for questioning the existing journey rather than treating its structure as fixed.</p>
+<figure class="debt-evidence"><ol class="debt-sequence" role="list"><li><strong>Social media and landing page</strong><p>Reassuring messaging encourages people to seek advice.</p></li><li><strong>Choose how to get advice</strong><p>Online and telephone options are introduced, but the telephone route appears further down the page.</p></li><li><strong>Debt amount and creditor count</strong><p>Fixed ranges and contact permissions are presented before sign-up.</p></li><li><strong>Eligibility decision</strong><p>People either reach account creation or an alternative route if they do not qualify.</p></li></ol><figcaption>Current entry journey reconstructed from the original annotated research board. The provider and comparison services are anonymised.</figcaption></figure>
 <h3>Understanding the constraints</h3>
 <p>Without access to customer research, I used desk research, competitor journeys, published customer stories and FCA guidance on vulnerability. I used FigJam to organise the material and AI assistance to help source and summarise information. I treated the resulting insights as hypotheses rather than confirmed customer findings.</p>
 <p>I also needed to account for potential technical constraints during a digital transformation, limited design capacity and the need for brand and compliance review. I did not have access to the technical architecture or internal policies to verify those constraints.</p>
@@ -50,6 +53,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <li><strong>Account creation:</strong> customers had to supply identifying details before seeing what support might be available. I wanted to understand whether this was necessary at that stage.</li>
 <li><strong>Ineligible customers:</strong> the route for people who did not qualify presented a loan option rather than clear signposting to free debt support. I questioned whether that met their immediate need.</li>
 </ul>
+<p>I also recorded positive and negative aspects at each stage of the journey, rather than assuming everything needed changing. The reassuring introduction was a strength worth preserving.</p>
 <p>These were observations from an expert walkthrough and possible effects on users. Without behavioural data, I could not confirm where people abandoned the journey or whether the tone caused anxiety.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="definition"><div class="container"><h2 id="definition">From a screener to a conversation</h2><div class="cs-phase__body">
@@ -61,6 +65,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <li>Help customers make meaningful progress before asking them to create an account.</li>
 <li>Offer useful next steps to people who do not qualify for the provider's services.</li>
 </ul>
+<p>In FigJam, I brought the problem statement, how-might-we questions, design opportunities, assumptions and constraints together. I identified four areas to validate: compliance requirements, contact centre insight, analytics and user testing.</p>
 <p>I assumed that many customers arrived on mobile from paid social media, that the tone shift and early account creation could contribute to abandonment, and that online and telephone journeys could be better connected. Each assumption needed validation. In particular, there could be valid regulatory or technical reasons for collecting identity early.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="concept"><div class="container"><h2 id="concept">Exploring a more supportive journey</h2><div class="cs-phase__body">
@@ -68,22 +73,19 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <h3>The kind qualifier</h3>
 <p>I introduced a question about how well someone understood their financial situation. If they were unsure, I would explore skipping questions about creditor count and total debt, rather than force them to guess. They might be the people most in need of a conversation with an adviser.</p>
 <p>For those who could provide more information, I explored questions about the types of debt they held, followed by creditor count and total debt. I retained creditor bands as a possibility, but wanted to validate the ranges. I proposed an open amount field with a skip option and reassuring copy instead of a mandatory debt band.</p>
-<figure class="debt-evidence"><div class="debt-comparison">
-<div class="debt-example"><h4>Original approach</h4><p><strong>How much debt do you have?</strong></p><div class="debt-option">Choose a debt band</div><div class="debt-option">Provide creditor count</div><div class="debt-option">Agree to contact</div><p>Limited ways to express uncertainty before sign-up.</p></div>
-<div class="debt-example"><h4>Proposed approach</h4><p><strong>How well do you understand your financial situation?</strong></p><div class="debt-option">I have a good understanding</div><div class="debt-option">I know some of the details</div><div class="debt-option">I'm not sure yet</div><p>Adapt subsequent questions or offer adviser support.</p></div>
-</div><figcaption>Anonymised schematic of the original and proposed question logic. Example copy is illustrative, not a tested interface or approved financial guidance.</figcaption></figure>
+<figure class="debt-evidence"><div class="debt-logic">
+<h4>Before: a fixed qualification sequence</h4>
+<ol class="debt-sequence" role="list"><li><strong>How much debt do you have?</strong><p>Choose a debt band.</p></li><li><strong>How many debts do you have?</strong><p>Choose a creditor count and agree to contact.</p></li><li><strong>Sign up or leave the journey</strong><p>Proceed to account creation or an alternative route.</p></li></ol>
+<h4>Proposed: adapt to what someone knows</h4>
+<ol class="debt-sequence" role="list"><li><strong>Understand their circumstances</strong><p>Ask how well they understand their financial situation.</p><ul class="debt-branches" role="list"><li><strong>They understand their debts:</strong> explore debt types, creditor count and an optional estimated total.</li><li><strong>They are unsure:</strong> explore skipping detailed questions and offering adviser support.</li></ul></li><li><strong>Explain the next steps</strong><p>Offer appropriate routes to support before asking for commitment.</p></li></ol>
+</div><figcaption>Reconstructed question logic based on the original research and design challenge. Proposed branching requires validation with customers, advisers and compliance.</figcaption></figure>
 <h3>Delivering value before commitment</h3>
 <p>I considered capturing email early, later, or only after the customer had received something useful. The concept included an optional save point when someone tried to leave, with a debt factsheet they could take away. Customers who wanted to continue could then enter the existing sign-up journey.</p>
 <p>I'd need to test whether this save point was discoverable on mobile and whether asking for an email at that moment felt helpful rather than intrusive. Consent, data retention and the content of any factsheet would need agreement with compliance.</p>
 <h3>Helping people who don't qualify</h3>
 <p>I explored a different outcome for people who could not access the provider's debt solutions. Rather than end the journey with rejection, the concept acknowledged their situation and signposted free alternatives. Nobody should leave feeling that there is no help available.</p>
 <p>For customers who could continue, the concept made the telephone option visible alongside digital sign-up. Any indication of potential solutions would require compliance review and could not be presented as an offer or personalised recommendation before appropriate assessment.</p>
-<figure class="debt-evidence"><div class="debt-flow" aria-label="Proposed entry journey">
-<div><strong>Reassuring first contact</strong><p>Explain the journey and what to expect.</p></div>
-<div><strong>Understand circumstances</strong><p>Ask what the customer knows and adapt the questions.</p></div>
-<div><strong>Offer useful next steps</strong><p>Explain available routes without implying an offer.</p></div>
-<div><strong>Choose appropriate support</strong><p>Continue online, speak to an adviser or access free alternatives.</p></div>
-</div><figcaption>Proposed service flow, reconstructed from the challenge. An optional save point would allow customers to leave and return when ready.</figcaption></figure>
+<figure class="debt-evidence"><ol class="debt-sequence debt-proposed" role="list"><li><strong>Reassuring first contact</strong><p>Explain the journey and what to expect.</p></li><li><strong>Understand circumstances</strong><p>Ask what the customer knows and adapt the questions.</p></li><li><strong>Offer useful next steps</strong><p>Explain available routes without implying an offer.</p></li><li><strong>Choose appropriate support</strong><p>Continue online, speak to an adviser or access free alternatives.</p></li></ol><figcaption>Proposed service flow, reconstructed from the challenge. An optional save point would allow customers to leave and return when ready.</figcaption></figure>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="collaboration"><div class="container"><h2 id="collaboration">What would need to happen behind the scenes?</h2><div class="cs-phase__body">
 <p>The interface was only part of the problem. The proposed questions, data collection and routes to support would affect how the service operated. I set out how I would work with the teams involved if the challenge progressed into discovery.</p>
@@ -120,16 +122,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <style>
 .debt-list{list-style:disc;padding-left:var(--spacing-24);margin:0 0 var(--spacing-16)}
 .debt-list li+li{margin-top:var(--spacing-8)}
-.debt-personas,.debt-comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:var(--spacing-16);margin:var(--spacing-24) 0}
-.debt-personas section,.debt-example,.debt-blueprint{background:var(--canvas,#fff);border:1px solid var(--line,#c6d1db);padding:var(--spacing-20);min-width:0}
-.debt-personas h3,.debt-example h4,.debt-blueprint h3{margin-top:0}
-.debt-personas p:last-child,.debt-example p:last-child,.debt-blueprint p:last-child{margin-bottom:0}
+.debt-personas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:var(--spacing-16);margin:var(--spacing-24) 0}
+.debt-personas section{background:var(--canvas,#fff);border:1px solid var(--line,#c6d1db);padding:var(--spacing-20);min-width:0}
+.debt-personas h3{margin-top:0}
+.debt-personas p:last-child,.debt-blueprint p:last-child{margin-bottom:0}
 .debt-evidence{margin:var(--spacing-24) 0}
 .debt-evidence svg{display:block;width:100%;height:auto}
-.debt-option{border:1px solid var(--line,#c6d1db);padding:var(--spacing-12);margin-bottom:var(--spacing-8)}
-.debt-flow{display:grid;gap:var(--spacing-12);margin-bottom:var(--spacing-12)}
-.debt-flow>div{background:#fff;border:1px solid var(--line,#c6d1db);padding:var(--spacing-16)}
-.debt-flow p{margin:var(--spacing-8) 0 0}
+.debt-sequence{list-style:none;counter-reset:debt-step;margin:var(--spacing-16) 0 var(--spacing-24);padding:0}
+.debt-sequence>li{position:relative;counter-increment:debt-step;padding:0 0 var(--spacing-24) var(--spacing-48)}
+.debt-sequence>li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--color-accent,#245d91)}
+.debt-sequence>li::before{content:counter(debt-step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:#245d91;color:#fff;display:grid;place-items:center;font-weight:700}
+.debt-sequence>li:last-child{padding-bottom:0}
+.debt-sequence p{margin:var(--spacing-4) 0 0}
+.debt-logic h4{margin:var(--spacing-24) 0 var(--spacing-16)}
+.debt-branches{list-style:disc;padding-left:var(--spacing-24);margin:var(--spacing-12) 0 0}
+.debt-branches li+li{margin-top:var(--spacing-12)}
+.debt-blueprint h3{margin-top:0}
 .debt-blueprint{margin-top:var(--spacing-24)}
 .debt-blueprint dt{font-weight:700;margin-top:var(--spacing-16)}
 .debt-blueprint dd{margin:var(--spacing-4) 0 var(--spacing-12)}

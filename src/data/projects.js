@@ -9,5 +9,5 @@ export const projects = [
   {slug:"cassi",title:"Cassi: AI chatbot feedback redesign",organisation:"Santander UK",sector:"Financial services",readTime:"12 min read"},
   {slug:"community",title:"Community support forum redesign",organisation:"Santander UK",sector:"Financial services",readTime:"12 min read"},
   {slug:"digital-adoption",title:"Encouraging digital adoption without compromising customer choice",organisation:"Santander UK",sector:"Financial services",readTime:"3 min read"},
-  {slug:"debt-advice",title:"Designing a more supportive entry journey into debt advice",organisation:"Independent design challenge",sector:"Financial services",readTime:"10 min read"}
+  {slug:"debt-advice",title:"Designing a more supportive entry journey into debt advice",organisation:"Independent design challenge",sector:"Financial services",readTime:"11 min read"}
 ].map(project => ({...project,href:`/case-studies/${project.slug}`}));
