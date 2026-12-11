@@ -2,8 +2,6 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActionLink from "../components/ActionLink.astro";
 import { projects } from "../data/projects.js";
-const homeOrder = ["fraud-reporting","capita","i-exchange","debt-advice","matalan","digital-adoption","cassi","community"];
-const homeProjects = homeOrder.map(slug => projects.find(project => project.slug === slug)).filter(Boolean);
 const homeSummaries = {
   "fraud-reporting": "A small guidance update led to the redesign of fraud reporting, reducing 18 processes to two clearer journeys.",
   "capita": "Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.",
@@ -33,9 +31,9 @@ const homeSummaries = {
 <section id="work" aria-labelledby="work-title" class="home-work">
 <div class="shell">
 
-<h2 id="work-title">Things I've helped change</h2>
+<h2 id="work-title">Selected work</h2>
 <div class="case-study-grid">
-{homeProjects.map((project) => (
+{projects.map((project) => (
 <article class="project-card case-card"><p class="project-meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{project.title}</a></h3><p>{homeSummaries[project.slug]}</p></article>
 ))}
 </div>

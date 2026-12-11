@@ -54,8 +54,8 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  await swipe(150,0,10); await expect(page).toHaveURL(/capita/);
  await swipe(-140,10); await expect(page).toHaveURL(/i-exchange/);
  await swipe(140,10); await expect(page).toHaveURL(/capita/);
- await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/debt-advice');
- await swipe(140,10);await expect(page).toHaveURL(/debt-advice/);
+ await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/community');
+ await swipe(140,10);await expect(page).toHaveURL(/community/);
  await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-next','/case-studies/fraud-reporting');
  await swipe(-140,10);await expect(page).toHaveURL(/fraud-reporting/);
  await context.close();
@@ -94,3 +94,5 @@ test('debt advice readable screenshots and isolated image viewer',async({page})=
 test('mobile evidence opens a solid full viewport viewer',async({browser})=>{const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});try{const page=await context.newPage();await page.goto('/case-studies/debt-advice/');const trigger=page.getByRole('button',{name:/Enlarge image/}).first();await trigger.click();const dialog=page.getByRole('dialog');await expect(dialog).toBeVisible();await expect(dialog).toHaveCSS('background-color','rgb(16, 24, 32)');await expect(dialog.getByText('Pinch to zoom',{exact:true})).toBeVisible();const dimensions=await dialog.evaluate(el=>({width:el.clientWidth,height:el.clientHeight,viewportWidth:innerWidth,viewportHeight:innerHeight}));expect(Math.abs(dimensions.width-dimensions.viewportWidth)).toBeLessThanOrEqual(2);expect(Math.abs(dimensions.height-dimensions.viewportHeight)).toBeLessThanOrEqual(2);await dialog.getByRole('button',{name:'Close enlarged image'}).click();await expect(dialog).not.toBeVisible();await expect(trigger).toBeFocused();}finally{await context.close();}});
 
 test('debt advice original persona portraits on light cards',async({page})=>{await page.goto('/case-studies/debt-advice/');const cards=page.locator('.debt-personas > section');await expect(cards).toHaveCount(3);for(const card of await cards.all()){await expect(card.locator('.debt-persona-header')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');const img=card.locator('img.debt-persona-avatar');await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(el=>el.naturalWidth)).toBe(112);}});
+
+test('homepage and work index share the case study order',async({page})=>{await page.goto('/');const home=await page.locator('.case-card__title-link').evaluateAll(links=>links.map(link=>link.getAttribute('href')));await page.goto('/work/');const work=await page.locator('.case-card__title-link').evaluateAll(links=>links.map(link=>link.getAttribute('href')));expect(home).toEqual(work);expect(home[3]).toContain('debt-advice');});
