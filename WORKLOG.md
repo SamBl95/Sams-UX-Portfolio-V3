@@ -249,3 +249,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Simplified debt advice context to independent design challenge across case study, metadata and work listing; aligned regression assertion. Development only.
 
 - Restored the original named personas (Sarah, Donna and Stuart) and their demographic context, circumstances and traits from slide 8 of the original presentation. Used small decorative SVG avatars as an alternative to original photographs, which cannot be transferred directly from the private presentation through the repository connector. Retained concise design considerations; omitted customer-story quotations and organisation references. Development only.
+
+- Replaced illustrated persona avatars with the original slide 8 portraits, cropped and optimised to 112px WebP (all three Git blob hashes matched locally computed hashes). Removed unintended dark site-header styling from persona headings by using a neutral wrapper. White cards, navy text and aligned spacing; persona copy unchanged. Development only; visual and CI checks outstanding.
