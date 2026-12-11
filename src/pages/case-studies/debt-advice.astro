@@ -1,16 +1,20 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CaseStudyHero from "../../components/CaseStudyHero.astro";
+import DebtAdviceEvidence from "../../components/DebtAdviceEvidence.astro";
+import { existsSync } from "node:fs";
+import { resolve } from "node:path";
+const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/images/debt-advice/tone-cliff.png"));
 ---
 <BaseLayout title="Designing a more supportive entry journey into debt advice | Samuel Blake" description="An independent interview design challenge exploring how a debt advice service could support people experiencing financial difficulty, from first contact to sign-up.">
 <article class="case-study">
 <CaseStudyHero title="Designing a more supportive entry journey into debt advice" organisation="Independent design challenge" role="Service Designer" sector="Financial services" intro="How can a debt advice service help people take the first step towards support without making them feel judged or asking them to commit before they are ready?" outcomes={[]} />
 <section class="cs-summary" aria-labelledby="cs-summary-heading"><div class="cs-summary__inner container">
 <h2 id="cs-summary-heading">Project summary</h2>
-<p>I completed this independent design challenge as part of a recruitment process. I reviewed a UK debt advice provider's public entry journey, from social media to account creation, and explored how it could better support people experiencing financial difficulty. My main hypothesis was that the reassuring tone of the marketing was lost when customers entered the eligibility form. I developed a concept for a more supportive conversation, adapting questions to people's circumstances and offering useful next steps even when they did not qualify for the provider's services.</p>
+<p>I completed this independent design challenge as part of a recruitment process. I reviewed a UK debt advice provider's public entry journey, from social media to account creation, and explored how it could better support people experiencing financial difficulty. I identified a change in tone as customers entered the eligibility journey. I later learned that this coincided with the handover from marketing to the advice team. I recommended a more continuous service that adapts to people's circumstances, gives them control over how they seek support and offers useful next steps even when they do not qualify for the provider's services.</p>
 <p>The concepts were not implemented or tested with customers.</p>
 </div></section>
-<aside class="confidentiality-note" aria-label="Confidentiality note"><p>The organisation's identity has been withheld and identifying details in the research assets have been obscured.</p></aside>
+<aside class="confidentiality-note" aria-label="Confidentiality note"><p>The organisation's name and logo have been obscured.</p></aside>
 <section class="cs-phase" aria-labelledby="scope"><div class="container"><h2 id="scope">Why the entry journey?</h2><div class="cs-phase__body">
 <p>Asking for debt advice can be an emotionally difficult step. A person might have spent months avoiding the problem before deciding to seek help. The first few minutes of a service are an opportunity to build trust and make that step easier.</p>
 <p>I focused on the journey from a social media advert to the point at which a customer could sign up for debt advice. I wanted to understand whether the experience supported the provider's aim of reducing the emotional and financial burden of debt. The advice itself and ongoing debt management were outside the scope.</p>
@@ -30,8 +34,8 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 </div>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="review"><div class="container"><h2 id="review">Finding the tone cliff</h2><div class="cs-phase__body">
-<p>I walked through the public journey on mobile, considering how each of the provisional personas might respond. The marketing felt warm and reassuring, but the eligibility questions asked customers to quantify their debt and agree to contact before they had received much useful information.</p>
-<figure class="debt-evidence">
+<p>I walked through the public journey on mobile, considering how each of the provisional personas might respond. The marketing felt warm and reassuring, but the eligibility questions asked customers to quantify their debt and agree to contact before they had received much useful information. I called this the tone cliff.</p>
+{hasOriginalToneCliff ? <figure class="debt-evidence"><img src="/assets/images/debt-advice/tone-cliff.png" width="1196" height="673" loading="lazy" alt="Hypothetical emotional safety across the entry journey, falling from reassurance to feelings of judgement and anxiety as qualification begins."/><figcaption>The tone cliff: a hypothesis about emotional safety across the entry journey.</figcaption></figure> : <figure class="debt-evidence">
 <svg viewBox="0 0 640 320" role="img" aria-labelledby="tone-title tone-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="tone-title">The tone cliff, a hypothetical emotional journey</title><desc id="tone-desc">An illustrative curve rises from hopeful at social media to reassured on the homepage, then falls through the debt amount, number of creditors and sign-up steps. It represents an untested hypothesis, not measured customer sentiment.</desc>
 <rect width="640" height="320" fill="#fff"/>
@@ -44,7 +48,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <g font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#172b40"><text x="85" y="105">Hopeful</text><text x="184" y="51">Reassured</text><text x="283" y="70">Still warm</text><text x="382" y="109">Judged</text><text x="481" y="162">Anxious</text><text x="580" y="202">Trapped</text><text x="329" y="254" fill="#9b3939">Tone cliff</text><text x="85" y="282">Social</text><text x="184" y="282">Homepage</text><text x="283" y="282">Get advice</text><text x="382" y="282">Debt amount</text><text x="481" y="282">Creditors</text><text x="580" y="282">Sign-up</text></g>
 </svg>
 <figcaption>The tone cliff: a hypothesis about emotional safety across the entry journey.</figcaption>
-</figure>
+</figure>}
+<h3>Understanding the handover between teams</h3>
+<p>I later learned that the point I had identified as the tone cliff was where responsibility passed from marketing to the advice team.</p>
+<p>This gave the problem a different dimension. Marketing was helping people feel comfortable enough to seek advice, while the next stage was gathering information to establish eligibility. To a customer, these are not separate services. They are part of the same decision to ask for help.</p>
+<p>My recommendation was to carry the supportive approach across that boundary, rather than simply redesign the form. The two teams would need to agree what customers should experience, what information the service needs and when it is appropriate to ask for it.</p>
+<DebtAdviceEvidence group="handover" />
 <h3>Where the journey could be improved</h3>
 <ul class="debt-list" role="list">
 <li><strong>First contact:</strong> the reassuring marketing tone was not carried consistently into the form. The telephone option was further down the page and could be missed.</li>
@@ -57,7 +66,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <p>Analytics and customer research would help establish where people abandon the journey and why.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="definition"><div class="container"><h2 id="definition">From a screener to a conversation</h2><div class="cs-phase__body">
-<p>The existing journey appeared to prioritise determining eligibility. I wanted to explore a different approach: helping customers understand their situation while gathering the information the service genuinely needed.</p>
+<p>The handover highlighted two different purposes within the entry journey: encouraging people to seek help and establishing what support the provider could offer. I wanted to connect them by helping customers understand their situation while gathering the information the service genuinely needed.</p>
 <p><strong>How might we make the first step towards debt advice feel like the start of a supportive conversation rather than a qualification test?</strong></p>
 <ul class="debt-list" role="list">
 <li>Carry the warmth of the marketing into the form.</li>
@@ -68,10 +77,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <p>In FigJam, I brought the problem statement, how-might-we questions, design opportunities, assumptions and constraints together. I identified four areas to validate: compliance requirements, contact centre insight, analytics and user testing.</p>
 <p>I assumed that many customers arrived on mobile from paid social media, that the tone shift and early account creation could contribute to abandonment, and that online and telephone journeys could be better connected. Each assumption needed validation. In particular, there could be valid regulatory or technical reasons for collecting identity early.</p>
 </div></div></section>
-<section class="cs-phase" aria-labelledby="concept"><div class="container"><h2 id="concept">Exploring a more supportive journey</h2><div class="cs-phase__body">
-<p>I developed a concept that started with questions about people's circumstances and how well they understood their finances. Rather than ask everyone the same questions in the same order, the experience could adapt to what they were able to tell us.</p>
+<section class="cs-phase" aria-labelledby="concept"><div class="container"><h2 id="concept">Designing continuity across the service</h2><div class="cs-phase__body">
+<p>I explored four changes to the way the service could work: understand people before qualifying them, let them decide when to commit, offer useful next steps even when they do not qualify, and make the choice of support channel clearer. The interface concepts illustrate these recommendations.</p>
 <h3>The kind qualifier</h3>
-<p>I introduced a question about how well someone understood their financial situation. If they were unsure, I would explore skipping questions about creditor count and total debt, rather than force them to guess. They might be the people most in need of a conversation with an adviser.</p>
+<p>I recommended starting with people's circumstances and then asking how well they understood their financial situation. If they were unsure, I would explore skipping questions about creditor count and total debt, rather than force them to guess. They might be the people most in need of a conversation with an adviser.</p>
 <p>For those who could provide more information, I explored questions about the types of debt they held, followed by creditor count and total debt. I retained creditor bands as a possibility, but wanted to validate the ranges. I proposed an open amount field with a skip option and reassuring copy instead of a mandatory debt band.</p>
 <figure class="debt-evidence"><div class="debt-logic">
 <h4>Before: a fixed qualification sequence</h4>
@@ -79,21 +88,27 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <h4>Proposed: adapt to what someone knows</h4>
 <ol class="debt-sequence" role="list"><li><strong>Understand their circumstances</strong><p>Ask how well they understand their financial situation.</p><ul class="debt-branches" role="list"><li><strong>They understand their debts:</strong> explore debt types, creditor count and an optional estimated total.</li><li><strong>They are unsure:</strong> explore skipping detailed questions and offering adviser support.</li></ul></li><li><strong>Explain the next steps</strong><p>Offer appropriate routes to support before asking for commitment.</p></li></ol>
 </div><figcaption>Original and proposed question sequences.</figcaption></figure>
+<DebtAdviceEvidence group="qualification" />
 <h3>Delivering value before commitment</h3>
 <p>I considered capturing email early, later, or only after the customer had received something useful. The concept included an optional save point when someone tried to leave, with a debt factsheet they could take away. Customers who wanted to continue could then enter the existing sign-up journey.</p>
 <p>I'd need to test whether this save point was discoverable on mobile and whether asking for an email at that moment felt helpful rather than intrusive. Consent, data retention and the content of any factsheet would need agreement with compliance.</p>
+<DebtAdviceEvidence group="commitment" />
 <h3>Helping people who don't qualify</h3>
 <p>I explored a different outcome for people who could not access the provider's debt solutions. Rather than end the journey with rejection, the concept acknowledged their situation and signposted free alternatives. Nobody should leave feeling that there is no help available.</p>
-<p>For customers who could continue, the concept made the telephone option visible alongside digital sign-up. Any indication of potential solutions would require compliance review and could not be presented as an offer or personalised recommendation before appropriate assessment.</p>
+<p>Any indication of potential solutions would require compliance review and could not be presented as an offer or personalised recommendation before appropriate assessment.</p>
+<DebtAdviceEvidence group="nextSteps" />
+<h3>Connecting online and telephone support</h3>
+<p>For customers who could continue, I recommended presenting the telephone and digital options together, so neither route appeared to be an afterthought. The choice would need to reflect the customer's preferences and what the advice team could support. I would explore how information already provided could follow the customer into either channel.</p>
+<DebtAdviceEvidence group="channels" />
 <figure class="debt-evidence"><ol class="debt-sequence debt-proposed" role="list"><li><strong>Reassuring first contact</strong><p>Explain the journey and what to expect.</p></li><li><strong>Understand circumstances</strong><p>Ask what the customer knows and adapt the questions.</p></li><li><strong>Offer useful next steps</strong><p>Explain available routes without implying an offer.</p></li><li><strong>Choose appropriate support</strong><p>Continue online, speak to an adviser or access free alternatives.</p></li></ol><figcaption>Proposed entry journey with an optional save point.</figcaption></figure>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="collaboration"><div class="container"><h2 id="collaboration">What would need to happen behind the scenes?</h2><div class="cs-phase__body">
-<p>The interface was only part of the problem. The proposed questions, data collection and routes to support would affect how the service operated. I set out how I would work with the teams involved if the challenge progressed into discovery.</p>
+<p>The handover from marketing to the advice team made it clear why this needed a service-level approach. The recommendations would change when information was gathered, how customers reached an adviser and how the teams shared responsibility for the entry journey. I set out how I would work with the teams involved if the challenge progressed into discovery.</p>
 <ul class="debt-list" role="list">
 <li><strong>Advisers:</strong> understand what customers find difficult and what information is useful at the beginning of a call.</li>
 <li><strong>Product:</strong> agree the business objectives, prioritise improvements by impact and effort, and plan phased delivery.</li>
 <li><strong>Engineering:</strong> understand existing systems, eligibility rules, identity requirements and the feasibility of joining digital and telephone journeys.</li>
-<li><strong>Marketing and brand:</strong> carry the reassuring tone through the journey and review question wording.</li>
+<li><strong>Marketing and brand:</strong> carry the reassuring tone through the journey, agree the handover with the advice team and review question wording.</li>
 <li><strong>Compliance:</strong> review question sequence, permissions, reassurance, eligibility and signposting in light of applicable requirements, including Consumer Duty and FCA vulnerability guidance.</li>
 </ul>
 <h3>Making the handover useful</h3>
@@ -113,9 +128,9 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <p>I would establish baselines and consider the quality of advice and customer outcomes alongside efficiency or conversion.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="reflection"><div class="container"><h2 id="reflection">Reflection</h2><div class="cs-phase__body">
-<p>What interested me about this challenge was the opportunity to change the purpose of the journey. Instead of treating the customer as someone who needed to pass an eligibility test, the concept started with what they knew, what they needed and how comfortable they were taking the next step.</p>
+<p>What interested me about this challenge was the connection between the customer journey and the way the organisation worked. The tone cliff was visible in the interface, but learning that it coincided with a handover between teams reinforced the need to consider the service as a whole.</p>
 <p>The strongest limitation was the lack of primary research. My personas and emotional journey helped me identify questions worth investigating, but they could not tell me how real customers felt. I would not take the concept into development without validating it with customers, advisers, engineering and compliance.</p>
-<p>Looking back, I'd also put more emphasis on mapping the service behind the interface before deciding which questions could be removed or deferred. Understanding how the information is used and where responsibility passes between teams is essential to improving the service as a whole.</p>
+<p>Looking back, I'd put more emphasis on mapping that handover with both teams, including the information advisers need and how decisions are made. I would use the concepts to facilitate those conversations, rather than treating the designs as the end of the work.</p>
 </div></div></section>
 </article>
 </BaseLayout>
@@ -127,7 +142,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .debt-personas h3{margin-top:0}
 .debt-personas p:last-child,.debt-blueprint p:last-child{margin-bottom:0}
 .debt-evidence{margin:var(--spacing-24) 0}
-.debt-evidence svg{display:block;width:100%;height:auto}
+.debt-evidence svg,.debt-evidence img{display:block;width:100%;height:auto}
 .debt-sequence{list-style:none;counter-reset:debt-step;margin:var(--spacing-16) 0 var(--spacing-24);padding:0}
 .debt-sequence>li{position:relative;counter-increment:debt-step;padding:0 0 var(--spacing-24) var(--spacing-48)}
 .debt-sequence>li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--color-accent,#245d91)}

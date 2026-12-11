@@ -1,0 +1,48 @@
+---
+import { existsSync } from "node:fs";
+import { resolve } from "node:path";
+const root = "/assets/images/debt-advice/";
+const evidence = {
+  "before-marketing": [307,640,"Reassuring marketing landing page","The marketing experience"],
+  "before-debt-amount": [458,949,"Original question asking customers to select a fixed debt band","The start of qualification"],
+  "before-creditor-count": [424,878,"Original creditor count and contact permissions","Fixed questions and contact permissions"],
+  "before-sign-up": [314,651,"Original account creation form requesting identifying information","Account creation before seeing options"],
+  "before-ineligible": [314,651,"Original ineligible route presenting a loan option","The route for customers who did not qualify"],
+  "before-channel-choice": [251,520,"Original channel selection with the online option above the telephone route","Telephone support further down the page"],
+  "proposed-circumstances": [438,890,"Proposed question about the circumstances that led someone to seek support","Start with the customer's situation"],
+  "proposed-understanding": [438,891,"Proposed question about how well a person understands their debts, including uncertainty","Understand what customers know"],
+  "proposed-debt-amount": [438,891,"Proposed open debt amount field with a skip option","Allow estimates or skipping"],
+  "proposed-save-point": [436,890,"Proposed optional email save point and factsheet with a no thanks option","Offer an optional save point"],
+  "proposed-next-steps": [438,891,"Proposed next steps including consolidation and free support options","Offer useful alternative routes"],
+  "proposed-channel-choice": [440,891,"Proposed online form and telephone callback choices together","Present both channels together"]
+};
+const groups = {
+  handover: [["Marketing experience",["before-marketing"]],["Advice entry",["before-debt-amount"]]],
+  qualification: [["Before",["before-creditor-count"]],["Recommended approach",["proposed-circumstances","proposed-understanding","proposed-debt-amount"]]],
+  commitment: [["Before",["before-sign-up"]],["Recommended approach",["proposed-save-point"]]],
+  nextSteps: [["Before",["before-ineligible"]],["Recommended approach",["proposed-next-steps"]]],
+  channels: [["Before",["before-channel-choice"]],["Recommended approach",["proposed-channel-choice"]]]
+};
+const {group} = Astro.props;
+const columns = groups[group] || [];
+// Keep the text-led study usable until the original redacted PNGs are present.
+const ready = columns.length > 0 && columns.every(([,names]) => names.every(name => existsSync(resolve(process.cwd(),"public",root.slice(1),name+".png"))));
+---
+{ready && <div class="debt-evidence-comparison" data-evidence-group={group}>
+  {columns.map(([label,names]) => <div class="debt-evidence-column">
+    <h4>{label}</h4>
+    <div class="debt-evidence-screens">
+      {names.map(name => { const [width,height,alt,caption] = evidence[name]; return <figure><img src={root+name+".png"} width={width} height={height} alt={alt} loading="lazy"/><figcaption>{caption}</figcaption></figure>; })}
+    </div>
+  </div>)}
+</div>}
+<style>
+.debt-evidence-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-24);margin:var(--spacing-24) 0 var(--spacing-32);align-items:start}
+.debt-evidence-column{min-width:0}
+.debt-evidence-column h4{font-size:var(--type-20);font-weight:700;line-height:1.3;margin:0 0 var(--spacing-16)}
+.debt-evidence-screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:var(--spacing-16);align-items:start}
+.debt-evidence-screens figure{margin:0;min-width:0}
+.debt-evidence-screens img{display:block;width:auto;max-width:100%;height:auto;margin-inline:auto}
+.debt-evidence-screens figcaption{margin-top:var(--spacing-12)}
+@media(max-width:767px){.debt-evidence-comparison{grid-template-columns:1fr;gap:var(--spacing-24)}.debt-evidence-screens{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}}
+</style>
