@@ -12,7 +12,6 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <section class="cs-summary" aria-labelledby="cs-summary-heading"><div class="cs-summary__inner container">
 <h2 id="cs-summary-heading">Project summary</h2>
 <p>I completed this independent design challenge as part of a recruitment process. I reviewed a UK debt advice provider's public entry journey, from social media to account creation, and explored how it could better support people experiencing financial difficulty. I identified a change in tone as customers entered the eligibility journey. I later learned that this coincided with the handover from marketing to the advice team. I recommended a more continuous service that adapts to people's circumstances, gives them control over how they seek support and offers useful next steps even when they do not qualify for the provider's services.</p>
-<p>The concepts were not implemented or tested with customers.</p>
 </div></section>
 <aside class="confidentiality-note" aria-label="Confidentiality note"><p>The organisation's name and logo have been obscured.</p></aside>
 <section class="cs-phase" aria-labelledby="scope"><div class="container"><h2 id="scope">Why the entry journey?</h2><div class="cs-phase__body">
@@ -22,11 +21,11 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <p>I mapped the existing screens and annotated the journey in FigJam, including the route for people who did not qualify. I then mapped two other providers' journeys in the same way to compare approaches to gathering information, explaining next steps and presenting support options. The comparison gave me a reference point for questioning the existing journey rather than treating its structure as fixed.</p>
 <figure class="debt-evidence"><ol class="debt-sequence" role="list"><li><strong>Social media and landing page</strong><p>Reassuring messaging encourages people to seek advice.</p></li><li><strong>Choose how to get advice</strong><p>Online and telephone options are introduced, but the telephone route appears further down the page.</p></li><li><strong>Debt amount and creditor count</strong><p>Fixed ranges and contact permissions are presented before sign-up.</p></li><li><strong>Eligibility decision</strong><p>People either reach account creation or an alternative route if they do not qualify.</p></li></ol><figcaption>Current entry journey.</figcaption></figure>
 <h3>Understanding the constraints</h3>
-<p>Without access to customer research, I used desk research, competitor journeys, published customer stories and FCA guidance on vulnerability. I used FigJam to organise the material and AI assistance to help source and summarise information.</p>
-<p>I also needed to account for potential technical constraints during a digital transformation, limited design capacity and the need for brand and compliance review. I did not have access to the technical architecture or internal policies to verify those constraints.</p>
+<p>My research drew on competitor journeys, published customer stories and FCA guidance on vulnerability. I used FigJam to organise the material and AI assistance to help source and summarise information.</p>
+<p>I considered how the recommendations could fit within a digital transformation programme, taking account of technical constraints, design capacity, brand and compliance requirements.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="people"><div class="container"><h2 id="people">Designing for different starting points</h2><div class="cs-phase__body">
-<p>I created three provisional personas from secondary research and publicly available customer stories. They helped me explore different attitudes to debt, uncertainty and seeking advice. I would validate these needs with customers during discovery.</p>
+<p>I created three provisional personas from secondary research and publicly available customer stories. They helped me explore different attitudes to debt, uncertainty and seeking advice. I used the personas to explore how the service could respond to different customer needs.</p>
 <div class="debt-personas">
 <section aria-labelledby="persona-private"><h3 id="persona-private">Ready to act, but alone</h3><p>Someone managing debt privately after a relationship ended. They may be ready to seek help but worried about being judged or having to disclose their situation.</p><p><strong>Design consideration:</strong> reassurance, privacy and control over contact.</p></section>
 <section aria-labelledby="persona-practical"><h3 id="persona-practical">Looking for clarity before committing</h3><p>Someone who has been managing repayments methodically but is struggling to make progress. They want to understand their options before signing up.</p><p><strong>Design consideration:</strong> clear explanations and useful information before commitment.</p></section>
@@ -63,7 +62,6 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <li><strong>Ineligible customers:</strong> the route for people who did not qualify presented a loan option rather than clear signposting to free debt support. I questioned whether that met their immediate need.</li>
 </ul>
 <p>I also recorded positive and negative aspects at each stage of the journey, rather than assuming everything needed changing. The reassuring introduction was a strength worth preserving.</p>
-<p>Analytics and customer research would help establish where people abandon the journey and why.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="definition"><div class="container"><h2 id="definition">From a screener to a conversation</h2><div class="cs-phase__body">
 <p>The handover highlighted two different purposes within the entry journey: encouraging people to seek help and establishing what support the provider could offer. I wanted to connect them by helping customers understand their situation while gathering the information the service genuinely needed.</p>
@@ -75,7 +73,7 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <li>Offer useful next steps to people who do not qualify for the provider's services.</li>
 </ul>
 <p>In FigJam, I brought the problem statement, how-might-we questions, design opportunities, assumptions and constraints together. I identified four areas to validate: compliance requirements, contact centre insight, analytics and user testing.</p>
-<p>I assumed that many customers arrived on mobile from paid social media, that the tone shift and early account creation could contribute to abandonment, and that online and telephone journeys could be better connected. Each assumption needed validation. In particular, there could be valid regulatory or technical reasons for collecting identity early.</p>
+<p>I assumed that many customers arrived on mobile from paid social media, that the tone shift and early account creation could contribute to abandonment, and that online and telephone journeys could be better connected. I prioritised these questions for further discovery, including the reasons for collecting identity at that stage.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="concept"><div class="container"><h2 id="concept">Designing continuity across the service</h2><div class="cs-phase__body">
 <p>I explored four changes to the way the service could work: understand people before qualifying them, let them decide when to commit, offer useful next steps even when they do not qualify, and make the choice of support channel clearer. The interface concepts illustrate these recommendations.</p>
@@ -91,7 +89,7 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <DebtAdviceEvidence group="qualification" />
 <h3>Delivering value before commitment</h3>
 <p>I considered capturing email early, later, or only after the customer had received something useful. The concept included an optional save point when someone tried to leave, with a debt factsheet they could take away. Customers who wanted to continue could then enter the existing sign-up journey.</p>
-<p>I'd need to test whether this save point was discoverable on mobile and whether asking for an email at that moment felt helpful rather than intrusive. Consent, data retention and the content of any factsheet would need agreement with compliance.</p>
+<p>The aim was to give customers control over when they commit. I'd work with compliance to agree how the optional save point handles consent, contact details and the factsheet.</p>
 <DebtAdviceEvidence group="commitment" />
 <h3>Helping people who don't qualify</h3>
 <p>I explored a different outcome for people who could not access the provider's debt solutions. Rather than end the journey with rejection, the concept acknowledged their situation and signposted free alternatives. Nobody should leave feeling that there is no help available.</p>
@@ -112,7 +110,7 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <li><strong>Compliance:</strong> review question sequence, permissions, reassurance, eligibility and signposting in light of applicable requirements, including Consumer Duty and FCA vulnerability guidance.</li>
 </ul>
 <h3>Making the handover useful</h3>
-<p>I would explore how information gathered online could support advisers without requiring customers to repeat everything. The original challenge did not establish what advisers received or how their systems worked, so I would map those backstage processes with the people responsible before proposing changes.</p>
+<p>I would explore how information gathered online could support advisers without requiring customers to repeat everything. Mapping the backstage processes with advisers would help establish how customer information could follow them between channels.</p>
 <div class="debt-blueprint">
 <h3>Discovery questions across the service</h3>
 <dl><dt>Customer-facing journey</dt><dd>What does the person need to know before choosing a channel? Where can they say they are unsure?</dd><dt>Adviser handover</dt><dd>Which answers help the adviser prepare, and which questions need to be asked again?</dd><dt>Systems and eligibility</dt><dd>Which decisions are automated, which require human assessment and when is identity genuinely needed?</dd><dt>Governance</dt><dd>What must be reviewed before changing information capture, contact permissions and routes to support?</dd></dl>
@@ -129,8 +127,8 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 </div></div></section>
 <section class="cs-phase" aria-labelledby="reflection"><div class="container"><h2 id="reflection">Reflection</h2><div class="cs-phase__body">
 <p>What interested me about this challenge was the connection between the customer journey and the way the organisation worked. The tone cliff was visible in the interface, but learning that it coincided with a handover between teams reinforced the need to consider the service as a whole.</p>
-<p>The strongest limitation was the lack of primary research. My personas and emotional journey helped me identify questions worth investigating, but they could not tell me how real customers felt. I would not take the concept into development without validating it with customers, advisers, engineering and compliance.</p>
-<p>Looking back, I'd put more emphasis on mapping that handover with both teams, including the information advisers need and how decisions are made. I would use the concepts to facilitate those conversations, rather than treating the designs as the end of the work.</p>
+<p>The research and concepts provided a starting point for conversations with customers, advisers, engineering and compliance about how to make the entry journey more supportive.</p>
+<p>The next step would be to map the handover with both teams, including the information advisers need and how decisions are made. I'd use the concepts to help them agree a shared approach to the entry journey.</p>
 </div></div></section>
 </article>
 </BaseLayout>
