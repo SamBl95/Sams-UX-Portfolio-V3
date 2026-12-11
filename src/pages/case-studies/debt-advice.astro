@@ -2,7 +2,6 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CaseStudyHero from "../../components/CaseStudyHero.astro";
 import DebtAdviceEvidence from "../../components/DebtAdviceEvidence.astro";
-import DebtServiceBlueprint from "../../components/DebtServiceBlueprint.astro";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/images/debt-advice/tone-cliff.png"));
@@ -22,7 +21,6 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 <p>I mapped and annotated the existing journey in FigJam, from the initial marketing touchpoint to sign-up or alternative support.</p>
 <figure class="debt-evidence"><ol class="debt-sequence" role="list"><li><strong>Social media and landing page</strong><p>Reassuring messaging encourages people to seek advice.</p></li><li><strong>Choose how to get advice</strong><p>Online and telephone options are introduced, but the telephone route appears further down the page.</p></li><li><strong>Debt amount and creditor count</strong><p>Fixed ranges and contact permissions are presented before sign-up.</p></li><li><strong>Eligibility decision</strong><p>People either reach account creation or an alternative route if they do not qualify.</p></li></ol><figcaption>Current entry journey.</figcaption></figure>
 <DebtAdviceEvidence group="before" />
-<DebtServiceBlueprint state="before" />
 </div></div></section>
 <section class="cs-phase" aria-labelledby="research"><div class="container"><h2 id="research">Understanding the service and its customers</h2><div class="cs-phase__body">
 <h3>Competitor research</h3>
@@ -101,7 +99,6 @@ const hasOriginalToneCliff = existsSync(resolve(process.cwd(), "public/assets/im
 </div></div></section>
 <section class="cs-phase" aria-labelledby="collaboration"><div class="container"><h2 id="collaboration">Connecting the service behind the scenes</h2><div class="cs-phase__body">
 <p>The handover from marketing to the advice team made it clear why this needed a service-level approach. The recommendations would change when information was gathered, how customers reached an adviser and how the teams shared responsibility for the entry journey. I set out how I would work with the teams involved if the challenge progressed into discovery.</p>
-<DebtServiceBlueprint state="after" />
 <ul class="debt-list" role="list">
 <li><strong>Advisers:</strong> understand what customers find difficult and what information is useful at the beginning of a call.</li>
 <li><strong>Product:</strong> agree the business objectives, prioritise improvements by impact and effort, and plan phased delivery.</li>

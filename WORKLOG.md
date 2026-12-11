@@ -241,3 +241,5 @@ Check live repository files before editing. Record meaningful decisions, commits
 - Added a discreet input-specific hint within the isolated image viewer: Pinch to zoom on touch devices, Click image to zoom on mouse devices. No permanent on-page image labels or extra controls. Development only.
 
 - Refined shared image viewer: mobile and coarse-pointer touch layouts use an opaque edge-to-edge viewport with safe-area-aware close and pinch guidance, full available image width and no backdrop-tap dismissal; desktop retains transparent lightbox and backdrop dismissal. Lock background scrolling while open. Added mobile viewport regression check. Browser chrome remains controlled by the browser; manual device testing outstanding. Development only.
+
+- Removed both retrospective service blueprint illustrations from debt advice at owner's request; retained original journey evidence, analysis, recommendations and organisational responsibilities. No other visual or narrative changes. Development only.
