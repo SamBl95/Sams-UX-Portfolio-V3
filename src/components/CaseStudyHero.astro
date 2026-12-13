@@ -1,16 +1,18 @@
 ---
-interface Props {title:string;organisation:string;role:string;sector:string;intro:string;outcomes:string[];details?:string[][]}
-const {title,organisation,role,intro,details=[]}=Astro.props;
+interface Props {title:string;organisation:string;role:string;sector:string;intro:string;outcomes:string[];details?:string[][];insight?:boolean}
+const {title,organisation,role,intro,details=[],insight=false}=Astro.props;
 ---
 <section class="cs-hero" aria-labelledby="cs-title"><div class="cs-hero__inner container">
-<div class="cs-hero__top"><p><a href="/#work">Back to my work</a></p><span class="cs-swipe-hint">Swipe for next</span></div>
+<div class="cs-hero__top"><p><a href={insight ? "/work#insights" : "/work#case-studies"}>{insight ? "Back to insights" : "Back to case studies"}</a></p><span class="cs-swipe-hint">Swipe for next</span></div>
+{insight && <p class="insight-label">Insight · {organisation}</p>}
 <h1 id="cs-title" class="cs-hero__title">{title}</h1>
 <p class="cs-hero__lede">{intro}</p>
-<dl class="overview"><div><dt>Organisation</dt><dd>{organisation}</dd></div><div><dt>My project role</dt><dd>{role}</dd></div>{details.filter(([label])=>!["timeline","status"].includes(label.trim().toLowerCase())).map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+{!insight && <dl class="overview"><div><dt>Organisation</dt><dd>{organisation}</dd></div><div><dt>My project role</dt><dd>{role}</dd></div>{details.filter(([label])=>!["timeline","status"].includes(label.trim().toLowerCase())).map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}
 <slot />
 
 </div></section>
 <style>
+.insight-label{font-size:var(--type-16);color:var(--color-text-muted);margin-bottom:var(--spacing-8)}
 .cs-hero__inner{width:100%;max-width:none}
 .overview{display:flex;flex-wrap:wrap;gap:var(--spacing-12) var(--spacing-32);padding:0;border:0;margin:0}
 .overview dt{font-size:var(--type-16);color:var(--color-text-muted);font-weight:400}

@@ -10,4 +10,6 @@ export const projects = [
   {slug:"digital-adoption",title:"Encouraging digital adoption without compromising customer choice",organisation:"Santander UK",sector:"Financial services",readTime:"3 min read"},
   {slug:"cassi",title:"Cassi: AI chatbot feedback redesign",organisation:"Santander UK",sector:"Financial services",readTime:"12 min read"},
   {slug:"community",title:"Community support forum redesign",organisation:"Santander UK",sector:"Financial services",readTime:"12 min read"}
-].map(project => ({...project,href:`/case-studies/${project.slug}`}));
+].map(project => ({...project,kind: ["matalan","capita","debt-advice","digital-adoption"].includes(project.slug) ? "insight" : "case-study",href:`/case-studies/${project.slug}`}));
+
+export const insightTitles = {"matalan":"Building a design culture when there isn't one","capita":"Finding opportunities when your access is limited","debt-advice":"When organisational boundaries become customer problems","digital-adoption":"Improving digital adoption without taking away customer choice"};

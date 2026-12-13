@@ -1,5 +1,5 @@
 ---
-import { projects } from "../data/projects.js";
+import { projects, insightTitles } from "../data/projects.js";
 const relatedSummaries = {
   "fraud-reporting": "Turning 18 reporting processes into two clearer journeys.",
   "capita": "Improving a live government service within real-world constraints.",
@@ -14,20 +14,20 @@ const relatedProjects = projects.map(project => ({...project,summary:relatedSumm
 const current = Astro.url.pathname.split("/").filter(Boolean).pop();
 const currentProject = relatedProjects.find(project => project.slug === current);
 const remaining = relatedProjects
-  .filter(project => project.slug !== current)
+  .filter(project => project.slug !== current && project.kind === currentProject?.kind)
   .sort((a, b) => Number(b.sector === currentProject?.sector) - Number(a.sector === currentProject?.sector))
   .slice(0, 3);
 ---
 <section class="next-work" aria-labelledby="next-work-heading">
   <div class="next-work__top">
-    <h2 id="next-work-heading">More case studies</h2>
-    <p class="next-work__all"><a href="/work" aria-label="View all case studies">View all</a></p>
+    <h2 id="next-work-heading">{currentProject?.kind === "insight" ? "More insights" : "More case studies"}</h2>
+    <p class="next-work__all"><a href={currentProject?.kind === "insight" ? "/work#insights" : "/work#case-studies"} aria-label={currentProject?.kind === "insight" ? "View all insights" : "View all case studies"}>View all</a></p>
   </div>
   <div class="next-work__list">
     {remaining.map(project => (
       <article class="next-work__card case-card">
         <p class="next-work__meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p>
-        <h3><a class="case-card__title-link" href={project.href}>{project.title}</a></h3>
+        <h3><a class="case-card__title-link" href={project.href}>{project.kind === "insight" ? insightTitles[project.slug] : project.title}</a></h3>
         <p>{project.summary}</p>
       </article>
     ))}

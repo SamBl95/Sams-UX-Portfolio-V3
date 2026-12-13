@@ -269,3 +269,7 @@ Check live repository files before editing. Record meaningful decisions, commits
 ## 2026-12-13 — Curated homepage and insights
 
 Separate case studies and insights on homepage and work index. Feature i-Exchange and Matalan; show three entries per homepage section. Preserve existing detail URLs and content pending editorial reframing. Development only; build and visual verification pending.
+
+## 2026-12-13 — Insight detail page positioning
+
+Added insight titles and editorial headers, retained original evidence and URLs, and separated related content and swipe navigation by content type. Full lesson-led editorial rewrites and case study standard review remain pending. Development only; build and visual verification pending.
