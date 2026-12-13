@@ -1,6 +1,6 @@
 # AGENTS.md — Services by Sam
 
-Working guidance for anyone (human or AI) editing this portfolio. Updated 9 December 2026.
+Working guidance for anyone (human or AI) editing this portfolio. Updated 13 December 2026.
 
 ## Purpose and voice
 This is Sam Blake's service-design portfolio, currently branded **Services by Sam**. The site should show the quality of the work, the thinking behind decisions, and what Sam is like to collaborate with. Write in Sam's natural, grounded voice: clear, conversational, curious and collaborative. Avoid inflated claims, management-speak, forced slogans, or describing Sam as a head/lead who single-handedly brought everyone together.
@@ -17,6 +17,7 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 - Follow [DESIGN-RULES.md](DESIGN-RULES.md) for the shared visual contract. Use tokens and common case-study styles rather than local overrides.
 
 ## Case study editorial conventions
+- **Required:** use [CASE-STUDY-STANDARD.md](CASE-STUDY-STANDARD.md) when creating or substantially revising any case study. Apply its essential-content and evidence requirements, service design lens and pre-publication checklist. Adapt headings to the actual story; never invent missing evidence.
 - Tell a truthful story: problem/context → evidence and constraints → decisions and collaboration → exploration/validation → implementation → outcomes → reflection, adapting the structure to the project rather than forcing every case study into the same template.
 - Distinguish what Sam personally did from what the wider team delivered. Be precise about his role and seniority.
 - Lead with why the problem mattered and how it was approached, not a wall of metadata or a repetitive executive summary.
@@ -31,12 +32,12 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 - Work index: text-first case study cards; avoid inconsistent thumbnails.
 - About and CV: complementary, not duplicate pages.
 - Footer: dark background matching header, accordion chevrons, with Case studies before About this portfolio.
-- The homepage currently lists six studies. Reducing to three featured studies remains an unapproved idea. A dedicated contact journey and respondent-role feedback question were approved on 9 December 2026. Do not publish an email address until Sam confirms it.
+- The homepage and work index share the ordered project list in src/data/projects.js. Reducing to three featured studies remains an unapproved idea. A dedicated contact journey and respondent-role feedback question were approved on 9 December 2026. Do not publish an email address until Sam confirms it.
 
 ## Case studies and supported claims
 - Santander fraud/scam reporting: consolidated 18 processes into two clearer reporting journeys.
 - Capita: supported GDS assessment preparation, established shared blueprinting standards and independently identified improvements handed to the lead designer for implementation; do not attribute implementation to Sam.
-- Santander i-Exchange: 35% search accuracy improvement; knowledge base handling approximately 5 million annual searches.
+- Santander i-Exchange: 35% search accuracy improvement; 11.7% NPS increase; search volumes halved with stable unique users; estimated 200+ monthly hours saved solely from faster search engine response times, using a conservative per-search estimate. Repeat-search and personalisation benefits were not quantified.
 - Matalan: introducing research, shared design tools and more user-centred ways of working.
 - Santander Cassi: 30% increase in feedback submissions in three weeks.
 - Santander Community: homepage load time halved; approximately 97 colleague hours saved per month.
@@ -51,7 +52,7 @@ Check case study source before changing details or adding new claims.
 - Headshots are circular, with name and role/organisation alongside. Treat NUX as community involvement, not an employer.
 
 ## Code and release workflow
-- GitHub repository: `SamBl95/Sams-UX-Portfolio-V3`, branch `main`; Astro site hosted on Vercel.
+- GitHub repository: `SamBl95/Sams-UX-Portfolio-V3`, branches `development` (preview) and `main` (production); Astro site hosted on Vercel. Work on development first; publish only with Sam's explicit approval.
 - Production domain: https://servicesbysam.com
 - Vercel project: `samsuxv3` in team `sam-blake-s-projects`.
 - Read the current source before editing; preserve existing working behavior, routes and components.

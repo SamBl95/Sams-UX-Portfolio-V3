@@ -9,3 +9,5 @@
 - Approved 4px spacing grid and rem-based 12/16/20/24/32/40/48px typography scale. Avoid decorative italics; Arial primary, serif optional. Preserve user text scaling. Tokens and reference examples added; homepage migration and testing pending.
 
 - 2026-12-09: Standardise all case studies using the approved token scale and shared editorial rhythm; alternating white/mist chapter bands, consistent heading and section spacing. See DESIGN-RULES.md. Specialist evidence layouts remain page-specific.
+
+- 2026-12-13: Adopt CASE-STUDY-STANDARD.md for all new case studies and substantive revisions: seven essential content questions, evidence and outcome integrity, proportionate service design lens and pre-publication checklist. Preserve narrative flexibility and original evidence; do not manufacture retrospective artefacts or enforce a universal heading sequence.

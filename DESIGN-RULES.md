@@ -1,6 +1,6 @@
 # Services by Sam — design rules
 
-Read alongside AGENTS.md, DECISIONS.md and /design-system/. The source of colour, type and spacing primitives is src/styles/tokens.css.
+Read alongside AGENTS.md, [CASE-STUDY-STANDARD.md](CASE-STUDY-STANDARD.md), DECISIONS.md and /design-system/. The source of colour, type and spacing primitives is src/styles/tokens.css.
 
 ## Foundations
 - GDS-inspired, not a GOV.UK clone. Arial, clear hierarchy, accessible focus, content first.
