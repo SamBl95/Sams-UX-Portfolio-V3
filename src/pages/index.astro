@@ -2,6 +2,9 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActionLink from "../components/ActionLink.astro";
 import { projects } from "../data/projects.js";
+const caseStudySlugs = ["i-exchange", "fraud-reporting", "cassi", "community"];
+const insightSlugs = ["matalan", "debt-advice", "digital-adoption", "capita"];
+const insightTitles = {"matalan":"Building a design culture when there isn't one","debt-advice":"When organisational boundaries become customer problems","digital-adoption":"Improving digital adoption without taking away customer choice","capita":"Finding opportunities when your access is limited"};
 const homeSummaries = {
   "fraud-reporting": "A small guidance update led to the redesign of fraud reporting, reducing 18 processes to two clearer journeys.",
   "capita": "Finding practical improvements to a live government service while supporting the team through GDS assessment preparation.",
@@ -31,15 +34,26 @@ const homeSummaries = {
 <section id="work" aria-labelledby="work-title" class="home-work">
 <div class="shell">
 
-<h2 id="work-title">Selected work</h2>
+<h2 id="work-title">Case studies</h2>
 <div class="case-study-grid">
-{projects.map((project) => (
-<article class="project-card case-card"><p class="project-meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{project.title}</a></h3><p>{homeSummaries[project.slug]}</p></article>
-))}
+{caseStudySlugs.slice(0,3).map((slug, index) => {
+ const project = projects.find(item => item.slug === slug);
+ return <article class:list={["project-card","case-card",{"featured-card":index === 0}]}><p class="project-meta case-card__meta">{index === 0 && <strong>Featured case study · </strong>}{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{project.title}</a></h3><p>{homeSummaries[slug]}</p></article>;
+})}
 </div>
-
+<p class="section-link"><a href="/work#case-studies">View all case studies</a></p>
 </div>
 </section>
+<section id="insights" aria-labelledby="insights-title" class="home-work"><div class="shell">
+<h2 id="insights-title">Insights</h2>
+<div class="case-study-grid">
+{insightSlugs.slice(0,3).map((slug, index) => {
+ const project = projects.find(item => item.slug === slug);
+ return <article class:list={["project-card","case-card",{"featured-card":index === 0}]}><p class="project-meta case-card__meta">{index === 0 && <strong>Featured insight · </strong>}{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{insightTitles[slug]}</a></h3><p>{homeSummaries[slug]}</p></article>;
+})}
+</div>
+<p class="section-link"><a href="/work#insights">View all insights</a></p>
+</div></section>
 <section id="about" aria-labelledby="about-title" class="home-about">
 <div class="shell">
 
@@ -105,6 +119,11 @@ section > .shell > :last-child { margin-bottom: 0; }
 
 .project-card h3{font-size:clamp(1.3rem,2.2vw,1.6rem);margin:0 0 .75rem}
 
+.home-work .featured-card{grid-column:1/-1;background:#172b40;color:#fff;padding:var(--spacing-32)}
+.home-work .featured-card h3{font-size:clamp(1.6rem,3vw,2rem)}
+.home-work .featured-card a,.home-work .featured-card .project-meta{color:#fff}
+.home-work .featured-card a:focus-visible{color:#172b40;background:#ffdd00}
+.section-link{margin-top:var(--spacing-24)}
 .project-card>p:last-child{margin-bottom:0}
 .home-about,.home-feedback{width:100%;max-width:none}
 .home-feedback p{margin-bottom:1.25rem}

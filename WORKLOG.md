@@ -265,3 +265,7 @@ Check live repository files before editing. Record meaningful decisions, commits
 - 2026-12-13: Created CASE-STUDY-STANDARD.md following the service design portfolio benchmark and Sam's request. Linked from AGENTS.md and DESIGN-RULES.md; recorded decision in DECISIONS.md. Updated outdated branch/order guidance and recorded owner-confirmed i-Exchange metric attribution. Documentation only; no published page changes or deployment.
 
 - 2026-12-13: Documentation maintenance pass. Added task-specific reading order to AGENTS.md, reconciled contact and historical deployment guidance, refreshed BACKLOG.md around eight-study assessment and open assurance/research tasks, clarified historical DECISIONS and SERVICE-IMPROVEMENT status, and updated selected SERVICE-STANDARD implementation statements against repository tree and worklog. Preserved CASE-STUDY-STANDARD.md, visual rules, research guidance and historical worklog. Documentation only; no site source changes, build, live verification or production release performed.
+
+## 2026-12-13 — Curated homepage and insights
+
+Separate case studies and insights on homepage and work index. Feature i-Exchange and Matalan; show three entries per homepage section. Preserve existing detail URLs and content pending editorial reframing. Development only; build and visual verification pending.

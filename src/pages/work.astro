@@ -1,6 +1,9 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { projects as caseStudies } from "../data/projects.js";
+const caseStudySlugs = ["i-exchange", "fraud-reporting", "cassi", "community"];
+const insightSlugs = ["matalan", "debt-advice", "digital-adoption", "capita"];
+const insightTitles = {"matalan":"Building a design culture when there isn't one","debt-advice":"When organisational boundaries become customer problems","digital-adoption":"Improving digital adoption without taking away customer choice","capita":"Finding opportunities when your access is limited"};
 const descriptions = {
   "fraud-reporting": {summary:"A small guidance update uncovered a much bigger problem. I mapped a fragmented reporting experience, brought colleagues into the process and helped replace 18 interconnected processes with two clearer journeys.",skills:["Service design","User research","Journey mapping","Stakeholder management","Usability testing"]},
   "capita": {summary:"Mapping a government service for assessment preparation and identifying improvements that needed no additional development.",skills:["Service blueprinting","Journey mapping","Expert review","SEO","Stakeholder collaboration"]},
@@ -17,20 +20,23 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
 <section aria-labelledby="work-heading" class="work-intro">
   <h1 id="work-heading">My work</h1>
   <p class="lead">Problems I've helped untangle, people I've worked with and design challenges I've explored.</p>
-  <p>These projects span government services, financial services and retail. Each case study explains the challenge, my contribution and what happened next.</p>
+  <p>These projects span government services, financial services and retail. Case studies explain my contribution to service improvements. Insights explore what I've learned through my work.</p>
 </section>
-<section aria-label="Case studies" class="work-list">
-  {projects.map((project) => (
+{[{id:"case-studies",title:"Case studies",slugs:caseStudySlugs},{id:"insights",title:"Insights",slugs:insightSlugs}].map(group => (
+<section id={group.id} aria-labelledby={`${group.id}-heading`} class="work-list">
+  <h2 id={`${group.id}-heading`}>{group.title}</h2>
+  {group.slugs.map(slug => projects.find(project => project.slug === slug)).map((project) => (
     <article class="work-card case-card">
       <div class="work-card__content">
         <p class="work-card__meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.sector} <span aria-hidden="true">·</span> {project.readTime}</p>
-        <h2><a class="case-card__title-link" href={project.href}>{project.title}</a></h2>
+        <h3><a class="case-card__title-link" href={project.href}>{group.id === "insights" ? insightTitles[project.slug] : project.title}</a></h3>
         <p>{project.summary}</p>
         <div class="work-card__skills"><p class="work-card__skills-label">Key skills</p><ul aria-label="Key skills used" role="list">{project.skills.map(skill => <li>{skill}</li>)}</ul></div>
       </div>
     </article>
   ))}
 </section>
+))}
 </BaseLayout>
 <style>
 .work-intro {
@@ -54,7 +60,7 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
   padding: 1.6rem 1.75rem;
 }
 
-.work-card h2 {
+.work-card h3 {
   font-size: clamp(1.35rem, 2.5vw, 1.85rem);
   line-height: 1.25;
   margin: 0 0 .8rem;
