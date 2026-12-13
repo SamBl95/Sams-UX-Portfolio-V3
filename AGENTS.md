@@ -2,6 +2,13 @@
 
 Working guidance for anyone (human or AI) editing this portfolio. Updated 13 December 2026.
 
+## Start here — reading order
+- Read this file and [BACKLOG.md](BACKLOG.md) at the start of a new working conversation.
+- For visual changes, read [DESIGN-RULES.md](DESIGN-RULES.md); for case study work, read [CASE-STUDY-STANDARD.md](CASE-STUDY-STANDARD.md) in full and inspect the relevant current source.
+- Consult [DECISIONS.md](DECISIONS.md) for approved rationale and the latest relevant entries in [WORKLOG.md](WORKLOG.md) for implementation history. Read older entries only when investigating a specific change.
+- For portfolio research and improvement, use [DISCOVERY.md](DISCOVERY.md), [RESEARCH-GUIDE.md](RESEARCH-GUIDE.md), [SERVICE-STANDARD.md](SERVICE-STANDARD.md) and [SERVICE-IMPROVEMENT.md](SERVICE-IMPROVEMENT.md).
+- BACKLOG owns current open work; WORKLOG is historical, not a current status dashboard. Verify source and deployment status independently. Do not duplicate specialist rules in new documents.
+
 ## Purpose and voice
 This is Sam Blake's service-design portfolio, currently branded **Services by Sam**. The site should show the quality of the work, the thinking behind decisions, and what Sam is like to collaborate with. Write in Sam's natural, grounded voice: clear, conversational, curious and collaborative. Avoid inflated claims, management-speak, forced slogans, or describing Sam as a head/lead who single-handedly brought everyone together.
 
@@ -32,7 +39,7 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 - Work index: text-first case study cards; avoid inconsistent thumbnails.
 - About and CV: complementary, not duplicate pages.
 - Footer: dark background matching header, accordion chevrons, with Case studies before About this portfolio.
-- The homepage and work index share the ordered project list in src/data/projects.js. Reducing to three featured studies remains an unapproved idea. A dedicated contact journey and respondent-role feedback question were approved on 9 December 2026. Do not publish an email address until Sam confirms it.
+- The homepage and work index share the ordered project list in src/data/projects.js. Reducing to three featured studies remains an unapproved idea. A dedicated contact journey and respondent-role feedback question were approved on 9 December 2026. The contact page subsequently gained a Web3Forms alternative beneath the primary LinkedIn CTA; actual inbox receipt requires owner confirmation. Do not publish an email address until Sam confirms it.
 
 ## Case studies and supported claims
 - Santander fraud/scam reporting: consolidated 18 processes into two clearer reporting journeys.
@@ -42,6 +49,8 @@ This is Sam Blake's service-design portfolio, currently branded **Services by Sa
 - Santander Cassi: 30% increase in feedback submissions in three weeks.
 - Santander Community: homepage load time halved; approximately 97 colleague hours saved per month.
 Check case study source before changing details or adding new claims.
+
+- Digital adoption and independent debt advice challenge are also part of the eight-study portfolio. Consult their current source and evidence before changing claims.
 
 ## Logos and testimonials
 - Original V2 assets were migrated from `SamBl95/Sams-UX-Portfolio` into V3:
@@ -58,7 +67,7 @@ Check case study source before changing details or adding new claims.
 - Read the current source before editing; preserve existing working behavior, routes and components.
 - Make focused commits with descriptive messages. Avoid empty commits to trigger deployments.
 - **A GitHub commit is not proof of a live deployment.** Verify Vercel's deployed commit and the site before saying changes are live.
-- As of 9 December 2026, Vercel deployment attempts had hit a daily limit and some changes were not yet live. Re-check rather than assuming the issue persists.
+- Historical deployment limits and verification gaps are recorded in WORKLOG.md. Check current Vercel status rather than treating historical issues as active blockers.
 - Keep `WORKLOG.md` current after meaningful changes. Document what was committed separately from what is verified deployed.
 - Never store tokens, API keys or secrets in these files.
 

@@ -1,14 +1,21 @@
-# Backlog
+# Backlog — current open work
 
-- [x] Agree visual direction and palette.
-- [x] Extract shared layout, components and style tokens; add design-system reference page.
-- [ ] Verify build, visual parity, keyboard navigation and accessibility.
-- [ ] Interview recruiters and hiring managers; validate user needs.
-- [ ] Define information architecture and success measures.
-- [ ] Develop and validate case studies.
-- [ ] Review confidentiality, privacy, performance and reliability before launch.
+Reviewed 13 December 2026. This is the active task list, not a history of delivery. See WORKLOG.md for completed changes and verification limitations. Priorities below are proposed working order, not new scope approval.
 
-- [ ] Review and improve case-study image lightbox across all studies: full-resolution zoom/pan, touch and keyboard navigation, focus/escape, screen reader announcements, descriptive captions, long screenshots and diagrams, responsive sizing and performance. Prototype and test with keyboard, TalkBack/VoiceOver, 200% text and 400% browser zoom; preserve existing page navigation. Isolated image viewer implemented; automated checks cover keyboard, focus restoration, mobile viewport and decorative-image exclusion. Physical-device gesture and assistive technology checks remain open.
+## Next: case study quality
+- [ ] Assess all eight studies against CASE-STUDY-STANDARD.md: fraud reporting, Capita, i-Exchange, debt advice, Matalan, digital adoption, Cassi and Community. Separate communication gaps, missing evidence and future capability opportunities. Agree changes before rewriting.
+- [ ] Gather additional original evidence for Matalan and Community; avoid unverified outcomes.
+- [ ] Check consistency of outcome claims across case studies, shared project data, website CV and downloadable CV. Verify the PDF content and download.
 
-- [ ] Validate current site with physical Android/iOS devices, TalkBack/VoiceOver, 200% text and 400% browser zoom. Check anchored pinch, panning, browser back behaviour and focus order; log device/browser and results.
-- [ ] Gather hiring-manager feedback and additional original evidence for Matalan and Community; avoid adding unverified outcomes.
+## Assurance
+- [ ] Verify latest development build and regression results; review visual parity, heading hierarchy, responsive layouts and keyboard access.
+- [ ] Validate on physical Android/iOS devices, TalkBack/VoiceOver, 200% text and 400% browser zoom. Check image viewer anchored pinch, panning, browser back behaviour, focus order, long diagrams and captions. Viewer implementation and automated coverage exist; physical-device and assistive technology checks remain open.
+- [ ] Confirm real contact inbox receipt, feedback storage, privacy/retention decisions, confidentiality and performance. Review spam protection and reliability.
+- [ ] Verify deployed commit and live behaviour when production release is explicitly approved.
+
+## Research and improvement
+- [ ] Interview recruiters and hiring managers and observe portfolio tasks; validate discovery hypotheses and information architecture.
+- [ ] Establish success measures and baseline; confirm analytics availability with owner.
+- [ ] Review code licence, third-party assets and lightweight incident/monitoring process.
+
+Visual direction, shared tokens/components, design-system reference, case study structure and eight case study pages are implemented in source; this does not imply user validation or live verification.

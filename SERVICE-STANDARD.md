@@ -1,6 +1,6 @@
 # Service Standard — working evidence
 
-Informal self-assessment, not formal compliance. Reference: https://www.gov.uk/service-manual/service-standard. Updated 9 December 2026. See SERVICE-IMPROVEMENT.md for actions.
+Informal self-assessment, not formal compliance. Reference: https://www.gov.uk/service-manual/service-standard. Initially updated 9 December 2026; selected implementation statements reconciled 13 December 2026. See SERVICE-IMPROVEMENT.md for actions.
 
 ## 1. Understand users and their needs
 I have identified recruitment audiences and documented hypotheses about their needs. I am collecting feedback by self-reported role; interviews and observed usability sessions are still to come.
@@ -33,7 +33,7 @@ Feedback is designed to request no names or emails, validate inputs and store re
 I intend to use qualitative feedback as the main evidence, supported by aggregate analytics and task observations. There is no established baseline yet, and I will not publish misleading scores from small samples.
 
 ## 11. Choose the right tools and technology
-Astro, GitHub and Vercel suit a content-led portfolio. Reproducible builds and dependency maintenance are improvements I still need to make.
+Astro, GitHub and Vercel suit a content-led portfolio. A lockfile and npm ci workflow are present in the repository. Current CI results and ongoing dependency maintenance still need verification.
 
 ## 12. Make new source code open
 The source repository is public. An explicit code licence and review of third-party assets are still needed.
@@ -42,4 +42,4 @@ The source repository is public. An explicit code licence and review of third-pa
 I use shared design tokens, reusable components, standard HTML and familiar interaction patterns, influenced by GOV.UK. The design system is available to explore.
 
 ## 14. Operate a reliable service
-I use managed hosting, separate development previews and version-controlled releases. Repeatable regression checks, monitoring and a lightweight incident process are next steps.
+I use managed hosting, separate development previews and version-controlled releases. Repeatable regression checks are implemented; current results, monitoring and a lightweight incident process still need review.
