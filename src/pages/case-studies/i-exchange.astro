@@ -2,18 +2,26 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CaseStudyHero from "../../components/CaseStudyHero.astro";
 ---
-<BaseLayout title="i-Exchange knowledge base overhaul | Samuel Blake" description="Redesigning Santander's i-Exchange knowledge base, improving search accuracy by 35% and saving colleagues an estimated 200 or more hours a month."><article class="case-study">
+<BaseLayout title="i-Exchange knowledge base overhaul | Samuel Blake" description="Redesigning Santander's i-Exchange knowledge base, improving search accuracy by 35% and saving colleagues an estimated 200 or more hours a month through faster search alone."><article class="case-study">
 
     
 
-    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["Improved search accuracy by 35% across a knowledge base handling five million annual searches.","Saved colleagues an estimated 200 or more hours each month."]} details={[["Timeline","12 months"]]}>
+    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["Improved search accuracy by 35% across a knowledge base handling five million annual searches.","Faster search alone saved colleagues an estimated 200 or more hours each month."]} details={[["Timeline","12 months"]]}>
 
 
 </CaseStudyHero>
 <section class="cs-summary" aria-labelledby="cs-summary-heading">
   <div class="cs-summary__inner container">
     <h2 id="cs-summary-heading">Project summary</h2>
-    <p>Every time a colleague struggled to find a banking process, a customer had to wait longer for support. My research revealed two major pain points: trouble with the search engine and difficulty finding relevant content. Over 12 months, I secured international approval for a new search engine, introduced personalisation and redesigned the experience. Search accuracy improved by 35%, and the changes saved colleagues an estimated 200 or more hours a month.</p>
+    <p>For a website called Information Exchange, finding information was surprisingly difficult.</p>
+    <p>As the sole designer, with no additional research budget, I spent a year working with colleagues across Santander to change that. My research identified two fundamental problems:</p>
+    <ul role="list" class="ie-summary-problems">
+      <li>Colleagues struggled to find information quickly because the search engine couldn't reliably interpret their queries or accommodate simple mistakes.</li>
+      <li>Colleagues struggled to find information relevant to their role, having to repeatedly filter and navigate through thousands of unrelated articles.</li>
+    </ul>
+    <p>I built a business case for better search technology, secured international approval for its deployment and designed a more personalised experience. Through workshops, iterative prototyping and 4,000 manual test searches, I validated the changes before delivering them through incremental releases.</p>
+    <p>Search accuracy improved by 35%, NPS increased by 11.7% and search volumes halved. With unique user numbers remaining stable, our hypothesis was that colleagues were finding what they needed more quickly.</p>
+    <p>The faster search engine alone saved an estimated 200 or more hours each month, without accounting for the potential time savings from fewer repeat searches or personalisation.</p>
   </div>
 </section>
 
@@ -318,19 +326,19 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </li>
             <li class="cs-metric-grid__item">
               <p class="cs-metric-grid__label">NPS uplift in one year</p>
-              <p class="cs-metric-grid__value">12%</p>
+              <p class="cs-metric-grid__value">11.7%</p>
               <p class="cs-metric-grid__body">A long-declining satisfaction trend reversed after the search and personalisation changes went live.</p>
             </li>
             <li class="cs-metric-grid__item">
               <p class="cs-metric-grid__label">Estimated hours saved every month</p>
               <p class="cs-metric-grid__value">200+</p>
-              <p class="cs-metric-grid__body">Fewer repeat searches and saved audience defaults reduced colleague effort across branch and contact centre teams.</p>
+              <p class="cs-metric-grid__body">Estimated time saved through faster search engine response times alone, excluding fewer repeat searches and personalisation.</p>
             </li>
           </ul>
 
           <div class="cs-phase__body">
-            <p>Once the AI search engine deployed, total search queries fell rapidly, suggesting colleagues were finding what they needed with fewer repeat searches. Spellcheck, suggestions and machine learning were in use, and the analytics dashboard helped content teams identify search trends and knowledge gaps.</p>
-            <p>Saved audiences reached 50% adoption in the first month without mandatory training and almost immediately tripled filtered searches. Santander estimated at least 120 hours saved per month from this feature alone, excluding potential benefits for customers, errors and cognitive load.</p>
+            <p>After the AI search engine was deployed, search volumes fell by 50%, while the number of unique users remained stable. Our hypothesis was that colleagues were finding what they needed more quickly, with fewer repeat searches. Spellcheck, suggestions and machine learning were in use, and the analytics dashboard helped content teams identify search trends and knowledge gaps.</p>
+            <p>Saved audiences reached 50% adoption in the first month without mandatory training and almost immediately tripled filtered searches. We had not quantified the additional time savings from fewer repeat searches or personalisation. The estimated 200 or more hours saved each month relates solely to the faster search engine.</p>
             
 
             <p>Over the 12-month period, i-Exchange NPS increased by 11.7%, turning around a long-declining trend and bringing user sentiment back on track.</p>
@@ -537,4 +545,6 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .ie-design-notes{list-style:disc;padding-left:var(--spacing-24);margin:var(--spacing-16) 0 var(--spacing-24)}
 .case-study .ie-design-notes li+li{margin-top:var(--spacing-8)}
 @media(max-width:700px){.case-study .ie-iteration-pair,.case-study .ie-comparison .comparison-pair{grid-template-columns:1fr;gap:var(--spacing-24)}}
+.case-study .ie-summary-problems{list-style:disc;padding-left:var(--spacing-24);margin:var(--spacing-12) 0 var(--spacing-20)}
+.case-study .ie-summary-problems li+li{margin-top:var(--spacing-8)}
 </style>
