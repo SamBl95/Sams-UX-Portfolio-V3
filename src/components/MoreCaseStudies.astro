@@ -20,8 +20,8 @@ const remaining = relatedProjects
 ---
 <section class="next-work" aria-labelledby="next-work-heading">
   <div class="next-work__top">
-    <h2 id="next-work-heading">{currentProject?.kind === "insight" ? "More insights" : "More case studies"}</h2>
-    <p class="next-work__all"><a href={currentProject?.kind === "insight" ? "/work#insights" : "/work#case-studies"} aria-label={currentProject?.kind === "insight" ? "View all insights" : "View all case studies"}>View all</a></p>
+    <h2 id="next-work-heading">{currentProject?.kind === "insight" ? "More learnings" : "More case studies"}</h2>
+    <p class="next-work__all"><a href={currentProject?.kind === "insight" ? "/work#learnings" : "/work#case-studies"} aria-label={currentProject?.kind === "insight" ? "View all learnings" : "View all case studies"}>View all</a></p>
   </div>
   <div class="next-work__list">
     {remaining.map(project => (

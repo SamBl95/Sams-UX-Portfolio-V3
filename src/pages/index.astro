@@ -44,22 +44,22 @@ const homeSummaries = {
 <p class="section-link"><a href="/work#case-studies">View all case studies</a></p>
 </div>
 </section>
-<section id="insights" aria-labelledby="insights-title" class="home-work"><div class="shell">
-<h2 id="insights-title">Insights</h2>
+<section id="learnings" aria-labelledby="learnings-title" class="home-work"><div class="shell">
+<h2 id="learnings-title">Learnings</h2>
 <div class="case-study-grid">
 {insightSlugs.slice(0,3).map((slug, index) => {
  const project = projects.find(item => item.slug === slug);
- return <article class:list={["project-card","case-card",{"featured-card":index === 0}]}><p class="project-meta case-card__meta">{index === 0 && <strong>Featured insight · </strong>}{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{insightTitles[slug]}</a></h3><p>{homeSummaries[slug]}</p></article>;
+ return <article class:list={["project-card","case-card",{"featured-card":index === 0}]}><p class="project-meta case-card__meta">{index === 0 && <strong>Featured learning · </strong>}{project.organisation} <span aria-hidden="true">·</span> {project.readTime}</p><h3><a class="case-card__title-link" href={project.href}>{insightTitles[slug]}</a></h3><p>{homeSummaries[slug]}</p></article>;
 })}
 </div>
-<p class="section-link"><a href="/work#insights">View all insights</a></p>
+<p class="section-link"><a href="/work#learnings">View all learnings</a></p>
 </div></section>
 <section id="about" aria-labelledby="about-title" class="home-about">
 <div class="shell">
 
 <h2 id="about-title">How I work</h2>
 <p>I ask a lot of questions. I like to understand why things work the way they do, who they affect and whether we're solving the right problem before jumping into design.</p>
-<p>I enjoy working with people across different disciplines, particularly those who deliver services day to day. They often have valuable insights that can be overlooked when decisions are made elsewhere.</p>
+<p>I enjoy working with people across different disciplines, particularly those who deliver services day to day. They often have valuable learnings that can be overlooked when decisions are made elsewhere.</p>
 <p>I'm a big believer in making the most of what's already available. Improving a service doesn't always require new technology, more investment or a complete redesign. Sometimes it's about changing how people, processes and existing systems work together.</p>
 <p>I use research to challenge assumptions, build confidence in decisions and make a case for change.</p>
 <p><strong>Got a complex problem that needs a fresh perspective?</strong></p>

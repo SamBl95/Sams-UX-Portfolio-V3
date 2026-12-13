@@ -273,3 +273,7 @@ Separate case studies and insights on homepage and work index. Feature i-Exchang
 ## 2026-12-13 — Insight detail page positioning
 
 Added insight titles and editorial headers, retained original evidence and URLs, and separated related content and swipe navigation by content type. Full lesson-led editorial rewrites and case study standard review remain pending. Development only; build and visual verification pending.
+
+## 2026-12-13 — Rename Insights to Learnings
+
+Owner requested Learnings as the public content category. Updated labels and section links; retained detail URLs and internal content classification. Development only; verification pending.

@@ -3,8 +3,8 @@ interface Props {title:string;organisation:string;role:string;sector:string;intr
 const {title,organisation,role,intro,details=[],insight=false}=Astro.props;
 ---
 <section class="cs-hero" aria-labelledby="cs-title"><div class="cs-hero__inner container">
-<div class="cs-hero__top"><p><a href={insight ? "/work#insights" : "/work#case-studies"}>{insight ? "Back to insights" : "Back to case studies"}</a></p><span class="cs-swipe-hint">Swipe for next</span></div>
-{insight && <p class="insight-label">Insight · {organisation}</p>}
+<div class="cs-hero__top"><p><a href={insight ? "/work#learnings" : "/work#case-studies"}>{insight ? "Back to learnings" : "Back to case studies"}</a></p><span class="cs-swipe-hint">Swipe for next</span></div>
+{insight && <p class="insight-label">Learning · {organisation}</p>}
 <h1 id="cs-title" class="cs-hero__title">{title}</h1>
 <p class="cs-hero__lede">{intro}</p>
 {!insight && <dl class="overview"><div><dt>Organisation</dt><dd>{organisation}</dd></div><div><dt>My project role</dt><dd>{role}</dd></div>{details.filter(([label])=>!["timeline","status"].includes(label.trim().toLowerCase())).map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}

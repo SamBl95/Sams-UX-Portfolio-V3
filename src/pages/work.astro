@@ -20,16 +20,16 @@ const projects = caseStudies.map(project => ({...project,...descriptions[project
 <section aria-labelledby="work-heading" class="work-intro">
   <h1 id="work-heading">My work</h1>
   <p class="lead">Problems I've helped untangle, people I've worked with and design challenges I've explored.</p>
-  <p>These projects span government services, financial services and retail. Case studies explain my contribution to service improvements. Insights explore what I've learned through my work.</p>
+  <p>These projects span government services, financial services and retail. Case studies explain my contribution to service improvements. Learnings explore what I've learned through my work.</p>
 </section>
-{[{id:"case-studies",title:"Case studies",slugs:caseStudySlugs},{id:"insights",title:"Insights",slugs:insightSlugs}].map(group => (
+{[{id:"case-studies",title:"Case studies",slugs:caseStudySlugs},{id:"learnings",title:"Learnings",slugs:insightSlugs}].map(group => (
 <section id={group.id} aria-labelledby={`${group.id}-heading`} class="work-list">
   <h2 id={`${group.id}-heading`}>{group.title}</h2>
   {group.slugs.map(slug => projects.find(project => project.slug === slug)).map((project) => (
     <article class="work-card case-card">
       <div class="work-card__content">
         <p class="work-card__meta case-card__meta">{project.organisation} <span aria-hidden="true">·</span> {project.sector} <span aria-hidden="true">·</span> {project.readTime}</p>
-        <h3><a class="case-card__title-link" href={project.href}>{group.id === "insights" ? insightTitles[project.slug] : project.title}</a></h3>
+        <h3><a class="case-card__title-link" href={project.href}>{group.id === "learnings" ? insightTitles[project.slug] : project.title}</a></h3>
         <p>{project.summary}</p>
         <div class="work-card__skills"><p class="work-card__skills-label">Key skills</p><ul aria-label="Key skills used" role="list">{project.skills.map(skill => <li>{skill}</li>)}</ul></div>
       </div>
