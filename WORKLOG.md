@@ -302,3 +302,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Confirmed green borders embedded in three original story JPEGs. Added lossless SVG viewport crops (3 source pixels per edge), preserving originals and updating displayed dimensions and illustration alt text. Browser verification outstanding; development only.
 
 - Revised i-Exchange discovery framing and approved user-needs subsection: full knowledge base users, specialist and generalist frontline roles, learning and cross-team process lookup. Removed unverified filtered-search statistic pending original data. Development only; build and visual checks outstanding.
+
+- Updated approved i-Exchange summary to distinguish wider service NPS from search and saved audience outcomes. Clarified sole design and research responsibility, lead researcher coaching and planning support, and first-person attribution in discovery. Retain collective language for genuine collaboration. Development only; rendered checks outstanding.
