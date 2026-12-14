@@ -163,14 +163,15 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 </figure>
 <p>A better search engine would help colleagues find information, but it wouldn't account for the different information needs I'd identified during discovery.</p>
 </div></div></section>
-<section class="cs-phase" aria-labelledby="phase-personalisation"><div class="container"><h2 id="phase-personalisation" class="cs-phase__heading">Making i-Exchange personal</h2><div class="cs-phase__body">
-<p>I ran workshops with branch and contact centre colleagues to explore how they wanted to find relevant information.</p>
+<section class="cs-phase" aria-labelledby="phase-personalisation"><div class="container"><h2 id="phase-personalisation" class="cs-phase__heading">Making information relevant</h2><div class="cs-phase__body">
+<p>During discovery, I'd asked colleagues to share their experiences of finding information on i-Exchange. Now that I'd defined the problem, I ran another series of workshops with the same user groups to explore how we might address it.</p>
+<h3>Exploring ideas with colleagues</h3>
 <p>I invalidated my first workshop because I spent half the session explaining why we were there! For the next session, I sent a handout in advance.</p>
 <figure class="image-block image-block--half">
               <img width="2480" height="2944" src="/assets/images/i-exchange/i-exchange-ide-ev-handout-on-workshop.jpg" alt="Workshop handout distributed to participants before the i-Exchange ideation session, setting context and providing the prompts colleagues would respond to about finding information on i-Exchange" loading="lazy" />
               <figcaption class="image-block__caption">Workshop handout: setting expectations before people arrived kept the workshops on track.</figcaption>
             </figure>
-<p>First, I asked how they make toast, an exercise in recognising that people approach the same task differently. Then we explored problems finding information on i-Exchange.</p>
+<p>First, I asked colleagues how they make toast, an exercise in recognising that people approach the same task differently. We then explored how we could improve their experience of finding information on i-Exchange.</p>
 <p>I used affinity mapping to group the responses.</p>
 <figure class="image-block image-block--default">
               <img width="3200" height="2524" src="/assets/images/i-exchange/i-exchange-ide-ev-affinity-mapping.jpg" alt="Affinity mapping exercise grouping workshop and interview responses into three themes: personalisation, system issues, and content quality, which shaped the design priorities for the i-Exchange overhaul" loading="lazy" />
@@ -200,17 +201,21 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
               </figure>
             </div>
 
-<p>Saving an audience could bring many of these ideas together by automatically filtering searches, communications and other content.</p>
-<p>Colleagues could select multiple audiences, change or remove them and choose whether to save them between sessions.</p>
-</div></div></section>
-
-
-        
-
-        <section class="cs-phase" aria-labelledby="phase-prototype"><div class="container"><h2 id="phase-prototype" class="cs-phase__heading">From ideas to something testable</h2><div class="cs-phase__body">
-<p>I explored homepage layouts through wireframes before developing prototypes for testing.</p>
-<h3>Wireframing: getting ideas down</h3>
-
+<p>What caught my attention was that colleagues were sketching homepages that looked more like personal dashboards.</p>
+<p>They wanted to see communications, incidents, news and banking processes relevant to their work. Improving search alone wasn't going to meet that need.</p>
+<h3>Exploring different approaches</h3>
+<p>We considered creating separate knowledge bases for each business area. However, this would introduce significant administrative overhead and wouldn't accommodate colleagues working across multiple areas of banking.</p>
+<p>We also explored automatically tailoring content based on a colleague's role. Job roles didn't always accurately reflect the scope of someone's work, and maintaining the associated permissions would have been difficult.</p>
+<p>When we suggested this approach to colleagues, they weren't interested either.</p>
+<h3>Giving colleagues control</h3>
+<p>Although I couldn't deliver the fully customisable dashboards colleagues had envisioned within ServiceNow at the time, there was something I could build upon.</p>
+<p>Behind the scenes, communications, incidents, news and banking processes were all stored as articles. Each already had a defined audience.</p>
+<p>If we could save a colleague's audience preferences, we could use the existing categorisation to personalise information across i-Exchange, rather than just applying filters to search results.</p>
+<p>Colleagues could select multiple audiences, change or remove them and choose whether to save their preferences between sessions.</p>
+<p>This would make relevant information easier to find without restricting access to the wider knowledge base.</p>
+<h3 id="phase-prototype">Bringing the ideas together</h3>
+<p>Rather than reinventing the homepage, I wanted to explore how we could make better use of the information and functionality already available.</p>
+<p>I developed wireframes exploring different ways of presenting favourites, frequently viewed processes, communications and incidents. I wanted to get ideas in front of colleagues early and understand what they found most useful.</p>
 <div class="cs-before-after ie-iteration-pair" role="group" aria-label="i-Exchange homepage wireframe explorations">
             <figure class="cs-before-after__item">
               <span class="cs-before-after__label">Wireframe 1</span>
@@ -220,10 +225,14 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
             <figure class="cs-before-after__item">
               <span class="cs-before-after__label">Wireframe 2</span>
               <img width="2880" height="2778" src="/assets/images/i-exchange/i-exchange-proto-des-wireframe-home-2.jpg" alt="Second wireframe of the redesigned i-Exchange homepage incorporating a profile feature to emphasise personalisation and the saved audience concept" loading="lazy" />
-              <figcaption class="cs-before-after__caption">Bringing in the profile feature to anchor personalisation on the homepage.</figcaption>
+              <figcaption class="cs-before-after__caption">Exploring the existing personal profile functionality alongside audience preferences.</figcaption>
             </figure>
           </div>
-<h3>Refining the designs with colleagues</h3>
+<p>I also explored introducing a personal profile. The functionality was already available within ServiceNow, and I thought it might encourage colleagues to personalise their profiles with photos and bios.</p>
+<p>As it turned out, colleagues weren't particularly interested!</p>
+<h3>Refining the homepage</h3>
+<p>Feedback from the initial prototypes helped me prioritise and reorganise the information on the homepage, whilst modernising the look and feel of the service.</p>
+<p>Much of the existing functionality was worth retaining. The two significant new developments were the AI search engine and the mechanism for saving and applying audience preferences.</p>
 
 <div class="cs-before-after ie-iteration-pair" role="group" aria-label="i-Exchange hi-fi prototype iterations">
             <figure class="cs-before-after__item">
@@ -234,7 +243,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
             <figure class="cs-before-after__item">
               <span class="cs-before-after__label">Hi-fi v2</span>
               <img width="2880" height="3270" src="/assets/images/i-exchange/i-exchange-proto-des-hifi-home-v2.jpg" alt="Second hi-fi prototype iteration of the redesigned i-Exchange homepage, refined based on feedback from the first round of moderated user testing sessions" loading="lazy" />
-              <figcaption class="cs-before-after__caption">Refined prototype after user feedback on structure, footer navigation, and message separation.</figcaption>
+              <figcaption class="cs-before-after__caption">Refined homepage prototype, reorganising existing information following colleague feedback.</figcaption>
             </figure>
           </div>
 
