@@ -289,3 +289,6 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - GitHub development only. Build, visual, accessibility and independent evidence checks outstanding.
 
 - Follow-up editorial adjustment: moved the i-Exchange scope statement from background to problem definition, linking it to discovery findings. No deployment or browser checks.
+
+
+- i-Exchange scope refinement: owner confirmed over 400 survey respondents from approximately 10,000 CI colleagues. Clarified discovery-led priorities and concurrent wider changes; removed article comparison from page (assets retained), unrelated banner/navigation and article-authoring detail. NPS contextualised as wider redesign outcome. Approximate source words 2176 to 2069, 24 images, 14 min read. No deployment or browser/build verification.
