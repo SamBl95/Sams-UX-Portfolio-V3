@@ -91,7 +91,7 @@ For every material outcome, keep a source or owner-confirmed explanation of the 
 
 ### Example: i-Exchange
 
-Search engine response became almost instant. The retrospective estimate of over 450 monthly hours less waiting time combines faster responses and reduced search volumes, using owner-approved assumed response times of five and two seconds and annualised volumes of 5.2 and 2.6 million. This is a modelled estimate, not measured productivity or an attributable causal effect. The 35% improvement in the adapted search performance score compares unfiltered original search with filtered AI search in controlled testing; the 11.7% NPS increase concerns the wider redesign.
+Search engine response became almost instant. The retrospective estimate of over 450 monthly hours less waiting time combines faster responses and reduced search volumes, using owner-approved assumed response times of five and two seconds and annualised volumes of 5.2 and 2.6 million. This is a modelled estimate, not measured productivity or an attributable causal effect. Original testing graphic verifies top-three results increased from 53% to 70% comparing unfiltered original search with filtered AI search (score 23 to 52); AI alone increased the score from 23 to 28. The satisfaction graphic reports an owner-confirmed 11.7 percentage point increase in the colleague satisfaction score across the wider redesign, not conventional NPS.
 
 ## 7. Pre-publication review
 

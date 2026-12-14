@@ -3,11 +3,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import CaseStudyHero from "../../components/CaseStudyHero.astro";
 import ResearchQuote from "../../components/ResearchQuote.astro";
 ---
-<BaseLayout title="i-Exchange knowledge base overhaul | Samuel Blake" description="Redesigning Santander's i-Exchange knowledge base, with a 35% improvement in controlled search testing and an estimated 450 hours less waiting time each month."><article class="case-study">
+<BaseLayout title="i-Exchange knowledge base overhaul | Samuel Blake" description="Redesigning Santander's i-Exchange knowledge base, with an increase from 53% to 70% in top-three relevant search results in controlled testing and an estimated 450 hours less waiting time each month."><article class="case-study">
 
     
 
-    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["AI search and filtering improved our search performance score by 35% in controlled testing.","An estimated 450 hours less waiting time each month."]} details={[["Timeline","12 months"]]}>
+    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["In controlled testing, AI search and filtering increased top-three relevant results from 53% to 70%.","An estimated 450 hours less waiting time each month."]} details={[["Timeline","12 months"]]}>
 
 
 </CaseStudyHero>
@@ -23,7 +23,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
       <li>Helping colleagues find information relevant to their work without restricting access to the wider knowledge base.</li>
     </ul>
     <p>I built a business case for better search technology, secured international approval for its deployment and designed a more personalised experience. I used workshops, iterative prototyping and 4,000 individual search queries to validate the changes, working with the team to deliver them through incremental releases.</p>
-    <p>Across the wider service, Net Promoter Score (NPS) increased by 11.7%. AI search and filtering improved our search performance score by 35% in testing, search volumes halved and saved audiences reached 50% adoption within the first month.</p>
+    <p>Across the wider service, the colleague satisfaction score increased by 11.7 percentage points. AI search and filtering increased top-three relevant results from 53% to 70% in testing, search volumes halved and saved audiences reached 50% adoption within the first month.</p>
     <p>I estimate that faster responses and fewer searches reduced waiting time by over 450 hours each month.</p>
   </div>
 </section>
@@ -262,16 +262,16 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>I extracted 4,000 individual queries from existing search analytics, proportionally representing the different business areas.</p>
 <p>Over two weeks, 13 business analysts, three Community moderators and a Community manager contributed to testing. We compared both search engines with and without manually applied audience filters.</p>
 <p>Using a shared framework, we identified the article that should be prioritised for each query where possible and recorded its position in the results.</p>
-<p>I adapted the Net Promoter Score framework to compare search performance: positions one to three were promoters, four and five were neutral, and sixth or lower, including articles that didn't appear on the first page, was a detractor.</p>
+<p>I adapted the Net Promoter Score framework to create a search performance score. Results in positions one to three were classed as positive, fourth and fifth as neutral, and sixth or lower (including articles absent from the first page) as negative. The score was calculated by subtracting the percentage of negative results from positive results.</p>
 <figure class="image-block image-block--full">
             <img width="3200" height="1800" src="/assets/images/i-exchange/i-exchange-test-result-search-testing.jpg" alt="Spreadsheet showing the results of 4,000 manual search tests comparing the old exact-match engine against the new AI search engine, with queries graded as promoter, neutral, or detractor using NPS framing" loading="lazy" />
-            <figcaption class="image-block__caption">4,000 individual queries graded as promoter, neutral, or detractor using an adapted NPS-style scoring framework.</figcaption>
+            <figcaption class="image-block__caption">Search testing results: top-three results increased from 53% to 70% when combining AI search with audience filtering.</figcaption>
           </figure>
 <h3>An unexpected finding</h3>
-<p>I'd expected AI search to be the biggest driver of improvements in accuracy. The new engine improved our adapted search score by 5%, and was particularly effective at reducing searches returning no results by accommodating spelling mistakes and interpreting queries.</p>
+<p>I'd expected AI search to be the biggest driver of improvements in accuracy. The new engine improved our search performance score by five points (from 23 to 28), and was particularly effective at reducing searches returning no results by accommodating spelling mistakes and interpreting queries.</p>
 <p>What surprised me was the impact of filtering. By narrowing the amount of information the search engine needed to consider, applying an audience filter improved results regardless of which engine we used.</p>
-<p>Applying a filter cut failed searches by a third, with the correct article appearing in the first three results 66 to 70% of the time. The AI engine had not yet benefited from machine learning based on colleague behaviour.</p>
-<p>Combining AI search with audience filtering improved our search performance score by 35% compared with unfiltered searches using the original engine.</p>
+<p>With audience filters applied, the expected article appeared in the first three results for 66% of queries using the original engine and 70% using AI search. The AI engine had not yet benefited from machine learning based on colleague behaviour.</p>
+<p>Combining AI search with audience filtering increased the proportion of queries returning the expected article in the first three results from 53% to 70%, compared with unfiltered searches using the original engine. Our search performance score rose from 23 to 52.</p>
 <h3>Building confidence within the team</h3>
 <p>Involving business analysts in testing gave them an opportunity to see how the new engine handled real queries. Article titles were still heavily weighted, and analysts retained access to the backend content management system, so their own ways of finding information weren't lost.</p>
 <p>Seeing the results for themselves helped the team get behind both improvements.</p>
@@ -305,10 +305,10 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>My hypothesis was that colleagues were finding information more efficiently, whether through fewer repeat searches, more relevant results or direct access to processes from the homepage.</p>
 <p>Accounting for both faster responses and fewer searches, I retrospectively estimate that colleagues spent over 450 fewer hours each month waiting for search results.</p></div>
 <h3 id="phase-results">Improving the colleague experience</h3>
-<p>Over the course of the wider redesign, we reversed a declining trend in colleague satisfaction, with an 11.7% improvement in Net Promoter Score.</p>
+<p>Over the course of the wider redesign, we reversed a declining trend in colleague satisfaction, with an 11.7 percentage point increase in the colleague satisfaction score.</p>
 <figure class="cs-two-col__media">
-                <img width="1548" height="722" src="/assets/images/i-exchange/i-exchange-results-result-nps-chart.jpg" alt="Chart showing i-Exchange NPS scores over 12 months, showing the 11.7% improvement and reversal of a declining trend during the wider redesign" loading="lazy" />
-                <figcaption class="cs-two-col__caption">NPS over 12 months, showing the reversal of a declining satisfaction trend.</figcaption>
+                <img width="1548" height="722" src="/assets/images/i-exchange/i-exchange-results-result-nps-chart.jpg" alt="Comparison of colleague satisfaction responses in 2024 and 2025, reporting an 11.7 percentage point increase in the satisfaction score" loading="lazy" />
+                <figcaption class="cs-two-col__caption">Colleague satisfaction in 2024 and 2025. The original graphic reports the change in the satisfaction score using NPS terminology.</figcaption>
               </figure>
 <p>The feedback itself was particularly encouraging. Colleagues were increasingly sharing positive experiences of using search, and we received far fewer complaints about finding information.</p>
 <h3 id="wider-service">Keeping information useful</h3>
@@ -337,7 +337,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
           
 
-        <li class="cs-retro__item"><h3 class="cs-retro__item-title">Measuring success</h3><p class="cs-retro__item-body">I wouldn't use an NPS-style scoring system to evaluate search performance again. Grouping results into promoters, neutrals and detractors meant losing some of the detail we'd collected. I'd retain the individual result positions and use a more appropriate measure of search performance. I'd also establish clearer measures of how efficiently colleagues could find information, rather than relying primarily on overall satisfaction and search volumes.</p></li>
+        <li class="cs-retro__item"><h3 class="cs-retro__item-title">Measuring success</h3><p class="cs-retro__item-body">I wouldn't use the same grouped scoring system to evaluate search performance again. Grouping results into positive, neutral and negative categories meant losing some of the detail we'd collected. I'd retain the individual result positions and use a more appropriate measure of search performance. I'd also establish clearer measures of how efficiently colleagues could find information, rather than relying primarily on overall satisfaction and search volumes.</p></li>
         </ul>
       </div>
     </section>
