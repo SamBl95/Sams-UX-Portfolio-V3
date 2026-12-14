@@ -91,7 +91,7 @@ For every material outcome, keep a source or owner-confirmed explanation of the 
 
 ### Example: i-Exchange
 
-Search engine response became almost instant. The estimated 200+ monthly hours saved was calculated using a conservative estimate of a few seconds saved per search. Search volume also halved while unique user numbers stayed stable; fewer attempts to find relevant information was the team's hypothesis. Do not combine these into a single measured outcome or attribute the 200+ hours to repeat-search reduction or personalisation. Additional benefits were not quantified. The 35% search accuracy improvement and 11.7% NPS increase are separate results.
+Search engine response became almost instant. The retrospective estimate of over 450 monthly hours less waiting time combines faster responses and reduced search volumes, using owner-approved assumed response times of five and two seconds and annualised volumes of 5.2 and 2.6 million. This is a modelled estimate, not measured productivity or an attributable causal effect. The 35% improvement compares unfiltered original search with filtered AI search in controlled testing; the 11.7% NPS increase concerns the wider redesign.
 
 ## 7. Pre-publication review
 
