@@ -304,3 +304,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Revised i-Exchange discovery framing and approved user-needs subsection: full knowledge base users, specialist and generalist frontline roles, learning and cross-team process lookup. Removed unverified filtered-search statistic pending original data. Development only; build and visual checks outstanding.
 
 - Updated approved i-Exchange summary to distinguish wider service NPS from search and saved audience outcomes. Clarified sole design and research responsibility, lead researcher coaching and planning support, and first-person attribution in discovery. Retain collective language for genuine collaboration. Development only; rendered checks outstanding.
+
+- Completed approved i-Exchange discovery priorities narrative, wider improvement pipeline, Google expectations and Jakob's Law, retained research quotes and screenshots, simplified problem statement heading. Development only; build and rendered checks outstanding.
