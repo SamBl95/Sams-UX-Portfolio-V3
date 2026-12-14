@@ -44,7 +44,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
         <section class="cs-phase" aria-labelledby="phase-background"><div class="container"><h2 id="phase-background" class="cs-phase__heading">Let's set the scene</h2><div class="cs-phase__body">
 <p>In my previous role in fraud prevention at Santander, I used i-Exchange every day. Simply put, it's a big instruction manual for banking processes.</p>
-<p>It supports around 10,000 Customer Interactions colleagues across branches and specialist contact centres. Alongside banking processes, it provides guidance, reference information and operational communications.</p>
+<p>Built on ServiceNow, i-Exchange supports around 10,000 Customer Interactions colleagues across branches and specialist contact centres. Alongside banking processes, it provides guidance, reference information and operational communications.</p>
 <p>If colleagues couldn't find the information they needed, they'd often ask a manager or raise a question on Community, our internal support forum.</p>
 <p>i-Exchange was full of bugs and usability problems. It was so frustrating. I wanted to do something about it, so I pitched my ideas to the Product Owner.</p>
 <p>They offered me a job.</p>
@@ -140,27 +140,30 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
         
 
-        <section class="cs-phase" aria-labelledby="phase-ideate"><div class="container"><h2 id="phase-ideate" class="cs-phase__heading">Fixing the search engine</h2><div class="cs-phase__body">
-<p>I'd heard murmurs of a better search engine that was too difficult to implement on ServiceNow.</p>
-<p>The Product Owner had already tried improving content, metadata and search weighting. Optimising thousands of documents for a search engine that wasn't up to scratch made little sense. We needed a more fundamental fix.</p>
-<h3>AI-powered search results</h3>
-<p>After hours of reviewing system requirements and technical constraints, I discovered that ServiceNow offered an AI search engine we could use. In fact, we were already paying for it.</p>
-<p>AI search offered faster responses, natural language interpretation, spelling correction, machine learning and better analytics.</p>
-<div class="cs-two-col cs-two-col--evidence-below">
-              <div class="cs-two-col__content">
-                <h3 class="cs-two-col__heading">So why wasn't it being used?</h3>
-                <div class="cs-two-col__body">
-                  <p>Global governance. Changes to ServiceNow affected teams worldwide, so I needed other Santander countries to vote for the upgrade.</p>
-                  <p>I worked with IT, HR and Customer Interactions teams who shared the problem, then submitted a business case to the international forum with senior leadership approval.</p>
-                  <p>It passed the vote. I'd offered Santander UK as the pilot country for the deployment.</p>
-                </div>
-              </div>
-
-              <figure class="cs-two-col__media">
-                <img width="1601" height="1045" src="/assets/images/i-exchange/i-exchange-ide-dec-global-governance.jpg" alt="Screenshot of the global ServiceNow ideation forum showing the i-Exchange AI search upgrade request, with votes from Santander countries and the UK pilot country offer that secured the approval" loading="lazy" />
-              </figure>
-            </div>
-<p>A better search engine alone wouldn't make irrelevant information disappear.</p>
+        <section class="cs-phase" aria-labelledby="phase-ideate"><div class="container"><h2 id="phase-ideate" class="cs-phase__heading">Finding a better way to search</h2><div class="cs-phase__body">
+<p>The Product Owner had already tried improving content, metadata and search weighting, but these changes hadn't led to significant measurable improvements.</p>
+<p>My survey findings, alongside search analytics showing how frequently searches returned no results, highlighted a fundamental problem.</p>
+<p>Colleagues weren't searching in the way the search engine had been designed to work. ServiceNow's out-of-the-box search engine wasn't fit for purpose.</p>
+<h3>Exploring an alternative</h3>
+<p>I'd heard murmurs of a better search engine, but the change had previously been difficult to justify.</p>
+<p>After hours of reviewing system requirements and technical constraints, I discovered that ServiceNow offered an AI search engine that could address many of the problems identified through my research.</p>
+<p>In fact, we were already paying for it.</p>
+<p>It offered faster responses, natural language interpretation, spelling correction, machine learning and better search analytics.</p>
+<h3>Building support</h3>
+<p>I recognised that HR and IT had knowledge bases built in a similar way to i-Exchange.</p>
+<p>Having also worked on AskHR, the HR knowledge base, and knowing the platform lead within IT, I had existing relationships with both teams.</p>
+<p>I shared my research and what I was proposing. Senior colleagues from both teams supported the idea.</p>
+<h3>So why wasn't it being used?</h3>
+<p>Global governance.</p>
+<p>Changes to ServiceNow required international approval. Whilst the UK teams understood the problem, not every Santander country used the search engine as extensively as we did. Many didn't have a knowledge base at all.</p>
+<p>Rather than proposing a global upgrade, I offered Santander UK as a pilot country. This would allow us to develop and implement the search engine locally without introducing changes across the global ServiceNow environment.</p>
+<p>With senior leadership approval, I submitted my business case and research findings through the global ideation portal. The ServiceNow platform lead then took the proposal forward for technical discussion.</p>
+<p>It passed the vote.</p>
+<figure class="image-block image-block--full">
+<img width="1601" height="1045" src="/assets/images/i-exchange/i-exchange-ide-dec-global-governance.jpg" alt="Screenshot of the global ServiceNow ideation forum showing the proposal to introduce AI search" loading="lazy" />
+<figcaption class="image-block__caption">The proposal submitted through Santander's global ideation portal to introduce AI search through a UK pilot.</figcaption>
+</figure>
+<p>However, a better search engine alone wouldn't solve the problem of irrelevant information.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="phase-personalisation"><div class="container"><h2 id="phase-personalisation" class="cs-phase__heading">Making i-Exchange personal</h2><div class="cs-phase__body">
 <p>I ran workshops with branch and contact centre colleagues to explore how they wanted to find relevant information.</p>
