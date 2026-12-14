@@ -40,10 +40,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
         
 
         <section class="cs-phase" aria-labelledby="phase-background"><div class="container"><h2 id="phase-background" class="cs-phase__heading">Let's set the scene</h2><div class="cs-phase__body">
-<p>i-Exchange (or Information Exchange) is used by customer interactions colleagues across Santander UK, from branches and contact centres to Homes, fraud, investments, credit cards and business banking. Simply put, it's a big instruction manual for banking, but it does quite a bit more than that.</p>
-<p>Alongside processes, it holds directories, definitions and guidance, including how to support vulnerable customers. Our team also managed internal communications, incidents and initiatives. Change managers connected us with the rest of the bank. If a regulation changed, for example, they could raise a request through our Power App for us to update processes and issue communications.</p>
-<p>If colleagues couldn't find something, they'd often ask a manager or raise a question on Community, our internal support forum. Sometimes a question revealed a gap in our guidance, which our team would take forward and write a process for.</p>
-<p>There's a much bigger story to i-Exchange, but for this case study I'm going to focus on search and personalisation.</p>
+<p>i-Exchange is used by customer interactions colleagues across Santander UK, from branches to specialist contact centres. Simply put, it's a big instruction manual for banking processes.</p>
+<p>Our team maintained guidance, directories and operational communications, working with change managers to keep information up to date.</p>
+<p>If colleagues couldn't find something, they'd ask a manager or raise a question on Community, our internal support forum. Questions sometimes revealed gaps in guidance that our team needed to address.</p>
+<p>This case study focuses on search and personalisation.</p>
 <p>In my previous fraud role, I used i-Exchange every day to follow the correct processes. It was full of bugs and usability problems. It was so frustrating. I wanted to do something about it, so I pitched my ideas to the Product Owner. They offered me a job.</p>
 <div class="cs-artifact-grid cs-artifact-grid--story cs-artifact-grid--balanced" role="group" aria-label="Background story">
               <figure class="cs-artifact-grid__item">
@@ -63,7 +63,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </div>
 <h3>Working within constraints</h3>
 <p>I joined a team of around 13 business analysts, many with decades of technical and banking experience. I was the only designer on the team, with no additional budget for user research. Alongside designing improvements, I was responsible for managing the development lifecycle.</p>
-<p>I needed to make the most of the people, tools and expertise already available to me. But before changing the service, I wanted to understand whether other colleagues were experiencing the same problems I had.</p>
+
 </div></div></section>
 
 
@@ -71,20 +71,20 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
         
         <section class="cs-phase" aria-labelledby="phase-empathise"><div class="container"><h2 id="phase-empathise" class="cs-phase__heading">Understanding the problem properly</h2><div class="cs-phase__body">
-<p>I started a discovery phase to understand more about i-Exchange, its users and constraints. I teamed up with a UX researcher to build a research plan. I wanted to understand why people used i-Exchange, how they interacted with it, what made a good knowledge base and where to prioritise my effort.</p>
-<p>With no additional research budget, I spent time with colleagues from contact centres to branches. Surveys helped identify common problems; interviews and shadowing helped me understand them in the context of real customer interactions. I also reviewed competing knowledge bases, mapped journeys and audited the content.</p>
-<p>I created a site map to understand the structure of the website, what information we held and how it was organised. Auditing content also helped me understand what users might search for and which related services needed to be considered, particularly announcements and Community forums.</p>
+<p>I worked with a UX researcher to plan discovery and understand how colleagues found and used information during customer interactions.</p>
+<p>Surveys identified common problems; interviews and shadowing in branches and contact centres helped explain them. I also reviewed competing knowledge bases and mapped journeys.</p>
+<p>I mapped the site and audited its content to understand how information was organised, including related services such as announcements and Community.</p>
 <figure class="image-block image-block--full">
               <img width="3200" height="924" src="/assets/images/i-exchange/i-exchange-emp-ev-site-map.jpg" alt="Full site map of i-Exchange showing the information architecture of the redesigned knowledge base, with all pages, navigation paths, and audience-filtered content areas mapped out" loading="lazy" />
               <figcaption class="image-block__caption">Site map: understanding what information existed, how it was organised, and where users might lose confidence.</figcaption>
             </figure>
 <h3>What the heuristic analysis found</h3>
-<p>The heuristic review surfaced problems across the homepage, search and articles. A cluttered navigation bar and mixed communications list made information hard to scan. Exact-match search punished small mistakes, and result cards gave colleagues little context beyond a title and ID.</p>
-<p>Within articles, there was no version history or feedback mechanism, breadcrumbs were broken and content hidden in collapsed accordions was difficult to search.</p>
+<p>My heuristic review found cluttered navigation, mixed communications and limited information on search results.</p>
+<p>Articles lacked version history and feedback, with broken breadcrumbs and content hidden in collapsed accordions.</p>
 <h3>Not everyone had the same problem</h3>
 <p>I ran a workshop with the business analysts who maintained i-Exchange and four Community moderators, and interviewed two change managers. It was surprisingly difficult to convince some of the team that search was a problem.</p>
 <p>Many analysts knew the titles of articles because they'd written or updated them. Exact-match search worked well for them. They also worked across the bank's content, so they had little need for personalisation. Compare that with a colleague in card fraud who might use the same handful of processes for most of their day.</p>
-<p>With five million searches a year, I wanted to prioritise the problems colleagues faced finding information without making life harder for the people maintaining it.</p>
+
 </div></div></section>
 
 
@@ -96,7 +96,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-define" class="cs-phase__heading">Two pain points, one overarching problem</h2>
 
           <div class="cs-phase__body">
-            <p>To include all of my findings here would be too much, so I'm going to focus on the biggest problem my research revealed.</p>
+            
           </div>
 
           <div class="cs-problem-statement" aria-label="Problem statement">
@@ -107,7 +107,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           </div>
 
           <div class="cs-phase__body">
-            <p>When a search failed, the work could pass to a manager, a Community moderator or our knowledge team. My research identified two main pain points.</p>
+            
 
             <h3>Pain point 1: Trouble searching</h3>
             <p>
@@ -119,7 +119,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <p><strong>45% of survey respondents reported issues with the search engine.</strong></p>
 
           <div class="cs-phase__body">
-            <p>Exact-match search lacked natural language interpretation, spellcheck and suggestions. A small spelling error could return no results or alternatives.</p>
+            
           </div>
 
           <div class="cs-phase__body">
@@ -131,7 +131,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <p>
               "Anything that would assist navigation would help but honestly, I don't know what."
             </p>
-            <p>It's frustrating to navigate different business areas' content, most of which will never be useful to you. There were over 6,000 communication articles, how-to guides and technical documents on i-Exchange, categorised into relevant audiences. Making it easy for each colleague to access relevant information was a huge challenge.</p>
+            <p>Over 6,000 articles were categorised by business area, but colleagues had to reapply audience filters every time they searched.</p>
           </div>
 
           <div class="cs-artifact-grid cs-artifact-grid--balanced" role="group" aria-label="Define section evidence">
@@ -153,17 +153,17 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
         
 
         <section class="cs-phase" aria-labelledby="phase-ideate"><div class="container"><h2 id="phase-ideate" class="cs-phase__heading">Fixing the search engine</h2><div class="cs-phase__body">
-<p>I'd heard murmurs of a better search engine that was too difficult to implement, and was warned about long development times on ServiceNow, the platform hosting i-Exchange.</p>
-<p>Some ideation sessions require workshops and collaboration. This problem was more technical. The Product Owner had already tried improving source content, metadata and search weighting. I would be trying to optimise thousands of documents for a search engine that realistically wasn't up to scratch. We needed a more fundamental fix.</p>
+<p>I'd heard murmurs of a better search engine that was too difficult to implement on ServiceNow.</p>
+<p>The Product Owner had already tried improving content, metadata and search weighting. Optimising thousands of documents for a search engine that wasn't up to scratch made little sense. We needed a more fundamental fix.</p>
 <h3>AI-powered search results</h3>
 <p>After hours of reviewing system requirements and technical constraints, I discovered that ServiceNow offered an AI search engine we could use. In fact, we were already paying for it.</p>
-<p>AI search offered improved speed, machine learning, advanced reporting and analytics, natural language interpretation, autocorrect and genius results.</p>
+<p>AI search offered faster responses, natural language interpretation, spelling correction, machine learning and better analytics.</p>
 <div class="cs-two-col cs-two-col--evidence-below">
               <div class="cs-two-col__content">
                 <h3 class="cs-two-col__heading">So why wasn't it being used?</h3>
                 <div class="cs-two-col__body">
-                  <p>Global governance. Any changes to the way ServiceNow worked at Santander affected teams across the world. I needed votes from other Santander countries to agree that AI search should be the next development priority. This was no small task.</p>
-                  <p>I set up meetings with IT, HR and Customer Interactions teams, all of which used the old search engine. By raising the issue from multiple angles, I got the stakeholder support I needed. I built a business case and submitted the proposal to the international forum with senior leadership approval.</p>
+                  <p>Global governance. Changes to ServiceNow affected teams worldwide, so I needed other Santander countries to vote for the upgrade.</p>
+                  <p>I worked with IT, HR and Customer Interactions teams who shared the problem, then submitted a business case to the international forum with senior leadership approval.</p>
                   <p>It passed the vote. I'd offered Santander UK as the pilot country for the deployment.</p>
                 </div>
               </div>
@@ -172,22 +172,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
                 <img width="1601" height="1045" src="/assets/images/i-exchange/i-exchange-ide-dec-global-governance.jpg" alt="Screenshot of the global ServiceNow ideation forum showing the i-Exchange AI search upgrade request, with votes from Santander countries and the UK pilot country offer that secured the approval" loading="lazy" />
               </figure>
             </div>
-<p>Getting the upgrade approved addressed the first problem. But a better search engine alone wouldn't make irrelevant information disappear.</p>
+<p>A better search engine alone wouldn't make irrelevant information disappear.</p>
 </div></div></section>
 <section class="cs-phase" aria-labelledby="phase-personalisation"><div class="container"><h2 id="phase-personalisation" class="cs-phase__heading">Making i-Exchange personal</h2><div class="cs-phase__body">
-<p>I scheduled workshops with contact centre and branch colleagues to tackle the second problem: finding relevant information. I wanted to open the floor to users and let them come up with their own solutions before starting to create new designs.</p>
-<p>It was really difficult to keep people on task. I invalidated my first workshop because I spent the first half of the session talking to them about why we were there in the first place! For the next session, I created a handout so people understood the purpose before arriving.</p>
+<p>I ran workshops with branch and contact centre colleagues to explore how they wanted to find relevant information.</p>
+<p>I invalidated my first workshop because I spent half the session explaining why we were there! For the next session, I sent a handout in advance.</p>
 <figure class="image-block image-block--half">
               <img width="2480" height="2944" src="/assets/images/i-exchange/i-exchange-ide-ev-handout-on-workshop.jpg" alt="Workshop handout distributed to participants before the i-Exchange ideation session, setting context and providing the prompts colleagues would respond to about finding information on i-Exchange" loading="lazy" />
               <figcaption class="image-block__caption">Workshop handout: setting expectations before people arrived kept the workshops on track.</figcaption>
             </figure>
-<p>First, I asked how they make toast. This simple exercise gets people empathising with others' experiences and recognising that we don't all do things the same way. Then I asked: what issues do you have with finding information on i-Exchange?</p>
-<p>Everyone put their thoughts down on post-it notes. The comments were broad, so I used affinity mapping to draw out the key themes.</p>
+<p>First, I asked how they make toast, an exercise in recognising that people approach the same task differently. Then we explored problems finding information on i-Exchange.</p>
+<p>I used affinity mapping to group the responses.</p>
 <figure class="image-block image-block--default">
               <img width="3200" height="2524" src="/assets/images/i-exchange/i-exchange-ide-ev-affinity-mapping.jpg" alt="Affinity mapping exercise grouping workshop and interview responses into three themes: personalisation, system issues, and content quality, which shaped the design priorities for the i-Exchange overhaul" loading="lazy" />
               <figcaption class="image-block__caption">Affinity mapping three workshops' worth of responses into the themes that shaped the design direction.</figcaption>
             </figure>
-<p>Personalisation, system issues and quality of content were the three main themes. I was in the process of upgrading the search engine and had the ball rolling on improving content through another project, so I honed in on personalisation.</p>
+<p>Three themes emerged: personalisation, system issues and content quality. Search and content improvements were already underway, so I focused on personalisation.</p>
 <p><strong>If you could change i-Exchange however you wanted, what would you do to make it more personalised?</strong></p>
 <div class="cs-artifact-grid cs-artifact-grid--four cs-artifact-grid--balanced" role="group" aria-label="Workshop personalisation responses">
               <figure class="cs-artifact-grid__item">
@@ -210,18 +210,18 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
                 <figcaption class="cs-artifact-grid__caption">Paul: audience tiles, filtered communications, and folders for storage.</figcaption>
               </figure>
             </div>
-<p>The ideas varied, from favourites and frequently viewed processes to audience-specific communications. But there was a way of bringing many of them together.</p>
-<p>If users were able to save their audience, I could automatically apply their preference to filter searches, communications and other content.</p>
-<p>Colleagues could select multiple audiences, change or remove them and choose whether to save their preferences between sessions. Someone working across several business areas could still search the content they needed.</p>
+
+<p>Saving an audience could bring many of these ideas together by automatically filtering searches, communications and other content.</p>
+<p>Colleagues could select multiple audiences, change or remove them and choose whether to save them between sessions.</p>
 </div></div></section>
 
 
         
 
         <section class="cs-phase" aria-labelledby="phase-prototype"><div class="container"><h2 id="phase-prototype" class="cs-phase__heading">From ideas to something testable</h2><div class="cs-phase__body">
-<p>With a direction for personalisation emerging from the workshops and AI search approved for deployment, I moved into design. I started with quick wireframes to explore layout options before committing to higher fidelity.</p>
+<p>I explored homepage layouts through wireframes before developing prototypes for testing.</p>
 <h3>Wireframing: getting ideas down</h3>
-<p>The first wireframe explored how to lay out communications and favourite processes. The second brought in a profile feature to emphasise personalisation and make the saved audience feel like a personal setting rather than a filter.</p>
+
 <div class="cs-before-after ie-iteration-pair" role="group" aria-label="i-Exchange homepage wireframe explorations">
             <figure class="cs-before-after__item">
               <span class="cs-before-after__label">Wireframe 1</span>
@@ -235,7 +235,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </figure>
           </div>
 <h3>Refining the designs with colleagues</h3>
-<p>Once the wireframe direction was agreed, I moved into high fidelity. I took the first version into moderated testing. Feedback on the footer navigation and the separation of communications led to a refined second iteration.</p>
+
 <div class="cs-before-after ie-iteration-pair" role="group" aria-label="i-Exchange hi-fi prototype iterations">
             <figure class="cs-before-after__item">
               <span class="cs-before-after__label">Hi-fi v1</span>
@@ -248,20 +248,20 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
               <figcaption class="cs-before-after__caption">Refined prototype after user feedback on structure, footer navigation, and message separation.</figcaption>
             </figure>
           </div>
-<p>Saved audiences and AI search were now central to the designs. I needed to understand how much each would improve the experience before committing to the wider release.</p>
+
 </div></div></section>
 
 
         
 
         <section class="cs-phase" aria-labelledby="phase-test"><div class="container"><h2 id="phase-test" class="cs-phase__heading">Validating before building</h2><div class="cs-phase__body">
-<p>Now I had rough prototypes for the homepage, search experience and articles, it was time to test them. I knew I could create something more polished, but I wanted to validate the designs before spending more time refining them.</p>
+
 <h3>User testing</h3>
-<p>I was limited by testing tools that required a downloadable plug-in IT could not approve, so I persevered with moderated testing. Sitting down with colleagues and seeing them interact with the prototypes gave me ideas for organising the tab and footer menus more effectively.</p>
-<p>Testing with the communications and incidents team meant I could refine their lists to what really mattered. They also gave me approval to develop a new customisable banner space. I showed colleagues how saved audiences would filter searches and communications; the concept landed strongly because it removed a repeated task from their day.</p>
+<p>IT couldn't approve the browser plug-in needed for unmoderated testing, so I ran moderated sessions instead. Feedback helped refine navigation and footer menus.</p>
+<p>The communications and incidents team helped refine their lists and approved a customisable banner space. Colleagues responded well to saved audiences because they removed a repeated task.</p>
 <h3>Search testing</h3>
-<p>Every customer interaction depended on i-Exchange, so it was really important to get the upgrade right. I set up a team of business analysts to run 4,000 manual searches in the test environment.</p>
-<p>Real user queries were tested on the existing search engine and AI search, with and without audience filters applied. Results were graded as promoter, neutral or detractor. I used an NPS-style score to compare the two engines and the impact of applying filters.</p>
+<p>I worked with business analysts to run 4,000 manual searches in the test environment.</p>
+<p>We compared real queries on both engines, with and without audience filters, grading results as promoter, neutral or detractor to calculate an NPS-style test score.</p>
 <figure class="image-block image-block--full">
             <img width="3200" height="1800" src="/assets/images/i-exchange/i-exchange-test-result-search-testing.jpg" alt="Spreadsheet showing the results of 4,000 manual search tests comparing the old exact-match engine against the new AI search engine, with queries graded as promoter, neutral, or detractor using NPS framing" loading="lazy" />
             <figcaption class="image-block__caption">4,000 manual test searches graded as promoter, neutral, or detractor using the same NPS framing as the live system.</figcaption>
@@ -269,7 +269,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <h3>The surprise was how much filtering mattered</h3>
 <p>AI search improved the test score by 5% on day one, without any machine learning optimisation. Filters were far more impactful. Applying a filter cut failed searches by a third and returned a top-three result 66 to 70% of the time, regardless of the engine used.</p>
 <p>The analysts who had been sceptical about replacing search helped run these tests. They could see for themselves how the new engine handled real colleagues' queries. Article titles were still heavily weighted, and the analysts retained access to the backend CMS, so their own ways of finding content weren't lost.</p>
-<p>Seeing the results helped the team get behind the change. It also gave us a good reason to proceed with both improvements: better interpretation of queries and easier access to relevant content.</p>
+<p>Seeing the evidence for themselves helped the team get behind both improvements.</p>
 </div></div></section>
 
         
@@ -280,12 +280,8 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <h2 id="phase-implementation" class="cs-phase__heading">Delivering improvements incrementally</h2>
 
           <div class="cs-phase__body">
-            <p>
-              I owned the full development life cycle, so I planned the implementation of the
-              search upgrade and scheduled a product backlog to release saved audiences, the new
-              home page, search page and articles.
-            </p>
-            <p>I adopted a dual-track agile approach. With the search upgrade being worked on by developers in the long term, I could break down saved audiences and interface upgrades into smaller releases in the short term. This meant getting technology into the hands of users as early as possible.</p>
+            <p>I managed the development lifecycle and prioritised releases with the developers.</p>
+            <p>While developers worked on the search upgrade, we released saved audiences and interface improvements in smaller increments.</p>
             <h3>Long-term AI search upgrade</h3>
             <p>The search upgrade took nearly a year, including ServiceNow bugs found during development. I deployed AI search in November 2024, using an interim interface to launch months earlier and refining it as the back-end work progressed.</p>
             <h3>Short-term UI changes and saved audiences</h3>
@@ -299,15 +295,15 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
         
 
         <section class="cs-phase" aria-labelledby="phase-solution"><div class="container"><h2 id="phase-solution" class="cs-phase__heading">The redesigned experience</h2><div class="cs-phase__body">
-<p>Colleagues who had used i-Exchange for years worried that rapid change might make their work harder. The redesign needed to feel familiar while making it easier to find and use the right information.</p>
-<div class="ie-comparison"><h3>A homepage that knows your audience</h3><p>The old homepage was cluttered and offered no way to apply an audience before searching. The new homepage introduced saved audiences and My Processes, separated incidents from communications, simplified navigation and made better use of banner space.</p><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Set an audience once, rather than filter each search.</li><li>Access favourite and frequently viewed processes directly.</li><li>Distinguish incidents from communications, with both filtered by audience.</li></ul></div>
-<div class="ie-comparison"><h3>More relevant search results</h3><p>The old exact-match engine offered little help when a query failed. The new experience combined AI search, persistent audience settings and richer result information.</p><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Natural language interpretation, spellcheck and genius suggestions help colleagues recover from imperfect queries.</li><li>Change or remove the saved audience when searching another business area's content.</li><li>View counts, sharing and opening results in a new tab make it easier to assess and use information.</li></ul></div>
-<div class="ie-comparison"><h3>Articles that are easier to use and maintain</h3><p>Once colleagues found a process, they still needed to navigate and apply it with confidence. The redesign addressed broken navigation and missing article features.</p><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1302" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-article-page.jpg" alt="Original i-Exchange article page showing collapsed accordions hiding content from the search engine, no version history, no feedback mechanism, and broken breadcrumb navigation" loading="lazy" /><figcaption>Original article pages</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1598" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-article-final-design.jpg" alt="Redesigned i-Exchange article page showing the new version history panel, feedback mechanism, digital adoption banner, expand-all accordions, and fixed copy and share features" loading="lazy" /><figcaption>Redesigned article pages</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Fixed breadcrumbs, sharing and expand-all controls make articles easier to navigate.</li><li>Version history supports quality assurance when reviewing earlier customer interactions.</li><li>Feedback helps knowledge managers identify articles needing improvement. Digital self-service banners connect colleagues with customer guides.</li></ul></div>
+
+<div class="ie-comparison"><h3>A homepage that knows your audience</h3><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Set an audience once, rather than filter each search.</li><li>Access favourite and frequently viewed processes directly.</li><li>Distinguish incidents from communications, with both filtered by audience.</li></ul></div>
+<div class="ie-comparison"><h3>More relevant search results</h3><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Natural language interpretation, spellcheck and genius suggestions help colleagues recover from imperfect queries.</li><li>Change or remove the saved audience when searching another business area's content.</li><li>View counts, sharing and opening results in a new tab make it easier to assess and use information.</li></ul></div>
+<div class="ie-comparison"><h3>Articles that are easier to use and maintain</h3><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1302" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-article-page.jpg" alt="Original i-Exchange article page showing collapsed accordions hiding content from the search engine, no version history, no feedback mechanism, and broken breadcrumb navigation" loading="lazy" /><figcaption>Original article pages</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1598" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-article-final-design.jpg" alt="Redesigned i-Exchange article page showing the new version history panel, feedback mechanism, digital adoption banner, expand-all accordions, and fixed copy and share features" loading="lazy" /><figcaption>Redesigned article pages</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Fixed breadcrumbs, sharing and expand-all controls make articles easier to navigate.</li><li>Version history supports quality assurance when reviewing earlier customer interactions.</li><li>Feedback helps knowledge managers identify articles needing improvement. Digital self-service banners connect colleagues with customer guides.</li></ul></div>
 <div class="cs-two-col cs-two-col--evidence-below">
               <div class="cs-two-col__content">
                 <h3 class="cs-two-col__heading">Saved audience in practice</h3>
                 <div class="cs-two-col__body">
-                  <p>Saving an audience automatically filtered searches, communications and processes to match a colleague's work.</p>
+                  
                   
                 </div>
               </div>
@@ -346,10 +342,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
           <div class="cs-phase__body">
             <p>After the AI search engine was deployed, search volumes fell by 50%, while the number of unique users remained stable. Our hypothesis was that colleagues were finding what they needed more quickly, with fewer repeat searches. In my follow-up survey, colleagues also reported being able to find the information they needed more often.</p>
-            <p>Saved audiences reached 50% adoption in the first month without mandatory training and almost immediately tripled filtered searches. We had not quantified the additional time savings from fewer repeat searches or personalisation. The estimated 200 or more hours saved each month relates solely to the faster search engine.</p>
+            <p>Saved audiences reached 50% adoption in the first month without mandatory training, and filtered searches almost immediately tripled.</p>
             
 
-            <p>Over the 12-month period, i-Exchange NPS increased by 11.7%, turning around a long-declining trend and bringing user sentiment back on track.</p>
+            
 <figure class="cs-two-col__media">
                 <img width="1548" height="722" src="/assets/images/i-exchange/i-exchange-results-result-nps-chart.jpg" alt="Chart showing i-Exchange NPS scores over 12 months, demonstrating the 11.7% improvement and the turnaround of a previously declining trend following the search and personalisation changes" loading="lazy" />
                 <figcaption class="cs-two-col__caption">NPS over 12 months: a declining trend reversed, ending 11.7% higher than when the project started.</figcaption>
@@ -362,7 +358,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     
 
     <section class="cs-phase" aria-labelledby="wider-service"><div class="container"><h2 id="wider-service" class="cs-phase__heading">Keeping information useful</h2><div class="cs-phase__body">
-<p>One of the things I liked most about the new search engine was that it could continue to improve after release. If colleagues repeatedly searched for a term and selected an article further down the results, the machine learning algorithm could learn from those selections and adjust its ranking.</p><p>We also gained access to a much better search dashboard. We could review common typos, promote important articles and investigate searches that returned nothing. Sometimes the problem wasn't search at all. We simply didn't have the information a colleague needed. We now had another way to identify those gaps without waiting for a question on Community.</p><p>Alongside the redesign, I wrote ServiceNow article guides so business analysts could use reusable dropdowns, callouts and tables consistently without relying on me. I also supported a Power App to track incoming requests and a hub explaining the team's processes and stakeholder requirements.</p><p>One initiative became a separate project: <a href="/case-studies/digital-adoption">encouraging digital adoption without compromising customer choice</a>. I used frontline research to introduce reusable guidance across more than 40 banking processes.</p><p>The redesign helped colleagues find information, while these changes supported the people and processes that kept that information useful.</p>
+<p>Search continued to improve after release. If colleagues repeatedly selected an article further down the results for a particular query, the engine could learn from their selections and adjust its ranking.</p><p>The search dashboard let us review typos, promote important articles and investigate searches that returned nothing. Sometimes we simply didn't have the information a colleague needed. We could now identify those gaps without waiting for a question on Community.</p><p>I also wrote article guides so analysts could maintain consistent content without relying on me.</p><p>Related work: <a href="/case-studies/digital-adoption">encouraging digital adoption without compromising customer choice</a>.</p>
 </div></div></section>
 <section class="cs-retro" aria-labelledby="cs-retro-heading">
       <div class="container">
@@ -372,20 +368,14 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
         <ul class="cs-retro__grid" role="list"><li class="cs-retro__item"><h3 class="cs-retro__item-title">Understanding the wider service</h3><p class="cs-retro__item-body">I'd create an ecosystem map and a service map early in discovery to better understand the relationships between colleagues, operational teams and technology. I'd also spend more time understanding how ServiceNow stored and structured information before changing how colleagues accessed it.</p></li>
 
-          <li class="cs-retro__item">
-            <h3 class="cs-retro__item-title">Workshop facilitation</h3>
-            <p class="cs-retro__item-body">My first workshop lost focus because I spent half the session explaining the context. I repeated it with a handout to set expectations in advance. I'd invest in facilitation training to keep future sessions focused.</p>
-          </li>
+          
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Unmoderated testing</h3>
             <p class="cs-retro__item-body">IT could not approve a browser plug-in, so I relied on moderated testing with a smaller sample than I'd have liked. I'd investigate testing tools and approvals earlier to improve confidence before release.</p>
           </li>
 
-          <li class="cs-retro__item">
-            <h3 class="cs-retro__item-title">Figma and design systems</h3>
-            <p class="cs-retro__item-body">I lost time formatting Figma files and preparing handovers before I understood auto-layout and components. Santander's Flame design system helped me work faster. I'd develop those skills earlier and understand the principles behind the design system.</p>
-          </li>
+          
 
         </ul>
       </div>

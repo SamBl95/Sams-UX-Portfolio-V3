@@ -282,3 +282,8 @@ Owner requested Learnings as the public content category. Updated labels and sec
 ## i-Exchange editorial revision — 14 December 2026
 - Reviewed V2 original, V3 source and case study standard. Added owner-confirmed operational context, competing needs, collaborative validation, staged audience delivery, search analytics and reflection. Retained Service Designer hero title at owner's request and all 26 image references. Reading time recalculated (20 min, approximate source-text count).
 - No new retrospective artefacts or quantified downstream outcomes. Build, browser, accessibility and independent evidence/permissions checks outstanding. GitHub development only; no Vercel deployment.
+
+
+## i-Exchange copy edit — 14 December 2026
+- Applied case study standard as editorial filter. Removed peripheral ticketing detail, repeated explanations, redundant comparison introductions and less relevant reflection items. Retained all 26 image references, metrics and key research, decisions and delivery evidence. Approximate source-text count 3398 to 2160; reading time 14 min.
+- GitHub development only. Build, visual, accessibility and independent evidence checks outstanding.
