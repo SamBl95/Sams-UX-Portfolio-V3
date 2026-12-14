@@ -485,7 +485,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   box-sizing: border-box;
   width: 100%;
   height: auto;
+  min-height: 0;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
   aspect-ratio: 5 / 4;
+  align-self: start;
   object-fit: contain;
   object-position: center;
   max-width: 100%;
@@ -493,6 +498,15 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 }
 .case-study .cs-artifact-grid--story > figure > figcaption {
   margin-top: .75rem;
+}
+.case-study .cs-artifact-grid--story > figure {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+.case-study .cs-artifact-grid--story > figure > img:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
 }
 .case-study .ie-story-caption { display: none; }
 @media (max-width: 700px) {
