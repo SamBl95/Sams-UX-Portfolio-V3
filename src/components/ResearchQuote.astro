@@ -1,0 +1,17 @@
+---
+interface Props { quote: string; attribution?: string; }
+const { quote, attribution = "Survey respondent" } = Astro.props;
+---
+<figure class="research-quote">
+  <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M10 4C5 4 2 8 2 13v6h8v-8H6c0-2 1-4 4-5zm12 0c-5 0-8 4-8 9v6h8v-8h-4c0-2 1-4 4-5z"/></svg>
+  <blockquote><p>{quote}</p></blockquote>
+  <figcaption>{attribution}</figcaption>
+</figure>
+<style>
+.research-quote { margin: 1rem 0 1.5rem; padding: 1rem; background: #eaf0f5; color: #172b40; }
+.research-quote svg { display: block; margin-bottom: .5rem; }
+.research-quote blockquote { margin: 0; padding: 0; border: 0; background: transparent; font-style: normal; }
+.research-quote blockquote p { margin: 0; font-style: normal; }
+.research-quote figcaption { margin-top: .75rem; color: #465666; font-size: 1rem; font-style: normal; }
+:global(.cs-phase:nth-of-type(even)) .research-quote { background: #fff; }
+</style>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CaseStudyHero from "../../components/CaseStudyHero.astro";
+import ResearchQuote from "../../components/ResearchQuote.astro";
 ---
 <BaseLayout title="i-Exchange knowledge base overhaul | Samuel Blake" description="Redesigning Santander's i-Exchange knowledge base, improving search accuracy by 35% and saving colleagues an estimated 200 or more hours a month through faster search alone."><article class="case-study">
 
@@ -74,21 +75,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
         
 
         
-        <section class="cs-phase" aria-labelledby="phase-empathise"><div class="container"><h2 id="phase-empathise" class="cs-phase__heading">Understanding the problem properly</h2><div class="cs-phase__body">
+        <section class="cs-phase" aria-labelledby="phase-empathise"><div class="container"><h2 id="phase-empathise" class="cs-phase__heading">Understanding how colleagues find information</h2><div class="cs-phase__body">
 <p>Until this point, i-Exchange had been a business-led service. The team had extensive knowledge of banking processes and technology, but I wanted to understand how well the service worked for the people using it every day.
-</p><p>I planned and carried out discovery to understand how colleagues found and used information during customer interactions, with coaching and support in developing my research plan from a lead researcher on another team.</p>
-<p>My survey received over 400 responses from a population of around 10,000 Customer Interactions colleagues. Interviews and shadowing in branches and contact centres helped me understand the problems behind those responses. I also mapped journeys.</p>
-<p>Alongside the user research, I mapped the site, audited its content and carried out a heuristic evaluation to identify usability issues across the service. I also reviewed other knowledge bases to explore how they approached similar problems.</p>
+</p><p>With coaching and support from a lead researcher on another team, I developed a research plan to understand how colleagues found and used information.</p>
+<p>My survey received over 400 responses from a population of around 10,000 Customer Interactions colleagues.</p>
+<p>I conducted interviews, shadowed colleagues in branches and contact centres, mapped journeys and ran several workshops with frontline colleagues across fraud, retail banking and branch teams. This helped me understand the experiences and behaviours behind the survey responses.</p>
+<p>To better understand the service itself, I mapped the site, audited its content and carried out a heuristic evaluation. I also reviewed other knowledge bases to understand how they approached finding and organising information.</p>
 <figure class="image-block image-block--full">
               <img width="3200" height="924" src="/assets/images/i-exchange/i-exchange-emp-ev-site-map.jpg" alt="Full site map of i-Exchange showing the information architecture of the redesigned knowledge base, with all pages, navigation paths, and audience-filtered content areas mapped out" loading="lazy" />
-              <figcaption class="image-block__caption">Site map: understanding what information existed, how it was organised, and where users might lose confidence.</figcaption>
+              <figcaption class="image-block__caption">Mapping the structure of i-Exchange and its existing information architecture.</figcaption>
             </figure>
-<h3>Not everyone had the same problem</h3>
+<h3>Not everyone used i-Exchange in the same way</h3>
 <p>I ran a workshop with the business analysts responsible for maintaining i-Exchange and four Community moderators. I also interviewed two change managers.</p>
 <p>Their responsibilities spanned multiple areas of banking, so they needed access to the full knowledge base. The business analysts were also familiar with many of the articles they'd written or updated, making it easier for them to find information using the existing search engine.</p>
-<p>Frontline colleagues had different needs. Someone working in card fraud might only use a handful of processes each day, whereas a generalist colleague in a branch would need information covering several areas of banking.</p>
+<p>Someone working in card fraud might only use a handful of processes each day, whereas a generalist colleague in a branch would need information covering several areas of banking.</p>
 <p>These needs weren't fixed either. Some colleagues wanted to learn about other areas of the bank, while others needed to find an article to understand which teams followed a particular process.</p>
-<p>I needed to make relevant information easier to find without making other information harder to access.</p>
+
 
 </div></div></section>
 
@@ -107,16 +109,15 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <p><strong>45% of survey respondents reported issues with the search engine.</strong></p>
 <p>Colleagues expected search to work like Google. They were accustomed to search engines that could interpret their queries, accommodate spelling mistakes and return relevant results.</p>
 <p>i-Exchange wasn't meeting those expectations. This reflected Jakob's Law: people form expectations of a digital service based on their experiences of other services.</p>
-<p>"The search engine is slow, doesn't interpret queries and has no allowance for user errors. This repeatedly wastes time for colleagues and customers."</p>
-<p>Some colleagues had stopped using search altogether and found other ways to access the information they needed.</p>
-<p>i-Exchange already had a basic favourites feature, but there was an opportunity to make better use of it.</p>
-<p>Improving search was only part of the solution. I also wanted to make frequently used information easier to access directly.</p>
+<ResearchQuote quote="The search engine is slow, doesn't interpret queries and has no allowance for user errors. This repeatedly wastes time for colleagues and customers." />
+<p>What caught my attention was that some colleagues had stopped using search altogether.</p>
+<p>Instead, they saved browser bookmarks, looked for answers on Community or relied on large Microsoft Teams chats to ask colleagues for links to articles.</p>
+<p>Due to the way articles were versioned, browser bookmarks often directed colleagues to outdated versions of banking processes.</p>
+<p>I was particularly interested in these behaviours because i-Exchange already had a basic favourites feature.</p>
 <h3>Finding relevant information</h3>
 <p>With over 6,000 articles covering different areas of banking, colleagues were frequently exposed to information that wasn't relevant to their work.</p>
 <p>Audience filters helped narrow down results, but colleagues had to reapply them every time they searched.</p>
-<p>"It needs to have an update on the way we find information and the way in which you navigate the system, it is outdated."</p>
-<p>"Anything that would assist navigation would help but honestly, I don't know what."</p>
-<p>As I'd discovered through my research, simply restricting information based on someone's role wouldn't meet everyone's needs.</p>
+<ResearchQuote quote="It needs to have an update on the way we find information and the way in which you navigate the system, it is outdated." />
 </div>
 <div class="cs-artifact-grid cs-artifact-grid--balanced" role="group" aria-label="Define section evidence">
             <figure class="cs-artifact-grid__item">
@@ -133,7 +134,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <p class="cs-emphasis__eyebrow">Problem statement</p>
 <p class="cs-emphasis__text">Colleagues struggled to find the information they needed to carry out their work, which could delay the support customers received.</p>
 </div>
-<p>I wanted to improve how colleagues found information and give them greater control over the information they were presented with.</p>
+
 </div>
 </section>
 

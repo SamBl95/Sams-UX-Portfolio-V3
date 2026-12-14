@@ -308,3 +308,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Completed approved i-Exchange discovery priorities narrative, wider improvement pipeline, Google expectations and Jakob's Law, retained research quotes and screenshots, simplified problem statement heading. Development only; build and rendered checks outstanding.
 
 - Added approved favourites narrative across discovery, homepage design and outcomes; clarified reduced search volume as a hypothesis with multiple possible contributors. Consolidated heuristic evaluation into discovery methods and removed standalone heading. Development only; build and visual checks outstanding.
+
+- Revised discovery narrative following owner review: frontline workshops, differing needs, bookmark/versioning and Community/Teams workarounds, no premature solutions, removed redundant navigation quote. Added reusable semantic ResearchQuote component for two survey responses. Development only; build and visual checks outstanding.
