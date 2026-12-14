@@ -318,3 +318,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Added owner-approved qualitative finding on low filter usage. Exact pre-change filter rate remains an evidence gap; no percentage inferred from adoption or historical tripling claim. Development only; build and visual checks outstanding.
 
 - Updated i-Exchange problem statement to reflect owner-confirmed research findings of colleague frustration and longer customer waits, rather than hypothetical delays. Development only; build and visual checks outstanding.
+
+- Completed approved opening/discovery editorial review: user-centred summary priorities, expanded NPS, consistent role, corrected sitemap alt text, removed redundant theory and generic quote, moved analytics into body copy. Clarified faithful-redraw provenance rule. No build or visual checks; development only.
