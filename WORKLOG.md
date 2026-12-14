@@ -287,3 +287,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 ## i-Exchange copy edit — 14 December 2026
 - Applied case study standard as editorial filter. Removed peripheral ticketing detail, repeated explanations, redundant comparison introductions and less relevant reflection items. Retained all 26 image references, metrics and key research, decisions and delivery evidence. Approximate source-text count 3398 to 2160; reading time 14 min.
 - GitHub development only. Build, visual, accessibility and independent evidence checks outstanding.
+
+- Follow-up editorial adjustment: moved the i-Exchange scope statement from background to problem definition, linking it to discovery findings. No deployment or browser checks.
