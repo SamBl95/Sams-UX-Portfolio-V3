@@ -326,3 +326,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Applied approved chapter 3 editorial refinements: governance heading, concise evidence-to-decision connection and transition back to differing information needs. Development only; build, visual and confidentiality checks outstanding.
 
 - Combined personalisation and prototyping into Making information relevant. Owner confirmed separate solution workshops with same user groups, rejected separate knowledge bases and role-based permissions, dashboard sketches, existing article audience categorisation, early prototype feedback and rejected personal profile idea. Retained all workshop and prototype images and prototype anchor; revised captions to avoid unsupported specific testing findings. Development only; build, visual and confidentiality checks outstanding.
+
+- Approved chapter 4 editorial refinements: concise opening, affinity themes before evidence, direct technical rationale, profile introduction before wireframes, merged prototype subsection and transition into validation. Development only; build, visual, accessibility and confidentiality checks outstanding.
