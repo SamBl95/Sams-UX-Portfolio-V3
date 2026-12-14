@@ -300,3 +300,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Fixed story image selectors to account for the runtime image viewer button wrapper; explicit equal-aspect button frames and centred contained images, decorative border override. Screenshot showed previous direct-child selectors missed wrapped images. Browser and embedded asset border verification outstanding.
 
 - Confirmed green borders embedded in three original story JPEGs. Added lossless SVG viewport crops (3 source pixels per edge), preserving originals and updating displayed dimensions and illustration alt text. Browser verification outstanding; development only.
+
+- Revised i-Exchange discovery framing and approved user-needs subsection: full knowledge base users, specialist and generalist frontline roles, learning and cross-team process lookup. Removed unverified filtered-search statistic pending original data. Development only; build and visual checks outstanding.
