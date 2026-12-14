@@ -3,7 +3,7 @@ import { projects, insightTitles } from "../data/projects.js";
 const relatedSummaries = {
   "fraud-reporting": "Turning 18 reporting processes into two clearer journeys.",
   "capita": "Improving a live government service within real-world constraints.",
-  "i-exchange": "Improving search accuracy by 35% across five million annual searches.",
+  "i-exchange": "Improving search performance and making information more relevant to colleagues.",
   "matalan": "Helping customer research become part of everyday decisions.",
   "cassi": "Increasing feedback submissions by 30% in three weeks.",
   "community": "Reducing load times and saving an estimated 97 hours a month.",
@@ -37,7 +37,7 @@ const remaining = relatedProjects
 .next-work {
   max-width: none;
   margin-top: 0;
-  padding-top: 0;
+  padding-top: clamp(var(--spacing-32), 5vw, var(--spacing-64));
   border-top: 0;
 }
 
