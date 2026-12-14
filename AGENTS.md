@@ -95,3 +95,6 @@ The Service Standard is a **fallback framework, not a claim of compliance or a m
 
 ## Source of truth
 Current repository files are authoritative for implemented behavior; this file records editorial and working conventions. Where notes conflict with source or the user's latest direction, verify and ask rather than silently assuming.
+
+## Deployment allowance
+Development work means GitHub development branch commits only. Do not trigger Vercel previews or production deployments unless Sam explicitly requests the respective deployment. Batch changes to conserve deployment allowance.

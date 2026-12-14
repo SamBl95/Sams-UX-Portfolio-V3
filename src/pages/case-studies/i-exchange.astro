@@ -14,7 +14,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   <div class="cs-summary__inner container">
     <h2 id="cs-summary-heading">Project summary</h2>
     <p>For a website called Information Exchange, finding information was surprisingly difficult.</p>
-    <p>As the sole designer, with no additional research budget, I spent a year working with colleagues across Santander to change that. My research identified two fundamental problems:</p>
+    <p>i-Exchange supported colleagues across Santander UK with banking processes, reference information and operational communications. As the sole designer, with no additional research budget, I spent a year working with colleagues to tackle two problems:</p>
     <ul role="list" class="ie-summary-problems">
       <li>Colleagues struggled to find information quickly because the search engine couldn't reliably interpret their queries or accommodate simple mistakes.</li>
       <li>Colleagues struggled to find information relevant to their role, having to repeatedly filter and navigate through thousands of unrelated articles.</li>
@@ -40,7 +40,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
         
 
         <section class="cs-phase" aria-labelledby="phase-background"><div class="container"><h2 id="phase-background" class="cs-phase__heading">Let's set the scene</h2><div class="cs-phase__body">
-<p>i-Exchange (or information exchange) is a process knowledge base used by frontline colleagues at Santander during customer interactions. Simply put, it's a big instruction manual for banking processes.</p>
+<p>i-Exchange (or Information Exchange) is used by customer interactions colleagues across Santander UK, from branches and contact centres to Homes, fraud, investments, credit cards and business banking. Simply put, it's a big instruction manual for banking, but it does quite a bit more than that.</p>
+<p>Alongside processes, it holds directories, definitions and guidance, including how to support vulnerable customers. Our team also managed internal communications, incidents and initiatives. Change managers connected us with the rest of the bank. If a regulation changed, for example, they could raise a request through our Power App for us to update processes and issue communications.</p>
+<p>If colleagues couldn't find something, they'd often ask a manager or raise a question on Community, our internal support forum. Sometimes a question revealed a gap in our guidance, which our team would take forward and write a process for.</p>
+<p>There's a much bigger story to i-Exchange, but for this case study I'm going to focus on search and personalisation.</p>
 <p>In my previous fraud role, I used i-Exchange every day to follow the correct processes. It was full of bugs and usability problems. It was so frustrating. I wanted to do something about it, so I pitched my ideas to the Product Owner. They offered me a job.</p>
 <div class="cs-artifact-grid cs-artifact-grid--story cs-artifact-grid--balanced" role="group" aria-label="Background story">
               <figure class="cs-artifact-grid__item">
@@ -78,7 +81,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 <h3>What the heuristic analysis found</h3>
 <p>The heuristic review surfaced problems across the homepage, search and articles. A cluttered navigation bar and mixed communications list made information hard to scan. Exact-match search punished small mistakes, and result cards gave colleagues little context beyond a title and ID.</p>
 <p>Within articles, there was no version history or feedback mechanism, breadcrumbs were broken and content hidden in collapsed accordions was difficult to search.</p>
-<p>These were all opportunities for improvement, but with five million searches a year, the most important question was whether colleagues could find the information they needed to serve customers.</p>
+<h3>Not everyone had the same problem</h3>
+<p>I ran a workshop with the business analysts who maintained i-Exchange and four Community moderators, and interviewed two change managers. It was surprisingly difficult to convince some of the team that search was a problem.</p>
+<p>Many analysts knew the titles of articles because they'd written or updated them. Exact-match search worked well for them. They also worked across the bank's content, so they had little need for personalisation. Compare that with a colleague in card fraud who might use the same handful of processes for most of their day.</p>
+<p>With five million searches a year, I wanted to prioritise the problems colleagues faced finding information without making life harder for the people maintaining it.</p>
 </div></div></section>
 
 
@@ -96,13 +102,12 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           <div class="cs-problem-statement" aria-label="Problem statement">
             <p class="cs-emphasis__eyebrow">Problem statement</p>
             <p class="cs-emphasis__text">
-              i-Exchange is not effectively providing colleagues with the information they need
-              to carry out their work, preventing customers from receiving support.
+              Colleagues struggle to find the information they need to carry out their work, which can delay the support customers receive.
             </p>
           </div>
 
           <div class="cs-phase__body">
-            <p>For a website called Information Exchange, you'd think we had this nailed. As a previous user, this was no surprise to me. It's the reason I joined the team. The research identified two main pain points.</p>
+            <p>When a search failed, the work could pass to a manager, a Community moderator or our knowledge team. My research identified two main pain points.</p>
 
             <h3>Pain point 1: Trouble searching</h3>
             <p>
@@ -207,7 +212,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             </div>
 <p>The ideas varied, from favourites and frequently viewed processes to audience-specific communications. But there was a way of bringing many of them together.</p>
 <p>If users were able to save their audience, I could automatically apply their preference to filter searches, communications and other content.</p>
-<p>Rather than asking colleagues to filter every search, i-Exchange could start with information relevant to their work.</p>
+<p>Colleagues could select multiple audiences, change or remove them and choose whether to save their preferences between sessions. Someone working across several business areas could still search the content they needed.</p>
 </div></div></section>
 
 
@@ -263,7 +268,8 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           </figure>
 <h3>The surprise was how much filtering mattered</h3>
 <p>AI search improved the test score by 5% on day one, without any machine learning optimisation. Filters were far more impactful. Applying a filter cut failed searches by a third and returned a top-three result 66 to 70% of the time, regardless of the engine used.</p>
-<p>The results gave us a reason to proceed with both improvements. A more capable search engine was important, but making it easier to search the right content was just as important.</p>
+<p>The analysts who had been sceptical about replacing search helped run these tests. They could see for themselves how the new engine handled real colleagues' queries. Article titles were still heavily weighted, and the analysts retained access to the backend CMS, so their own ways of finding content weren't lost.</p>
+<p>Seeing the results helped the team get behind the change. It also gave us a good reason to proceed with both improvements: better interpretation of queries and easier access to relevant content.</p>
 </div></div></section>
 
         
@@ -283,7 +289,9 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
             <h3>Long-term AI search upgrade</h3>
             <p>The search upgrade took nearly a year, including ServiceNow bugs found during development. I deployed AI search in November 2024, using an interim interface to launch months earlier and refining it as the back-end work progressed.</p>
             <h3>Short-term UI changes and saved audiences</h3>
-            <p>I split saved audiences into stages: store preferences, let users select them, display them and apply them from the homepage. Homepage updates followed a similar approach, with releases every two weeks.</p>
+            <p>ServiceNow didn't have a native mechanism for saving these preferences, so we had to develop one from scratch. I worked with the development team and ServiceNow development lead to prioritise the work and break it into releases.</p>
+<ol><li>Let colleagues define which business areas they wanted to see.</li><li>Let them update, remove or change those audiences.</li><li>Apply the preferences to searches, with the option to retain them between sessions.</li></ol>
+<p>Homepage updates followed a similar approach, with releases every two weeks.</p>
           </div>
           </div>
         </section>
@@ -337,7 +345,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
           </ul>
 
           <div class="cs-phase__body">
-            <p>After the AI search engine was deployed, search volumes fell by 50%, while the number of unique users remained stable. Our hypothesis was that colleagues were finding what they needed more quickly, with fewer repeat searches. Spellcheck, suggestions and machine learning were in use, and the analytics dashboard helped content teams identify search trends and knowledge gaps.</p>
+            <p>After the AI search engine was deployed, search volumes fell by 50%, while the number of unique users remained stable. Our hypothesis was that colleagues were finding what they needed more quickly, with fewer repeat searches. In my follow-up survey, colleagues also reported being able to find the information they needed more often.</p>
             <p>Saved audiences reached 50% adoption in the first month without mandatory training and almost immediately tripled filtered searches. We had not quantified the additional time savings from fewer repeat searches or personalisation. The estimated 200 or more hours saved each month relates solely to the faster search engine.</p>
             
 
@@ -353,16 +361,16 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 
     
 
-    <section class="cs-phase" aria-labelledby="wider-service"><div class="container"><h2 id="wider-service" class="cs-phase__heading">Beyond the interface</h2><div class="cs-phase__body">
-<p>i-Exchange was more than the screens colleagues interacted with. It connected the teams maintaining banking guidance with the people delivering customer service.</p><p>Alongside the redesign, I wrote ServiceNow article guides so business analysts could use reusable dropdowns, callouts and tables consistently without relying on me. I also supported a Power App to track incoming requests and a hub explaining the team's processes and stakeholder requirements.</p><p>One initiative became a separate project: <a href="/case-studies/digital-adoption">encouraging digital adoption without compromising customer choice</a>. I used frontline research to introduce reusable guidance across more than 40 banking processes.</p><p>The redesign helped colleagues find information, while these changes supported the people and processes that kept that information useful.</p>
+    <section class="cs-phase" aria-labelledby="wider-service"><div class="container"><h2 id="wider-service" class="cs-phase__heading">Keeping information useful</h2><div class="cs-phase__body">
+<p>One of the things I liked most about the new search engine was that it could continue to improve after release. If colleagues repeatedly searched for a term and selected an article further down the results, the machine learning algorithm could learn from those selections and adjust its ranking.</p><p>We also gained access to a much better search dashboard. We could review common typos, promote important articles and investigate searches that returned nothing. Sometimes the problem wasn't search at all. We simply didn't have the information a colleague needed. We now had another way to identify those gaps without waiting for a question on Community.</p><p>Alongside the redesign, I wrote ServiceNow article guides so business analysts could use reusable dropdowns, callouts and tables consistently without relying on me. I also supported a Power App to track incoming requests and a hub explaining the team's processes and stakeholder requirements.</p><p>One initiative became a separate project: <a href="/case-studies/digital-adoption">encouraging digital adoption without compromising customer choice</a>. I used frontline research to introduce reusable guidance across more than 40 banking processes.</p><p>The redesign helped colleagues find information, while these changes supported the people and processes that kept that information useful.</p>
 </div></div></section>
 <section class="cs-retro" aria-labelledby="cs-retro-heading">
       <div class="container">
 
         
-        <h2 id="cs-retro-heading" class="cs-retro__heading">Reflection</h2>
+        <h2 id="cs-retro-heading" class="cs-retro__heading">What I would do differently</h2><p>Looking back, I am proud of what we achieved. With the service design knowledge I have today, there are a few things I would approach differently.</p>
 
-        <ul class="cs-retro__grid" role="list">
+        <ul class="cs-retro__grid" role="list"><li class="cs-retro__item"><h3 class="cs-retro__item-title">Understanding the wider service</h3><p class="cs-retro__item-body">I'd create an ecosystem map and a service map early in discovery to better understand the relationships between colleagues, operational teams and technology. I'd also spend more time understanding how ServiceNow stored and structured information before changing how colleagues accessed it.</p></li>
 
           <li class="cs-retro__item">
             <h3 class="cs-retro__item-title">Workshop facilitation</h3>

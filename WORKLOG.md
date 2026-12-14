@@ -277,3 +277,8 @@ Added insight titles and editorial headers, retained original evidence and URLs,
 ## 2026-12-13 — Rename Insights to Learnings
 
 Owner requested Learnings as the public content category. Updated labels and section links; retained detail URLs and internal content classification. Development only; verification pending.
+
+
+## i-Exchange editorial revision — 14 December 2026
+- Reviewed V2 original, V3 source and case study standard. Added owner-confirmed operational context, competing needs, collaborative validation, staged audience delivery, search analytics and reflection. Retained Service Designer hero title at owner's request and all 26 image references. Reading time recalculated (20 min, approximate source-text count).
+- No new retrospective artefacts or quantified downstream outcomes. Build, browser, accessibility and independent evidence/permissions checks outstanding. GitHub development only; no Vercel deployment.
