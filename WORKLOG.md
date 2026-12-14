@@ -296,3 +296,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Revised i-Exchange opening to lead with personal experience and bridge into discovery. Retained three storytelling assets and desktop captions; mobile uses three-column strip and collective caption. Added responsive storytelling guidance. GitHub development only; visual, build and viewer checks outstanding.
 
 - Storytelling strip: retained uniform 5:4 image frames at both breakpoints, removed decorative borders, shadows and padding from story figures/images; preserved keyboard focus. Visual verification outstanding; no deployment.
+
+- Fixed story image selectors to account for the runtime image viewer button wrapper; explicit equal-aspect button frames and centred contained images, decorative border override. Screenshot showed previous direct-child selectors missed wrapped images. Browser and embedded asset border verification outstanding.

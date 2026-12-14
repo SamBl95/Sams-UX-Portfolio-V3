@@ -480,17 +480,26 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   min-width: 0;
   margin: 0;
 }
-.case-study .cs-artifact-grid--story > figure > img {
+.case-study .cs-artifact-grid--story > figure :global(.case-image-zoom) {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.case-study .cs-artifact-grid--story > figure img {
   display: block;
   box-sizing: border-box;
   width: 100%;
-  height: auto;
+  height: 100%;
   min-height: 0;
-  border: 0;
+  border: 0 !important;
   box-shadow: none;
   padding: 0;
   aspect-ratio: 5 / 4;
-  align-self: start;
+  align-self: center;
   object-fit: contain;
   object-position: center;
   max-width: 100%;
@@ -504,7 +513,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
   box-shadow: none;
   padding: 0;
 }
-.case-study .cs-artifact-grid--story > figure > img:focus-visible {
+.case-study .cs-artifact-grid--story > figure img:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 2px;
 }
@@ -515,7 +524,7 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
     gap: var(--spacing-8);
     margin-top: var(--spacing-16);
   }
-  .case-study .cs-artifact-grid--story > figure > img {
+  .case-study .cs-artifact-grid--story > figure img {
     width: 100%;
     margin: 0;
   }
