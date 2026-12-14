@@ -7,24 +7,20 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
     
 
-    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["In controlled testing, AI search and filtering increased top-three relevant results from 53% to 70%.","An estimated 450 hours less waiting time each month."]} details={[["Timeline","12 months"]]}>
+    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"Making it easier for around 13,000 banking colleagues to find the information they need to support customers."} outcomes={["In controlled testing, AI search and filtering increased top-three relevant results from 53% to 70%.","An estimated 450 hours less waiting time each month."]} details={[["Timeline","12 months"]]}>
 
 
 </CaseStudyHero>
 <section class="cs-summary" aria-labelledby="cs-summary-heading">
   <div class="cs-summary__inner container">
     <h2 id="cs-summary-heading">Project summary</h2>
-    <p>For a website called Information Exchange, finding information was surprisingly difficult.</p>
-    <p>i-Exchange supported around 13,000 colleagues across Santander UK with banking processes, reference information and operational communications. Difficulty finding information frustrated colleagues and left customers waiting.</p>
-    <p>As the sole designer and researcher, with no additional research budget, I worked with colleagues to move an established, business-led service towards a more user-centred approach.</p>
-    <p>I worked on improvements across the service, but this case study focuses on two priorities I identified through research:</p>
-    <ul role="list" class="ie-summary-problems">
-      <li>Helping colleagues find information more quickly.</li>
-      <li>Helping colleagues find information relevant to their work without restricting access to the wider knowledge base.</li>
-    </ul>
-    <p>I built a business case for better search technology, secured international approval for its deployment and designed a more personalised experience. I used workshops, iterative prototyping and 4,000 individual search queries to validate the changes, working with the team to deliver them through incremental releases.</p>
-    <p>Across the wider service, the colleague satisfaction score increased by 11.7 percentage points. AI search and filtering increased top-three relevant results from 53% to 70% in testing, search volumes halved and saved audiences reached 50% adoption within the first month.</p>
-    <p>I estimate that faster responses and fewer searches reduced waiting time by over 450 hours each month.</p>
+<p>i-Exchange supported around 13,000 colleagues across Santander UK with banking processes, reference information and operational communications. Difficulty finding information frustrated colleagues and left customers waiting.</p>
+<p>As the sole designer and researcher, with no additional research budget, I worked with colleagues to move an established, business-led service towards a more user-centred approach.</p>
+<p>My research identified two priorities:</p>
+<ul role="list" class="ie-summary-problems"><li>Helping colleagues find information more quickly.</li><li>Making information relevant to their work without restricting access to the wider knowledge base.</li></ul>
+<p>I built a business case for better search technology, helped secure international approval for a UK pilot and designed a more personalised experience. Through workshops, iterative prototyping and collaborative testing of 4,000 individual search queries, I worked with the team to validate and deliver these improvements.</p>
+<p>In controlled testing, combining AI search with audience filtering increased the proportion of queries returning the expected article in the first three results from 53% to 70%. Following the wider redesign, search volumes halved whilst the number of unique users remained stable, and overall colleague satisfaction improved.</p>
+<p>I retrospectively estimate that faster responses and fewer searches reduced waiting time by over 450 hours each month.</p>
   </div>
 </section>
 
@@ -103,7 +99,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
           <h2 id="phase-define" class="cs-phase__heading">Identifying priorities</h2>
 <div class="cs-phase__body">
 <p>My research identified several recurring themes, including content quality, navigation, page load times, search and the relevance of information.</p>
-<p>Some improvements were already in the pipeline, including HTML guidelines, improvements to reusable components and a content writing style guide. A wider audit of the knowledge base was also underway.</p>
+<p>Improvements to content, reusable components and authoring guidelines were already underway.</p>
 <p>I focused my efforts on two of the strongest findings from discovery.</p>
 <h3>Finding information</h3>
 <p><strong>45% of survey respondents reported issues with the search engine.</strong></p>
@@ -231,7 +227,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
           </div>
 <p>As it turned out, colleagues weren't particularly interested!</p>
 <p>Feedback from the initial prototypes helped me prioritise and reorganise the information on the homepage, whilst modernising the look and feel of the service.</p>
-<p>Much of the existing functionality was worth retaining.</p>
+
 
 <div class="cs-before-after ie-iteration-pair" role="group" aria-label="i-Exchange hi-fi prototype iterations">
             <figure class="cs-before-after__item">
@@ -264,7 +260,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>Using a shared framework, we identified the article that should be prioritised for each query where possible and recorded its position in the results.</p>
 <p>I adapted the Net Promoter Score framework to create a search performance score. Results in positions one to three were classed as positive, fourth and fifth as neutral, and sixth or lower (including articles absent from the first page) as negative. The score was calculated by subtracting the percentage of negative results from positive results.</p>
 <figure class="image-block image-block--full">
-            <img width="3200" height="1800" src="/assets/images/i-exchange/i-exchange-test-result-search-testing.jpg" alt="Spreadsheet showing the results of 4,000 manual search tests comparing the old exact-match engine against the new AI search engine, with queries graded as promoter, neutral, or detractor using NPS framing" loading="lazy" />
+            <img width="3200" height="1800" src="/assets/images/i-exchange/i-exchange-test-result-search-testing.jpg" alt="Four search configurations compared: original unfiltered, AI unfiltered, original filtered and AI filtered. Top-three results were 53%, 56%, 66% and 70% respectively; performance scores were 23, 28, 46 and 52." loading="lazy" />
             <figcaption class="image-block__caption">Search testing results: top-three results increased from 53% to 70% when combining AI search with audience filtering.</figcaption>
           </figure>
 <h3>An unexpected finding</h3>
@@ -296,16 +292,16 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>Within the first month of releasing saved audiences, 50% of active users had an audience preference applied, without any mandatory training.</p></div>
 <div class="ie-comparison"><h3>Making information easier to find</h3>
 <p>The new search experience addressed many of the frustrations colleagues had shared during discovery. They no longer needed to be as precise with their queries, and their preferred audiences helped narrow the results to information relevant to their work.</p>
-<p>Alongside the improvements to search and personalisation, I took the opportunity to address some of the smaller frustrations colleagues had shared during discovery.</p>
+<p>I also addressed smaller usability issues identified during discovery.</p>
 <div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div>
-<ul class="ie-design-notes" role="list"><li>Spelling correction and natural language interpretation helped colleagues find articles without knowing their exact titles.</li><li>Preferred audiences could be temporarily changed without overwriting saved preferences.</li><li>Additional context helped colleagues identify relevant articles before opening them.</li><li>Sharing functionality was available directly from search results, without navigating to the bottom of an article.</li></ul>
-<p>Reloading i-Exchange restored colleagues' preferred audiences, allowing them to explore other areas of banking without having to reconfigure their preferences.</p>
+<ul class="ie-design-notes" role="list"><li>Spelling correction and natural language interpretation helped colleagues find articles without knowing their exact titles.</li><li>Temporarily change audiences, with saved preferences restored on reload.</li><li>Additional context helped colleagues identify relevant articles before opening them.</li><li>Sharing functionality was available directly from search results, without navigating to the bottom of an article.</li></ul>
+
 <p>Search responses were now almost instant.</p>
 <p>Following the wider redesign, search volumes halved whilst the number of unique users remained stable.</p>
 <p>My hypothesis was that colleagues were finding information more efficiently, whether through fewer repeat searches, more relevant results or direct access to processes from the homepage.</p>
 <p>Accounting for both faster responses and fewer searches, I retrospectively estimate that colleagues spent over 450 fewer hours each month waiting for search results.</p></div>
 <h3 id="phase-results">Improving the colleague experience</h3>
-<p>Over the course of the wider redesign, we reversed a declining trend in colleague satisfaction, with an 11.7 percentage point increase in the colleague satisfaction score.</p>
+<p>Over the course of the wider redesign, colleague satisfaction improved, with an 11.7 percentage point increase in the colleague satisfaction score.</p>
 <figure class="cs-two-col__media">
                 <img width="1548" height="722" src="/assets/images/i-exchange/i-exchange-results-result-nps-chart.jpg" alt="Comparison of colleague satisfaction responses in 2024 and 2025, reporting an 11.7 percentage point increase in the satisfaction score" loading="lazy" />
                 <figcaption class="cs-two-col__caption">Colleague satisfaction in 2024 and 2025. The original graphic reports the change in the satisfaction score using NPS terminology.</figcaption>
@@ -318,27 +314,20 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>For example, we discovered that colleagues were searching for error codes that our team wasn't familiar with. We could now identify these gaps and introduce the relevant information without waiting for someone to raise a question on Community.</p>
 <p>We also discovered that colleagues were searching for HR information, helping us better understand their expectations of i-Exchange and improve our guidance on searching.</p>
 <p>To support colleagues through the changes, we created guidance on getting the most out of the new search engine and introduced an i-Exchange user guide, accessible from the footer.</p>
-<p>The team now had another way of understanding colleagues' needs and using that information to continually improve the service.</p>
+
 </div></div></section>
 <section class="cs-retro" aria-labelledby="cs-retro-heading">
       <div class="container">
 
         
-        <h2 id="cs-retro-heading" class="cs-retro__heading">What I would do differently</h2><p>Looking back, there are a few things I'd approach differently.</p>
-
-        <ul class="cs-retro__grid" role="list"><li class="cs-retro__item"><h3 class="cs-retro__item-title">Understanding the wider service</h3><p class="cs-retro__item-body">I'd spend more time mapping the wider service during discovery, including the relationships between frontline colleagues, managers, Community and the teams responsible for maintaining information. I'd also spend more time understanding how ServiceNow stored and structured information. This would have helped me identify opportunities and technical constraints earlier.</p></li>
-
-          
-
-          <li class="cs-retro__item">
-            <h3 class="cs-retro__item-title">Planning research around constraints</h3>
-            <p class="cs-retro__item-body">I'd investigate research tools and security requirements much earlier. Although I was able to adapt my approach and conduct in-person testing, securing the necessary permissions could have allowed me to test with more colleagues across the bank.</p>
-          </li>
-
-          
-
-        <li class="cs-retro__item"><h3 class="cs-retro__item-title">Measuring success</h3><p class="cs-retro__item-body">I wouldn't use the same grouped scoring system to evaluate search performance again. Grouping results into positive, neutral and negative categories meant losing some of the detail we'd collected. I'd retain the individual result positions and use a more appropriate measure of search performance. I'd also establish clearer measures of how efficiently colleagues could find information, rather than relying primarily on overall satisfaction and search volumes.</p></li>
-        </ul>
+        <h2 id="cs-retro-heading" class="cs-retro__heading">What I would do differently</h2>
+<p>Having used i-Exchange for over a year as a frontline colleague, I joined the team with a good understanding of the service from a user's perspective. Understanding how it was delivered was a much bigger learning curve.</p>
+<p>I was fortunate to work in a team that gave me the freedom to explore, experiment and learn. Looking back, there are three things I'd approach differently.</p>
+<ul class="cs-retro__grid" role="list">
+<li class="cs-retro__item"><h3 class="cs-retro__item-title">Understanding how the service is delivered</h3><p class="cs-retro__item-body">It took me several months to discover the process for proposing changes to ServiceNow. Discovering the platform's technical documentation also helped me understand what was possible.</p><p class="cs-retro__item-body">Today, I'd undertake more comprehensive service mapping during discovery, exploring the teams, systems, responsibilities and processes that support the service. This would have helped me uncover the platform's development pathway and technical dependencies much earlier, giving me a better understanding of how to deliver change.</p></li>
+<li class="cs-retro__item"><h3 class="cs-retro__item-title">Planning research around constraints</h3><p class="cs-retro__item-body">I'd explore the technical and security requirements of research tools much earlier.</p><p class="cs-retro__item-body">Whilst I was able to adapt my approach when I couldn't use UserZoom, understanding these constraints earlier would have given me more time to explore alternative research methods and opportunities to test with colleagues across the bank.</p></li>
+<li class="cs-retro__item"><h3 class="cs-retro__item-title">Measuring success</h3><p class="cs-retro__item-body">I wouldn't use the same grouped scoring system to evaluate search performance again. Grouping results into positive, neutral and negative categories meant losing some of the detail we'd collected.</p><p class="cs-retro__item-body">I'd also establish measures of how effectively colleagues could find and use information to support customers. Whilst search performance and satisfaction were useful indicators, measuring the time and effort involved in finding information would have given me a better understanding of the impact on frontline colleagues.</p></li>
+</ul>
       </div>
     </section>
 
