@@ -40,11 +40,11 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
         
 
         <section class="cs-phase" aria-labelledby="phase-background"><div class="container"><h2 id="phase-background" class="cs-phase__heading">Let's set the scene</h2><div class="cs-phase__body">
-<p>i-Exchange is used by customer interactions colleagues across Santander UK, from branches to specialist contact centres. Simply put, it's a big instruction manual for banking processes.</p>
-<p>Our team maintained guidance, directories and operational communications, working with change managers to keep information up to date.</p>
-<p>If colleagues couldn't find something, they'd ask a manager or raise a question on Community, our internal support forum. Questions sometimes revealed gaps in guidance that our team needed to address.</p>
-
-<p>In my previous fraud role, I used i-Exchange every day to follow the correct processes. It was full of bugs and usability problems. It was so frustrating. I wanted to do something about it, so I pitched my ideas to the Product Owner. They offered me a job.</p>
+<p>In my previous role in fraud prevention at Santander, I used i-Exchange every day. Simply put, it's a big instruction manual for banking processes.</p>
+<p>It supports around 10,000 Customer Interactions colleagues across branches and specialist contact centres. Alongside banking processes, it provides guidance, reference information and operational communications.</p>
+<p>If colleagues couldn't find the information they needed, they'd often ask a manager or raise a question on Community, our internal support forum.</p>
+<p>i-Exchange was full of bugs and usability problems. It was so frustrating. I wanted to do something about it, so I pitched my ideas to the Product Owner.</p>
+<p>They offered me a job.</p>
 <div class="cs-artifact-grid cs-artifact-grid--story cs-artifact-grid--balanced" role="group" aria-label="Background story">
               <figure class="cs-artifact-grid__item">
                 <img width="760" height="664" src="/assets/images/i-exchange/i-exchange-bg-dec-working-on-old-fraud-role.jpg" alt="Sam Blake working in the fraud prevention role at Santander, using i-Exchange daily and experiencing first-hand the usability problems that would later become the focus of the redesign" loading="lazy" />
@@ -61,8 +61,10 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
                 <figcaption class="cs-artifact-grid__caption">Pitched my ideas to the Product Owner. They offered me a job.</figcaption>
               </figure>
             </div>
+<p class="ie-story-caption">From using i-Exchange in fraud prevention to joining the team responsible for improving it.</p>
 <h3>Working within constraints</h3>
-<p>I joined a team of around 13 business analysts, many with decades of technical and banking experience. I was the only designer on the team, with no additional budget for user research. Alongside designing improvements, I was responsible for managing the development lifecycle.</p>
+<p>I joined a team of around 13 business analysts, many with decades of technical and banking experience. As the sole designer, I was responsible for researching, designing and managing the delivery of improvements, with no additional budget for user research.</p>
+<p>Before changing anything, I wanted to understand whether the problems I'd experienced were shared by colleagues across the bank.</p>
 
 </div></div></section>
 
@@ -492,11 +494,22 @@ import CaseStudyHero from "../../components/CaseStudyHero.astro";
 .case-study .cs-artifact-grid--story > figure > figcaption {
   margin-top: .75rem;
 }
+.case-study .ie-story-caption { display: none; }
 @media (max-width: 700px) {
-  .case-study .cs-artifact-grid--story { grid-template-columns: 1fr; }
+  .case-study .cs-artifact-grid--story {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-8);
+    margin-top: var(--spacing-16);
+  }
   .case-study .cs-artifact-grid--story > figure > img {
-    width: min(100%, 420px);
-    margin-inline: auto;
+    width: 100%;
+    margin: 0;
+  }
+  .case-study .cs-artifact-grid--story > figure > figcaption { display: none; }
+  .case-study .ie-story-caption {
+    display: block;
+    font-size: var(--type-16);
+    margin-top: var(--spacing-12);
   }
 }
 

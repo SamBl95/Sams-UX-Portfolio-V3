@@ -292,3 +292,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 
 
 - i-Exchange scope refinement: owner confirmed over 400 survey respondents from approximately 10,000 CI colleagues. Clarified discovery-led priorities and concurrent wider changes; removed article comparison from page (assets retained), unrelated banner/navigation and article-authoring detail. NPS contextualised as wider redesign outcome. Approximate source words 2176 to 2069, 24 images, 14 min read. No deployment or browser/build verification.
+
+- Revised i-Exchange opening to lead with personal experience and bridge into discovery. Retained three storytelling assets and desktop captions; mobile uses three-column strip and collective caption. Added responsive storytelling guidance. GitHub development only; visual, build and viewer checks outstanding.

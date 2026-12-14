@@ -32,3 +32,5 @@ Compare all case studies on mobile and desktop for backgrounds, heading sizes, s
 - Display the discreet 12px muted “Swipe for next” hint at the top right of the hero, alongside the back link, on touch-capable mobile widths below 768px only. Keep it non-interactive and avoid repeating it in the footer.
 
 - On the My work index, case study titles use plain descriptive links without decorative arrows. Cards end with a labelled, wrapping list of evidence-supported key skills (five per project); no proficiency ratings or arbitrary skill indicators.
+
+- Distinguish supplemental storytelling imagery from substantive research and design evidence. Compact responsive image strips with a collective caption are appropriate for storytelling sequences; preserve image proportions and access to enlargement. Do not apply this treatment to evidence requiring legibility or detailed comparison.
