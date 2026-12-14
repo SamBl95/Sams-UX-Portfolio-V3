@@ -252,47 +252,37 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
         
 
-        <section class="cs-phase" aria-labelledby="phase-test"><div class="container"><h2 id="phase-test" class="cs-phase__heading">Validating before building</h2><div class="cs-phase__body">
-
-<h3>User testing</h3>
-<p>IT couldn't approve the browser plug-in needed for unmoderated testing, so I ran moderated sessions instead. </p>
-<p>Colleagues responded well to saved audiences because they removed a repeated task.</p>
-<h3>Search testing</h3>
-<p>I worked with business analysts to run 4,000 manual searches in the test environment.</p>
-<p>We compared real queries on both engines, with and without audience filters, grading results as promoter, neutral or detractor to calculate an NPS-style test score.</p>
+        <section class="cs-phase" aria-labelledby="phase-test"><div class="container"><h2 id="phase-test" class="cs-phase__heading">Proving it would work</h2><div class="cs-phase__body">
+<h3>Testing with colleagues</h3>
+<p>I'd originally planned to use UserZoom for prototype testing, but I couldn't secure the necessary security permissions for frontline colleagues.</p>
+<p>Instead, I conducted in-person, one-to-one sessions with 12 colleagues. I asked them to work through key journeys within the prototype, explaining their thoughts as they went. I wanted to understand whether the interface made sense and behaved as they expected, particularly when selecting, changing and removing saved audiences.</p>
+<p>Colleagues responded positively to the prototype and the prospect of not having to repeatedly apply filters.</p>
+<h3>Putting search to the test</h3>
+<p>I set up a test environment using ServiceNow's AI search engine. Although it required further development before it could be integrated into the live service, it was sufficient for early validation.</p>
+<p>I extracted 4,000 individual queries from existing search analytics, proportionally representing the different business areas.</p>
+<p>Over two weeks, 13 business analysts, three Community moderators and a Community manager contributed to testing. We compared both search engines with and without manually applied audience filters.</p>
+<p>Using a shared framework, we identified the article that should be prioritised for each query where possible and recorded its position in the results.</p>
+<p>I adapted the Net Promoter Score framework to compare search performance: positions one to three were promoters, four and five were neutral, and anything below fifth or absent from the first page was a detractor.</p>
 <figure class="image-block image-block--full">
             <img width="3200" height="1800" src="/assets/images/i-exchange/i-exchange-test-result-search-testing.jpg" alt="Spreadsheet showing the results of 4,000 manual search tests comparing the old exact-match engine against the new AI search engine, with queries graded as promoter, neutral, or detractor using NPS framing" loading="lazy" />
-            <figcaption class="image-block__caption">4,000 manual test searches graded as promoter, neutral, or detractor using the same NPS framing as the live system.</figcaption>
+            <figcaption class="image-block__caption">4,000 manual test searches graded as promoter, neutral, or detractor using an adapted NPS-style scoring framework.</figcaption>
           </figure>
-<h3>The surprise was how much filtering mattered</h3>
-<p>AI search improved the test score by 5% on day one, without any machine learning optimisation. Filters were far more impactful. Applying a filter cut failed searches by a third and returned a top-three result 66 to 70% of the time, regardless of the engine used.</p>
-<p>The analysts who had been sceptical about replacing search helped run these tests. They could see for themselves how the new engine handled real colleagues' queries. Article titles were still heavily weighted, and the analysts retained access to the backend CMS, so their own ways of finding content weren't lost.</p>
-<p>Seeing the evidence for themselves helped the team get behind both improvements.</p>
+<h3>An unexpected finding</h3>
+<p>I'd expected AI search to be the biggest driver of improvements in accuracy. The new engine improved our adapted search score by 5%, and was particularly effective at reducing searches returning no results by accommodating spelling mistakes and interpreting queries.</p>
+<p>What surprised me was the impact of filtering. By narrowing the amount of information the search engine needed to consider, applying an audience filter improved results regardless of which engine we used.</p>
+<p>Applying a filter cut failed searches by a third, with the correct article appearing in the first three results 66 to 70% of the time. The AI engine had not yet benefited from machine learning based on colleague behaviour.</p>
+<h3>Building confidence within the team</h3>
+<p>Involving business analysts in testing gave them an opportunity to see how the new engine handled real queries. Article titles were still heavily weighted, and analysts retained access to the backend content management system, so their own ways of finding information weren't lost.</p>
+<p>Seeing the results for themselves helped the team get behind both improvements.</p>
+<h3 id="phase-implementation">Delivering improvements incrementally</h3>
+<p>Although the two improvements complemented each other, they could be developed and released independently.</p>
+<p>Whilst the ServiceNow team worked on integrating AI search, I worked directly with an engineer to develop saved audiences. ServiceNow didn't have a native mechanism for saving these preferences, so we needed to develop one from scratch.</p>
+<p>I broke the work into three stages:</p>
+<ol><li>Let colleagues define which business areas they wanted to see.</li><li>Let them update, remove or change those audiences.</li><li>Apply the preferences to searches, with the option to retain them between sessions.</li></ol>
+<p>This allowed me to deliver improvements incrementally whilst the wider ServiceNow development work continued. Nearly a year later, in November 2024, the AI search engine was ready for deployment.</p>
 </div></div></section>
 
-        
-
-        <section class="cs-phase" aria-labelledby="phase-implementation">
-          <div class="container">
-          
-          <h2 id="phase-implementation" class="cs-phase__heading">Delivering improvements incrementally</h2>
-
-          <div class="cs-phase__body">
-            <p>I managed the development lifecycle and prioritised releases with the developers.</p>
-            <p>While developers worked on the search upgrade, we released saved audiences and interface improvements in smaller increments.</p>
-            <h3>Long-term AI search upgrade</h3>
-            <p>The search upgrade took nearly a year, including ServiceNow bugs found during development. I deployed AI search in November 2024, using an interim interface to launch months earlier and refining it as the back-end work progressed.</p>
-            <h3>Releasing saved audiences</h3>
-            <p>ServiceNow didn't have a native mechanism for saving these preferences, so we had to develop one from scratch. I worked with the development team and ServiceNow development lead to prioritise the work and break it into releases.</p>
-<ol><li>Let colleagues define which business areas they wanted to see.</li><li>Let them update, remove or change those audiences.</li><li>Apply the preferences to searches, with the option to retain them between sessions.</li></ol>
-
-          </div>
-          </div>
-        </section>
-
-        
-
-        <section class="cs-phase" aria-labelledby="phase-solution"><div class="container"><h2 id="phase-solution" class="cs-phase__heading">The redesigned experience</h2><div class="cs-phase__body">
+<section class="cs-phase" aria-labelledby="phase-solution"><div class="container"><h2 id="phase-solution" class="cs-phase__heading">The redesigned experience</h2><div class="cs-phase__body">
 
 <div class="ie-comparison"><h3>A homepage that knows your audience</h3><p>I brought favourites onto the homepage, giving colleagues direct access to their saved articles without needing to search or navigate through the knowledge base.</p><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Set an audience once, rather than filter each search.</li><li>Access favourite and frequently viewed processes directly.</li><li>See communications relevant to your selected audiences.</li></ul></div>
 <div class="ie-comparison"><h3>More relevant search results</h3><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Natural language interpretation, spellcheck and genius suggestions help colleagues recover from imperfect queries.</li><li>Change or remove the saved audience when searching another business area's content.</li><li>See richer result information before opening an article.</li></ul></div>
@@ -375,6 +365,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
           
 
+        <li class="cs-retro__item"><h3 class="cs-retro__item-title">Measuring search performance</h3><p class="cs-retro__item-body">Looking back, I wouldn't use an NPS-style scoring system to evaluate search performance. Grouping results into promoters, neutrals and detractors meant losing some of the detail we'd collected. I'd retain the individual result positions and use a more appropriate measure of search performance.</p></li>
         </ul>
       </div>
     </section>
