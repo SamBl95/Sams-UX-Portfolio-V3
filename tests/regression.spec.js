@@ -26,13 +26,16 @@ test('case evidence keyboard dialog',async({page})=>{await page.goto('/case-stud
 
 for(const slug of ['fraud-reporting','capita','i-exchange','matalan','cassi','community','digital-adoption','debt-advice']) test(slug+' related case studies footer',async({page})=>{
  await page.goto('/case-studies/'+slug+'/');
- const related=page.getByRole('region',{name:'More case studies'});
+ const learnings=['capita','matalan','digital-adoption','debt-advice'];const cases=['fraud-reporting','i-exchange','cassi','community'];const isLearning=learnings.includes(slug);
+ const related=page.getByRole('region',{name:isLearning?'More learnings':'More case studies'});
  await expect(related).toBeVisible();
  await expect(related.locator('.next-work__card')).toHaveCount(3);
  expect(await related.locator('.next-work__card a').evaluateAll(links=>links.map(a=>a.getAttribute('href').replace(/\/$/,'')))).not.toContain('/case-studies/'+slug);
  await expect(page.locator('main > section').last()).toHaveClass('case-next-action');
  await expect(page.locator('.next-work + .case-next-action')).toHaveCount(1);
- await expect(page.locator('.case-study a[href="/#work"]')).toHaveCount(1);
+ const expectedGroup=isLearning?learnings:cases;
+ expect((await related.locator('.next-work__card a').evaluateAll(links=>links.map(a=>a.getAttribute('href').split('/').filter(Boolean).pop()))).sort()).toEqual(expectedGroup.filter(x=>x!==slug).sort());
+ await expect(page.locator('.cs-hero a')).toHaveAttribute('href',isLearning?'/work#learnings':'/work#case-studies');
 });
 
 test('case study sequential navigation and touch gestures',async({browser})=>{
@@ -41,8 +44,8 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  await page.goto('/case-studies/capita/');
  const nav=page.locator('[data-case-swipe]');
  await expect(nav).toBeHidden();
- await expect(nav).toHaveAttribute('data-previous','/case-studies/fraud-reporting');
- await expect(nav).toHaveAttribute('data-next','/case-studies/i-exchange');
+ await expect(nav).toHaveAttribute('data-previous','/case-studies/digital-adoption');
+ await expect(nav).toHaveAttribute('data-next','/case-studies/debt-advice');
  const swipe=async(dx,dy,x=195)=>page.locator('.cs-hero__lede').evaluate((el,{dx,dy,x})=>{
   const start=new Touch({identifier:1,target:el,clientX:x,clientY:200});
   const end=new Touch({identifier:1,target:el,clientX:x+dx,clientY:200+dy});
@@ -52,7 +55,7 @@ test('case study sequential navigation and touch gestures',async({browser})=>{
  },{dx,dy,x});
  await swipe(-20,140); await expect(page).toHaveURL(/capita/);
  await swipe(150,0,10); await expect(page).toHaveURL(/capita/);
- await swipe(-140,10); await expect(page).toHaveURL(/i-exchange/);
+ await swipe(-140,10); await expect(page).toHaveURL(/debt-advice/);
  await swipe(140,10); await expect(page).toHaveURL(/capita/);
  await page.goto('/case-studies/fraud-reporting/');await expect(page.locator('[data-case-swipe]')).toHaveAttribute('data-previous','/case-studies/community');
  await swipe(140,10);await expect(page).toHaveURL(/community/);
@@ -85,7 +88,7 @@ test('contact form handles success and failure without losing input',async({page
  await expect(form.getByLabel('Your message')).toHaveValue('');
 });
 
- test('debt advice challenge is clearly labelled and linked',async({page})=>{await page.goto('/');await expect(page.locator('.case-card').filter({hasText:'Designing a more supportive entry journey into debt advice'})).toContainText('Independent design challenge');await page.goto('/case-studies/debt-advice/');await expect(page.locator('.cs-summary')).toContainText('For this independent design challenge');await expect(page.locator('.cs-summary')).toContainText('I recommended a more continuous service');await expect(page.locator('.case-study')).toContainText('responsibility passed from marketing to the advice team');await expect(page.locator('.confidentiality-note')).toHaveCount(0);await expect(page.locator('footer a[href="/case-studies/debt-advice"]')).toHaveCount(1);});
+ test('debt advice challenge is clearly labelled and linked',async({page})=>{await page.goto('/');await expect(page.locator('.case-card').filter({hasText:'When organisational boundaries become customer problems'})).toContainText('Independent design challenge');await page.goto('/case-studies/debt-advice/');await expect(page.locator('.cs-summary')).toContainText('For this independent design challenge');await expect(page.locator('.cs-summary')).toContainText('I recommended a more continuous service');await expect(page.locator('.case-study')).toContainText('responsibility passed from marketing to the advice team');await expect(page.locator('.confidentiality-note')).toHaveCount(0);await expect(page.locator('footer a[href="/case-studies/debt-advice"]')).toHaveCount(1);});
 
 
 
@@ -95,11 +98,11 @@ test('mobile evidence opens a solid full viewport viewer',async({browser})=>{con
 
 test('debt advice original persona portraits on light cards',async({page})=>{await page.goto('/case-studies/debt-advice/');const cards=page.locator('.debt-personas > section');await expect(cards).toHaveCount(3);for(const card of await cards.all()){await expect(card.locator('.debt-persona-header')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');const img=card.locator('img.debt-persona-avatar');await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(el=>el.naturalWidth)).toBe(112);}});
 
-test('homepage and work index share the case study order',async({page})=>{await page.goto('/');const home=await page.locator('.case-card__title-link').evaluateAll(links=>links.map(link=>link.getAttribute('href')));await page.goto('/work/');const work=await page.locator('.case-card__title-link').evaluateAll(links=>links.map(link=>link.getAttribute('href')));expect(home).toEqual(work);expect(home[3]).toContain('debt-advice');});
+test('homepage features the first three entries of each work category',async({page})=>{await page.goto('/');const home=await page.locator('.case-card__title-link').evaluateAll(links=>links.map(link=>link.getAttribute('href')));await page.goto('/work/');const work=await page.locator('.case-card__title-link').evaluateAll(links=>links.map(link=>link.getAttribute('href')));expect(work).toEqual(['i-exchange','fraud-reporting','cassi','community','matalan','debt-advice','digital-adoption','capita'].map(x=>'/case-studies/'+x));expect(home).toEqual([...work.slice(0,3),...work.slice(4,7)]);});
 
 test('decorative case study illustrations do not open an image viewer',async({page})=>{await page.goto('/case-studies/cassi/');await expect(page.locator('.image-block--decorative .case-image-zoom,.image-block--decorative-wide .case-image-zoom')).toHaveCount(0);await expect(page.locator('.comparison-pair .case-image-zoom').first()).toBeVisible();});
 test('desktop viewer keeps wheel scrolling distinct from zoom',async({page})=>{await page.goto('/case-studies/debt-advice/');await page.getByRole('button',{name:/Enlarge image/}).first().click();const view=page.locator('.case-image-dialog__viewport');await expect(view).toHaveAttribute('data-zoomed','false');await view.dispatchEvent('wheel',{deltaY:-100});await expect(view).toHaveAttribute('data-zoomed','false');await view.dispatchEvent('wheel',{deltaY:-100,ctrlKey:true});await expect(view).toHaveAttribute('data-zoomed','true');await page.keyboard.press('0');await expect(view).toHaveAttribute('data-zoomed','false');});
 
-test('i-Exchange original design iterations and comparisons are visible without accordions',async({page})=>{await page.goto('/case-studies/i-exchange/');await expect(page.locator('.ie-iteration-pair')).toHaveCount(2);await expect(page.locator('.ie-iteration-pair figure img')).toHaveCount(4);await expect(page.locator('.ie-comparison .comparison-pair figure img')).toHaveCount(6);await expect(page.locator('.case-study details')).toHaveCount(0);for(const img of await page.locator('.ie-iteration-pair figure img').all()){await img.scrollIntoViewIfNeeded();await expect(img).toBeVisible();await expect.poll(()=>img.evaluate(el=>el.naturalWidth)).toBeGreaterThan(0);}});
+test('i-Exchange original design iterations and comparisons are visible without accordions',async({page})=>{await page.goto('/case-studies/i-exchange/');await expect(page.locator('.ie-iteration-pair')).toHaveCount(2);await expect(page.locator('.ie-iteration-pair figure img')).toHaveCount(4);await expect(page.locator('.ie-comparison .comparison-pair figure img')).toHaveCount(4);await expect(page.locator('.case-study details')).toHaveCount(0);for(const img of await page.locator('.ie-iteration-pair figure img').all()){await img.scrollIntoViewIfNeeded();await expect(img).toBeVisible();await expect.poll(()=>img.evaluate(el=>el.naturalWidth)).toBeGreaterThan(0);}});
 
-test('i-Exchange summary and results distinguish measured search speed savings from inferred benefits',async({page})=>{await page.goto('/case-studies/i-exchange/');const summary=page.locator('.cs-summary');await expect(summary.locator('.ie-summary-problems li')).toHaveCount(2);await expect(summary).toContainText('NPS increased by 11.7%');await expect(summary).toContainText('unique user numbers remaining stable');await expect(page.locator('section[aria-labelledby="phase-results"]')).toContainText('search volumes fell by 50%');await expect(page.locator('section[aria-labelledby="phase-results"]')).toContainText('solely to the faster search engine');await expect(page.locator('.case-study')).not.toContainText('120 hours');});
+test('i-Exchange distinguishes controlled search testing from estimated waiting time savings',async({page})=>{await page.goto('/case-studies/i-exchange/');const summary=page.locator('.cs-summary');await expect(summary.locator('.ie-summary-problems li')).toHaveCount(2);await expect(summary).toContainText('53% to 70%');await expect(summary).toContainText('search volumes halved whilst the number of unique users remained stable');await expect(summary).toContainText('retrospectively estimate');await expect(summary).toContainText('450 hours');await expect(page.locator('.case-study')).toContainText('11.7 percentage point increase');await expect(page.locator('.case-study')).not.toContainText('120 hours');await expect(page.locator('.case-study')).not.toContainText('NPS increased by 11.7%');});

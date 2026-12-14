@@ -344,3 +344,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Final i-Exchange editorial sweep: approved hero, summary and three reflections incorporated; copy tightened, chart alt text corrected, unsupported declining trend claim removed (graphic compares two years), international approval attribution qualified as helped secure. Owner-uploaded replacement PDF confirmed at existing public path. Reading time 19 minutes (3364 approximate words, 24 inline images). Source review completed; browser and assistive technology verification pending. Development only.
 
 - Simplified featured i-Exchange homepage card to focus on service purpose, scale, search and personalisation; detailed metrics remain in the case study. Development only.
+
+- Updated regression expectations for approved case study/learning grouping, navigation, featured subsets, debt advice title and i-Exchange evidence and outcomes. Preserved layout, accessibility, image viewer and other functional tests. Awaiting CI rerun before production.
