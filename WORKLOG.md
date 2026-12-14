@@ -314,3 +314,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Positioned search and filter evidence alongside respective findings, added supporting transitions and corrected filter caption/alt text. Recreated filter prompt as a scalable SVG web graphic, explicitly labelled and original JPEG retained. Updated case study evidence standard. Build and visual checks outstanding; development only.
 
 - Removed visible recreation label from faithful filter prompt illustration at owner's request; original and recreation provenance retained in repository. No deployment or visual checks.
+
+- Added owner-approved qualitative finding on low filter usage. Exact pre-change filter rate remains an evidence gap; no percentage inferred from adoption or historical tripling claim. Development only; build and visual checks outstanding.
