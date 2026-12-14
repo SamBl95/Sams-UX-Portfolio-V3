@@ -7,7 +7,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 
     
 
-    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["AI search and filtering improved search accuracy by 35% in controlled testing.","An estimated 450 hours less waiting time each month."]} details={[["Timeline","12 months"]]}>
+    <CaseStudyHero title="i-Exchange knowledge base overhaul" organisation="Santander UK" role="Service Designer" sector="Financial services" intro={"I joined the team as a user, having pitched my own ideas to the Product Owner. Over the next year, I helped overhaul a knowledge base handling five million searches annually."} outcomes={["AI search and filtering improved our search performance score by 35% in controlled testing.","An estimated 450 hours less waiting time each month."]} details={[["Timeline","12 months"]]}>
 
 
 </CaseStudyHero>
@@ -23,7 +23,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
       <li>Helping colleagues find information relevant to their work without restricting access to the wider knowledge base.</li>
     </ul>
     <p>I built a business case for better search technology, secured international approval for its deployment and designed a more personalised experience. I used workshops, iterative prototyping and 4,000 individual search queries to validate the changes, working with the team to deliver them through incremental releases.</p>
-    <p>Across the wider service, Net Promoter Score (NPS) increased by 11.7%. AI search and filtering improved search accuracy by 35% in testing, search volumes halved and saved audiences reached 50% adoption within the first month.</p>
+    <p>Across the wider service, Net Promoter Score (NPS) increased by 11.7%. AI search and filtering improved our search performance score by 35% in testing, search volumes halved and saved audiences reached 50% adoption within the first month.</p>
     <p>I estimate that faster responses and fewer searches reduced waiting time by over 450 hours each month.</p>
   </div>
 </section>
@@ -271,6 +271,7 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>I'd expected AI search to be the biggest driver of improvements in accuracy. The new engine improved our adapted search score by 5%, and was particularly effective at reducing searches returning no results by accommodating spelling mistakes and interpreting queries.</p>
 <p>What surprised me was the impact of filtering. By narrowing the amount of information the search engine needed to consider, applying an audience filter improved results regardless of which engine we used.</p>
 <p>Applying a filter cut failed searches by a third, with the correct article appearing in the first three results 66 to 70% of the time. The AI engine had not yet benefited from machine learning based on colleague behaviour.</p>
+<p>Combining AI search with audience filtering improved our search performance score by 35% compared with unfiltered searches using the original engine.</p>
 <h3>Building confidence within the team</h3>
 <p>Involving business analysts in testing gave them an opportunity to see how the new engine handled real queries. Article titles were still heavily weighted, and analysts retained access to the backend content management system, so their own ways of finding information weren't lost.</p>
 <p>Seeing the results for themselves helped the team get behind both improvements.</p>
@@ -283,30 +284,41 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 </div></div></section>
 
 <section class="cs-phase" aria-labelledby="phase-solution"><div class="container"><h2 id="phase-solution" class="cs-phase__heading">Making a difference</h2><div class="cs-phase__body">
-<h3>The redesigned experience</h3>
-<div class="ie-comparison"><h4>A more relevant homepage</h4><p>I brought favourites onto the homepage, giving colleagues direct access to their saved articles without needing to search or navigate through the knowledge base.</p><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Set an audience once, rather than filter each search.</li><li>Access favourite and frequently viewed processes directly.</li><li>See communications relevant to your selected audiences.</li></ul><figure class="cs-two-col__media">
+<div class="ie-comparison"><h3>Making information more relevant</h3>
+<p>The homepage brought together many of the ideas colleagues had explored during our personalisation workshops. I wanted to give them a starting point that reflected the work they did.</p>
+<p>Alongside personalisation, I addressed some of the smaller frustrations colleagues had shared, including incidents and general communications being mixed together.</p>
+<div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="3200" height="1948" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-homepage.jpg" alt="Original i-Exchange homepage showing cluttered navigation bar, decorative hero section used only for decoration, and a single communications list mixing incident alerts with general updates" loading="lazy" /><figcaption>Original homepage</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1792" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-home-final-design.jpg" alt="Redesigned i-Exchange homepage with saved audience selector, personalised My Processes section, separated incidents and communications lists, and a clickable banner space" loading="lazy" /><figcaption>Redesigned homepage</figcaption></figure></div>
+<ul class="ie-design-notes" role="list"><li>Define preferred audiences to see information relevant to your work.</li><li>Access favourites and frequently viewed processes directly, as an alternative to browser bookmarks.</li><li>Separate incidents from general communications.</li><li>Replace large banners with compact cards to make room for separate communications lists.</li></ul>
+<figure class="cs-two-col__media">
                 <img width="458" height="48" src="/assets/images/i-exchange/i-exchange-final-des-saved-audience-dropdown.svg" alt="i-Exchange saved audience dropdown selector showing the audience options available to colleagues, which once selected filters all searches, communications, and article content automatically" loading="lazy" />
-                <figcaption class="cs-two-col__caption">Set once from the homepage, then applied across searches, communications and processes.</figcaption>
-              </figure></div>
-<div class="ie-comparison"><h4>More relevant search results</h4><div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div><ul class="ie-design-notes" role="list"><li>Natural language interpretation, spellcheck and suggested answers help colleagues recover from imperfect queries.</li><li>Change or remove the saved audience when searching another business area's content.</li><li>See richer result information before opening an article.</li></ul></div>
-
-
-<h3 id="phase-results">What changed</h3>
-<p>During testing, the combination of AI search and audience filtering improved search accuracy by 35% compared with unfiltered searches using the original search engine.</p>
-<p>Within a month of releasing saved audiences, half of active i-Exchange users had an audience preference applied, without any mandatory training.</p>
-<p>Search volumes halved whilst the number of unique users remained stable. My hypothesis was that colleagues were finding information more efficiently, whether through more relevant search results, fewer repeat searches or direct access to their favourite processes.</p>
-<p>Accounting for fewer searches and faster response times, I retrospectively estimate that colleagues spent over 450 fewer hours each month waiting for search results.</p>
+                <figcaption class="cs-two-col__caption">Preferred audiences provide a default without restricting access to the wider knowledge base.</figcaption>
+              </figure>
+<p>Within the first month of releasing saved audiences, 50% of active users had an audience preference applied, without any mandatory training.</p></div>
+<div class="ie-comparison"><h3>Making information easier to find</h3>
+<p>The new search experience addressed many of the frustrations colleagues had shared during discovery. They no longer needed to be as precise with their queries, and their preferred audiences helped narrow the results to information relevant to their work.</p>
+<p>Alongside the improvements to search and personalisation, I took the opportunity to address some of the smaller frustrations colleagues had shared during discovery.</p>
+<div class="comparison-pair"><figure><span class="comparison-label">Before</span><img width="1600" height="1132" class="comparison-image" src="/assets/images/i-exchange/i-exchange-emp-before-old-search-page.jpg" alt="Original i-Exchange search results page showing minimal result cards with only title and article ID, no audience filter in the search bar, and no suggestions for failed queries" loading="lazy" /><figcaption>Original search results</figcaption></figure><figure><span class="comparison-label">After</span><img width="1600" height="1756" class="comparison-image" src="/assets/images/i-exchange/i-exchange-final-after-search-final-design.jpg" alt="Redesigned i-Exchange search page with AI-powered engine, audience filter persistent in the search bar, genius result suggestions, autocorrect, and richer result cards with view count and share link" loading="lazy" /><figcaption>Redesigned search results</figcaption></figure></div>
+<ul class="ie-design-notes" role="list"><li>Spelling correction and natural language interpretation helped colleagues find articles without knowing their exact titles.</li><li>Preferred audiences could be temporarily changed without overwriting saved preferences.</li><li>Additional context helped colleagues identify relevant articles before opening them.</li><li>Sharing functionality was available directly from search results, without navigating to the bottom of an article.</li></ul>
+<p>Reloading i-Exchange restored colleagues' preferred audiences, allowing them to explore other areas of banking without having to reconfigure their preferences.</p>
+<p>Search responses were now almost instant.</p>
+<p>Following the wider redesign, search volumes halved whilst the number of unique users remained stable.</p>
+<p>My hypothesis was that colleagues were finding information more efficiently, whether through fewer repeat searches, more relevant results or direct access to processes from the homepage.</p>
+<p>Accounting for both faster responses and fewer searches, I retrospectively estimate that colleagues spent over 450 fewer hours each month waiting for search results.</p></div>
+<h3 id="phase-results">Improving the colleague experience</h3>
 <p>Over the course of the wider redesign, we reversed a declining trend in colleague satisfaction, with an 11.7% improvement in Net Promoter Score.</p>
-<p>Colleagues were much more positive about search in their feedback, with far fewer complaints about finding information.</p>
 <figure class="cs-two-col__media">
                 <img width="1548" height="722" src="/assets/images/i-exchange/i-exchange-results-result-nps-chart.jpg" alt="Chart showing i-Exchange NPS scores over 12 months, showing the 11.7% improvement and reversal of a declining trend during the wider redesign" loading="lazy" />
-                <figcaption class="cs-two-col__caption">NPS over 12 months: a declining trend reversed, ending 11.7% higher than when the project started.</figcaption>
+                <figcaption class="cs-two-col__caption">NPS over 12 months, showing the reversal of a declining satisfaction trend.</figcaption>
               </figure>
+<p>The feedback itself was particularly encouraging. Colleagues were increasingly sharing positive experiences of using search, and we received far fewer complaints about finding information.</p>
 <h3 id="wider-service">Keeping information useful</h3>
-<p>The AI search engine was successfully deployed in November 2024 and continued to improve as it learned from colleagues' search behaviour.</p>
-<p>The new search analytics also helped us identify gaps in the knowledge base. For example, colleagues were searching for error codes that our team wasn't familiar with. We could now identify these and introduce the relevant information into i-Exchange.</p>
-<p>We also discovered that colleagues were using i-Exchange to search for HR information, which helped us better understand their expectations and improve our guidance on searching.</p>
-<p>Alongside the release, we created guidance on getting the most out of the new search engine and developed an i-Exchange user guide, accessible from the website footer.</p>
+<p>The improvements didn't end with the release of the new search engine in November 2024.</p>
+<p>Search continued to improve as the engine learned from colleagues' behaviour, whilst the new analytics gave us a better understanding of what colleagues were looking for.</p>
+<p>We could investigate unsuccessful queries, review common spelling mistakes and promote relevant articles.</p>
+<p>For example, we discovered that colleagues were searching for error codes that our team wasn't familiar with. We could now identify these gaps and introduce the relevant information without waiting for someone to raise a question on Community.</p>
+<p>We also discovered that colleagues were searching for HR information, helping us better understand their expectations of i-Exchange and improve our guidance on searching.</p>
+<p>To support colleagues through the changes, we created guidance on getting the most out of the new search engine and introduced an i-Exchange user guide, accessible from the footer.</p>
+<p>The team now had another way of understanding colleagues' needs and using that information to continually improve the service.</p>
 </div></div></section>
 <section class="cs-retro" aria-labelledby="cs-retro-heading">
       <div class="container">
