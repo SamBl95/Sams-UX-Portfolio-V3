@@ -298,3 +298,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Storytelling strip: retained uniform 5:4 image frames at both breakpoints, removed decorative borders, shadows and padding from story figures/images; preserved keyboard focus. Visual verification outstanding; no deployment.
 
 - Fixed story image selectors to account for the runtime image viewer button wrapper; explicit equal-aspect button frames and centred contained images, decorative border override. Screenshot showed previous direct-child selectors missed wrapped images. Browser and embedded asset border verification outstanding.
+
+- Confirmed green borders embedded in three original story JPEGs. Added lossless SVG viewport crops (3 source pixels per edge), preserving originals and updating displayed dimensions and illustration alt text. Browser verification outstanding; development only.
