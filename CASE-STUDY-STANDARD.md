@@ -70,7 +70,7 @@ A small interface improvement can be a valuable case study. Do not inflate its s
 Evidence must help the reader understand a problem, decision, iteration or outcome.
 
 - Prefer original research artefacts, maps, diagrams, workshop outputs, prototypes, screenshots and results. Use approved, redacted versions only.
-- Introduce evidence where the story needs it, explain what it demonstrates and connect it to the decision. A caption should communicate insight rather than merely name the file.
+- Introduce evidence before presenting it. Position it alongside the finding it supports, and use captions to explain its significance without claiming more than the artefact demonstrates. Avoid grouping unrelated evidence at the end of a chapter. Label recreated illustrations explicitly and retain the original evidence.
 - Show meaningful wireframe and prototype iterations directly in the narrative. Use responsive side-by-side pairs on desktop and stacked images on mobile when useful. Use the existing accessible image viewer for inspection; do not hide essential evidence behind accordions or nested disclosures. Supplemental detail may be disclosed if justified.
 - For before-and-after comparisons, make the relevant changes clear. Prefer a few meaningful visible annotations over a catalogue of minor changes. Preserve original evidence and approved image contents.
 - Use original service maps, blueprints and ecosystem maps only when available and approved. A high-level explanatory diagram may be created from confirmed facts if it genuinely helps comprehension, is explicitly labelled as explanatory and does not imply it was a project deliverable. Do not invent retrospective blueprints, research data, personas, stakeholder relationships or operational steps.

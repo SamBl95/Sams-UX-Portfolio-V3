@@ -310,3 +310,5 @@ Owner requested Learnings as the public content category. Updated labels and sec
 - Added approved favourites narrative across discovery, homepage design and outcomes; clarified reduced search volume as a hypothesis with multiple possible contributors. Consolidated heuristic evaluation into discovery methods and removed standalone heading. Development only; build and visual checks outstanding.
 
 - Revised discovery narrative following owner review: frontline workshops, differing needs, bookmark/versioning and Community/Teams workarounds, no premature solutions, removed redundant navigation quote. Added reusable semantic ResearchQuote component for two survey responses. Development only; build and visual checks outstanding.
+
+- Positioned search and filter evidence alongside respective findings, added supporting transitions and corrected filter caption/alt text. Recreated filter prompt as a scalable SVG web graphic, explicitly labelled and original JPEG retained. Updated case study evidence standard. Build and visual checks outstanding; development only.

@@ -109,6 +109,11 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p><strong>45% of survey respondents reported issues with the search engine.</strong></p>
 <p>Colleagues expected search to work like Google. They were accustomed to search engines that could interpret their queries, accommodate spelling mistakes and return relevant results.</p>
 <p>i-Exchange wasn't meeting those expectations. This reflected Jakob's Law: people form expectations of a digital service based on their experiences of other services.</p>
+<p>Even a simple spelling mistake could prevent colleagues from finding an article, with no suggestions to help them recover.</p>
+<figure class="image-block">
+              <img width="736" height="188" src="/assets/images/i-exchange/i-exchange-def-before-exact-match-search.jpg" alt="i-Exchange exact-match search result showing zero results returned for a misspelled query, with no autocorrect suggestions or alternative results offered to the user" loading="lazy" />
+              <figcaption class="image-block__caption">A misspelled query returned no results or suggestions.</figcaption>
+            </figure>
 <ResearchQuote quote="The search engine is slow, doesn't interpret queries and has no allowance for user errors. This repeatedly wastes time for colleagues and customers." />
 <p>What caught my attention was that some colleagues had stopped using search altogether.</p>
 <p>Instead, they saved browser bookmarks, looked for answers on Community or relied on large Microsoft Teams chats to ask colleagues for links to articles.</p>
@@ -116,20 +121,15 @@ import ResearchQuote from "../../components/ResearchQuote.astro";
 <p>I was particularly interested in these behaviours because i-Exchange already had a basic favourites feature.</p>
 <h3>Finding relevant information</h3>
 <p>With over 6,000 articles covering different areas of banking, colleagues were frequently exposed to information that wasn't relevant to their work.</p>
-<p>Audience filters helped narrow down results, but colleagues had to reapply them every time they searched.</p>
+<p>The existing search experience encouraged colleagues to narrow down their results using audience filters.</p>
+<figure class="image-block">
+<img width="1094" height="534" src="/assets/images/i-exchange/i-exchange-filter-prompt-recreated.svg" alt="Recreated prompt: Can't find what you need? Add a filter to improve your results." loading="lazy" />
+<figcaption class="image-block__caption">Recreation of the existing prompt encouraging colleagues to filter their search results.</figcaption>
+</figure>
+<p>However, these filters didn't persist between searches. Colleagues had to repeatedly select their audience, even when looking for information within the same area of banking.</p>
 <ResearchQuote quote="It needs to have an update on the way we find information and the way in which you navigate the system, it is outdated." />
+<p>Finding information often involved repeated searches, additional navigation or relying on other colleagues for support.</p>
 </div>
-<div class="cs-artifact-grid cs-artifact-grid--balanced" role="group" aria-label="Define section evidence">
-            <figure class="cs-artifact-grid__item">
-              <img width="736" height="188" src="/assets/images/i-exchange/i-exchange-def-before-exact-match-search.jpg" alt="i-Exchange exact-match search result showing zero results returned for a misspelled query, with no autocorrect suggestions or alternative results offered to the user" loading="lazy" />
-              <figcaption class="cs-artifact-grid__caption">Old exact-match search: a single typo voided the entire query with no suggestions, autocorrect, or fallback.</figcaption>
-            </figure>
-
-            <figure class="cs-artifact-grid__item">
-              <img width="1094" height="534" src="/assets/images/i-exchange/i-exchange-def-dec-wasted-time-filters.jpg" alt="i-Exchange interface showing a colleague manually reapplying audience filters after every search, a repetitive process caused by filters not persisting between queries" loading="lazy" />
-              <figcaption class="cs-artifact-grid__caption">Audience filters did not persist between searches, so every new query required manual reapplication.</figcaption>
-            </figure>
-          </div>
 <div class="cs-problem-statement" aria-label="Problem statement">
 <p class="cs-emphasis__eyebrow">Problem statement</p>
 <p class="cs-emphasis__text">Colleagues struggled to find the information they needed to carry out their work, which could delay the support customers received.</p>
